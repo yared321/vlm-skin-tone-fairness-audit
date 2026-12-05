@@ -402,3 +402,4 @@ Draft: `protocol/PREREGISTRATION_DRAFT.md` (OSF template). Not registered.
 - 2026-12-05: user confirmed the group name 'AI-4AI Computer Vision Group' with the coordinator. Acknowledgements: advisor Dr Uche Onyekpe added (user).
 - Acknowledgement wording updated: Dr Onyekpe advises, and will review, comment on and approve the draft before submission (user).
 - 2026-12-05: manuscript and supplementary methods switched from 'we/our' to 'I/my' (user: single author, 'make it I for now'); 26 changes, no verb changes needed. Revisit once a journal is chosen.
+- 2026-12-05: published a clean copy (own work only, plus NOTES.md; no original authors' code, no correspondence draft) to the private repo https://github.com/yared321/vlm-skin-tone-fairness-audit (fresh history). Fixed reproducibility: PDF figures now byte-identical across runs; the image-count check is skipped when images are absent. Repo URL added to the manuscript.

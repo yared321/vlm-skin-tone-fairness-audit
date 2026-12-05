@@ -286,7 +286,8 @@ runs and record every inference setting and the prompt.
 ---
 
 ## Data and code availability
-Analysis code, per-lesion model outputs, full request/response logs and all tables: [REPOSITORY URL]. One command
+Analysis code, per-lesion model outputs, full request/response logs and all tables: https://github.com/yared321/vlm-skin-tone-fairness-audit
+(currently private; to be made public on submission). One command
 (`python analysis/run_all.py`) regenerates every table from the raw outputs. The original inference pipeline and
 lesion list are from github.com/qwangmsk/Melanoma-Detect. MILK10k images are available from the ISIC Archive
 under CC-BY-NC.
