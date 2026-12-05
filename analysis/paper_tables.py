@@ -155,10 +155,10 @@ def table3(src="newruns"):
             "sensitivity between two tone groups at 80% power, two-sided α = 0.05.")
     if src == "newruns":
         note += " December 2026 re-runs, 460 lesions; GPT-5.2 (effort none) and Luna: repeat 1 (see Table 4)."
-        title = "## Table 3. The standard fairness test versus worst-group, equivalence and power analysis"
+        title = "## Table 3. A conventional significance test (χ²) versus worst-group, equivalence and power analysis"
     else:
         note += " Earlier pilot run; Astra: 200-lesion subset."
-        title = "## Table S3. Pilot run: standard fairness test versus worst-group, equivalence and power"
+        title = "## Table S3. Pilot run: conventional significance test (χ²) versus worst-group, equivalence and power"
     return title + "\n\n" + to_md(pd.DataFrame(rows)) + note
 
 

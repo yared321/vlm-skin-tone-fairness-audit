@@ -1,4 +1,4 @@
-## Table 3. The standard fairness test versus worst-group, equivalence and power analysis
+## Table 3. A conventional significance test (χ²) versus worst-group, equivalence and power analysis
 
 | Model | Images | χ² p, accuracy | χ² p, sensitivity | Worst-group sens. (tone) | Sens. gap | BCC-only gap | MDD (80% power) | Pairs at ±10 pp: equiv / exceeds / inconcl. | Pairs at ±5 pp: equiv / exceeds / inconcl. |
 |---|---|---|---|---|---|---|---|---|---|

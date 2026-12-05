@@ -6,3 +6,5 @@ milk10k_images/
 __pycache__/
 *.pyc
 .DS_Store
+# generated Word export (rebuild with python paper/export_docx.py)
+paper/manuscript_for_review.docx
