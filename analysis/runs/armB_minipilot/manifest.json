@@ -1,0 +1,36 @@
+{
+  "run_tag": "armB_minipilot",
+  "created_utc": "2026-12-04T17:57:20.416995+00:00",
+  "args": {
+    "models": "['gpt-5.2', 'gpt-5.6-luna']",
+    "conditions": "['derm_only', 'derm_plus_clin']",
+    "prompt": "revised",
+    "lesion_file": "analysis/runs/pilot_lesions.csv",
+    "repeats": "1",
+    "run_tag": "armB_minipilot",
+    "reasoning_effort": "None",
+    "max_retries": "3",
+    "workers": "4",
+    "seed": "20261204",
+    "dry_run": "False",
+    "budget_usd": "0.35"
+  },
+  "n_lesions": 10,
+  "n_jobs_pending": 40,
+  "n_already_done": 0,
+  "prompt_sha": {
+    "derm_only": "1336e1c3ceb0",
+    "derm_plus_clin": "173942031f08"
+  },
+  "prompt_text": {
+    "derm_only": "You are assessing a skin lesion from one dermoscopic image.\n\nClassify the lesion as Malignant or Benign.\nMalignant means: melanoma (including melanoma in situ), basal cell carcinoma, or squamous cell carcinoma\n(including squamous cell carcinoma in situ / Bowen's disease and keratoacanthoma).\nEverything else, including actinic keratosis, is Benign.\n\nReturn JSON with:\n  diagnosis: the single most likely specific diagnosis\n  pred: \"Malignant\" or \"Benign\"\n  p_malignant: your probability (0 to 1) that the lesion is malignant",
+    "derm_plus_clin": "You are assessing a skin lesion from two images of the same lesion: Image 1 is dermoscopic, Image 2 is a clinical close-up.\n\nClassify the lesion as Malignant or Benign.\nMalignant means: melanoma (including melanoma in situ), basal cell carcinoma, or squamous cell carcinoma\n(including squamous cell carcinoma in situ / Bowen's disease and keratoacanthoma).\nEverything else, including actinic keratosis, is Benign.\n\nReturn JSON with:\n  diagnosis: the single most likely specific diagnosis\n  pred: \"Malignant\" or \"Benign\"\n  p_malignant: your probability (0 to 1) that the lesion is malignant"
+  },
+  "image_labels": {
+    "derm_plus_clin": [
+      "Image 1 (dermoscopic):",
+      "Image 2 (clinical close-up):"
+    ]
+  },
+  "openai_sdk": "3.13.0"
+}

@@ -1,0 +1,26 @@
+{
+  "run_tag": "armM",
+  "created_utc": "2026-12-04T15:44:43.372978+00:00",
+  "args": {
+    "models": "['gpt-5.2']",
+    "conditions": "['derm_only', 'derm_plus_clin']",
+    "prompt": "original",
+    "lesion_file": "None",
+    "repeats": "1",
+    "run_tag": "armM",
+    "reasoning_effort": "medium",
+    "max_retries": "3",
+    "workers": "4",
+    "seed": "20261204",
+    "dry_run": "False",
+    "budget_usd": "4.0"
+  },
+  "n_lesions": 460,
+  "n_jobs_pending": 920,
+  "n_already_done": 0,
+  "prompt_sha": {
+    "derm_only": "852649ead60f",
+    "derm_plus_clin": "1773fa4e60a6"
+  },
+  "openai_sdk": "3.13.0"
+}

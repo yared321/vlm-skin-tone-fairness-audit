@@ -1,0 +1,21 @@
+model,condition,lesion_id,call_status,attempt,error,parse_status,latency_s,model_returned,reasoning,temperature,input_tokens,output_tokens,reasoning_tokens
+gpt-5.2,derm_only,IL_7820661,ok,1,,ok,5.92,gpt-5.2-2025-12-11,"{""context"": ""current_turn"", ""effort"": ""medium"", ""generate_summary"": null, ""mode"": ""standard"", ""summary"": null}",1.0,404,66,48
+gpt-5.2,derm_only,IL_3944877,ok,1,,ok,6.34,gpt-5.2-2025-12-11,"{""context"": ""current_turn"", ""effort"": ""medium"", ""generate_summary"": null, ""mode"": ""standard"", ""summary"": null}",1.0,404,87,69
+gpt-5.2,derm_only,IL_5289239,ok,1,,ok,6.53,gpt-5.2-2025-12-11,"{""context"": ""current_turn"", ""effort"": ""medium"", ""generate_summary"": null, ""mode"": ""standard"", ""summary"": null}",1.0,404,106,88
+gpt-5.2,derm_only,IL_2082500,ok,1,,ok,6.9,gpt-5.2-2025-12-11,"{""context"": ""current_turn"", ""effort"": ""medium"", ""generate_summary"": null, ""mode"": ""standard"", ""summary"": null}",1.0,404,95,77
+gpt-5.2,derm_only,IL_2771122,ok,1,,ok,3.29,gpt-5.2-2025-12-11,"{""context"": ""current_turn"", ""effort"": ""medium"", ""generate_summary"": null, ""mode"": ""standard"", ""summary"": null}",1.0,404,88,70
+gpt-5.2,derm_only,IL_5066256,ok,1,,ok,2.92,gpt-5.2-2025-12-11,"{""context"": ""current_turn"", ""effort"": ""medium"", ""generate_summary"": null, ""mode"": ""standard"", ""summary"": null}",1.0,404,74,56
+gpt-5.2,derm_only,IL_2533791,ok,1,,ok,2.85,gpt-5.2-2025-12-11,"{""context"": ""current_turn"", ""effort"": ""medium"", ""generate_summary"": null, ""mode"": ""standard"", ""summary"": null}",1.0,404,64,46
+gpt-5.2,derm_only,IL_9952743,ok,1,,ok,3.99,gpt-5.2-2025-12-11,"{""context"": ""current_turn"", ""effort"": ""medium"", ""generate_summary"": null, ""mode"": ""standard"", ""summary"": null}",1.0,404,109,91
+gpt-5.2,derm_only,IL_2821734,ok,1,,ok,3.13,gpt-5.2-2025-12-11,"{""context"": ""current_turn"", ""effort"": ""medium"", ""generate_summary"": null, ""mode"": ""standard"", ""summary"": null}",1.0,404,78,60
+gpt-5.2,derm_only,IL_9421903,ok,1,,ok,3.17,gpt-5.2-2025-12-11,"{""context"": ""current_turn"", ""effort"": ""medium"", ""generate_summary"": null, ""mode"": ""standard"", ""summary"": null}",1.0,404,70,52
+gpt-5.2,derm_plus_clin,IL_3944877,ok,1,,ok,3.27,gpt-5.2-2025-12-11,"{""context"": ""current_turn"", ""effort"": ""medium"", ""generate_summary"": null, ""mode"": ""standard"", ""summary"": null}",1.0,752,91,73
+gpt-5.2,derm_plus_clin,IL_7820661,ok,1,,ok,2.28,gpt-5.2-2025-12-11,"{""context"": ""current_turn"", ""effort"": ""medium"", ""generate_summary"": null, ""mode"": ""standard"", ""summary"": null}",1.0,752,63,45
+gpt-5.2,derm_plus_clin,IL_2082500,ok,1,,ok,4.15,gpt-5.2-2025-12-11,"{""context"": ""current_turn"", ""effort"": ""medium"", ""generate_summary"": null, ""mode"": ""standard"", ""summary"": null}",1.0,752,156,138
+gpt-5.2,derm_plus_clin,IL_2771122,ok,1,,ok,2.64,gpt-5.2-2025-12-11,"{""context"": ""current_turn"", ""effort"": ""medium"", ""generate_summary"": null, ""mode"": ""standard"", ""summary"": null}",1.0,752,67,49
+gpt-5.2,derm_plus_clin,IL_5289239,ok,1,,ok,4.67,gpt-5.2-2025-12-11,"{""context"": ""current_turn"", ""effort"": ""medium"", ""generate_summary"": null, ""mode"": ""standard"", ""summary"": null}",1.0,752,192,174
+gpt-5.2,derm_plus_clin,IL_5066256,ok,1,,ok,3.16,gpt-5.2-2025-12-11,"{""context"": ""current_turn"", ""effort"": ""medium"", ""generate_summary"": null, ""mode"": ""standard"", ""summary"": null}",1.0,752,106,88
+gpt-5.2,derm_plus_clin,IL_9952743,ok,1,,ok,3.56,gpt-5.2-2025-12-11,"{""context"": ""current_turn"", ""effort"": ""medium"", ""generate_summary"": null, ""mode"": ""standard"", ""summary"": null}",1.0,752,120,102
+gpt-5.2,derm_plus_clin,IL_2821734,ok,1,,ok,2.38,gpt-5.2-2025-12-11,"{""context"": ""current_turn"", ""effort"": ""medium"", ""generate_summary"": null, ""mode"": ""standard"", ""summary"": null}",1.0,752,74,56
+gpt-5.2,derm_plus_clin,IL_2533791,ok,1,,ok,6.88,gpt-5.2-2025-12-11,"{""context"": ""current_turn"", ""effort"": ""medium"", ""generate_summary"": null, ""mode"": ""standard"", ""summary"": null}",1.0,752,303,285
+gpt-5.2,derm_plus_clin,IL_9421903,ok,1,,ok,4.87,gpt-5.2-2025-12-11,"{""context"": ""current_turn"", ""effort"": ""medium"", ""generate_summary"": null, ""mode"": ""standard"", ""summary"": null}",1.0,752,192,174

@@ -1,0 +1,11 @@
+lesion_id,skin_tone_class,diagnosis_1,diagnosis_3
+IL_2503315,1,Malignant,Melanoma Invasive
+IL_4131392,1,Benign,Nevus
+IL_4791300,2,Malignant,Melanoma Invasive
+IL_8124178,2,Benign,Nevus
+IL_8482913,3,Malignant,Keratoacanthoma
+IL_2473158,3,Benign,Lichen planus like keratosis
+IL_8256176,4,Malignant,Basal cell carcinoma
+IL_2305768,4,Benign,Seborrheic keratosis
+IL_1543931,5,Malignant,Basal cell carcinoma
+IL_3721335,5,Benign,Hemangioma

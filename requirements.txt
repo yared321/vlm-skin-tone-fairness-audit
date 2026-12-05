@@ -1,0 +1,11 @@
+numpy
+pandas
+scikit-learn
+pillow
+requests
+tqdm
+torch
+openai
+together
+dotenv
+matplotlib

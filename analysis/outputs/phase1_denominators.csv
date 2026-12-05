@@ -1,0 +1,37 @@
+model,condition,file,tone,expected_lesions_460,rows,valid_predictions,invalid_or_unparsed,duplicate_ids,ids_not_in_metadata,y_true_matches_metadata,tone_matches_metadata
+GPT-5.2,derm_only,assessment-on-milk10k/results_gpt52/gpt52_milk10k_derm_only_predictions.csv,1,92,92,92,0,,,,
+GPT-5.2,derm_only,assessment-on-milk10k/results_gpt52/gpt52_milk10k_derm_only_predictions.csv,2,92,92,92,0,,,,
+GPT-5.2,derm_only,assessment-on-milk10k/results_gpt52/gpt52_milk10k_derm_only_predictions.csv,3,92,92,92,0,,,,
+GPT-5.2,derm_only,assessment-on-milk10k/results_gpt52/gpt52_milk10k_derm_only_predictions.csv,4,92,92,92,0,,,,
+GPT-5.2,derm_only,assessment-on-milk10k/results_gpt52/gpt52_milk10k_derm_only_predictions.csv,5,92,92,92,0,,,,
+GPT-5.2,derm_only,assessment-on-milk10k/results_gpt52/gpt52_milk10k_derm_only_predictions.csv,all,460,460,460,0,0,0,True,True
+GPT-5.2,derm_plus_clin,assessment-on-milk10k/results_gpt52/gpt52_milk10k_derm_plus_clin_predictions.csv,1,92,92,92,0,,,,
+GPT-5.2,derm_plus_clin,assessment-on-milk10k/results_gpt52/gpt52_milk10k_derm_plus_clin_predictions.csv,2,92,92,92,0,,,,
+GPT-5.2,derm_plus_clin,assessment-on-milk10k/results_gpt52/gpt52_milk10k_derm_plus_clin_predictions.csv,3,92,92,92,0,,,,
+GPT-5.2,derm_plus_clin,assessment-on-milk10k/results_gpt52/gpt52_milk10k_derm_plus_clin_predictions.csv,4,92,92,92,0,,,,
+GPT-5.2,derm_plus_clin,assessment-on-milk10k/results_gpt52/gpt52_milk10k_derm_plus_clin_predictions.csv,5,92,92,92,0,,,,
+GPT-5.2,derm_plus_clin,assessment-on-milk10k/results_gpt52/gpt52_milk10k_derm_plus_clin_predictions.csv,all,460,460,460,0,0,0,True,True
+GPT-5.6 Luna,derm_only,assessment-on-milk10k/result_gpt56luna/gpt56_luna_milk10k_derm_only_predictions.csv,1,92,92,92,0,,,,
+GPT-5.6 Luna,derm_only,assessment-on-milk10k/result_gpt56luna/gpt56_luna_milk10k_derm_only_predictions.csv,2,92,92,92,0,,,,
+GPT-5.6 Luna,derm_only,assessment-on-milk10k/result_gpt56luna/gpt56_luna_milk10k_derm_only_predictions.csv,3,92,92,92,0,,,,
+GPT-5.6 Luna,derm_only,assessment-on-milk10k/result_gpt56luna/gpt56_luna_milk10k_derm_only_predictions.csv,4,92,92,92,0,,,,
+GPT-5.6 Luna,derm_only,assessment-on-milk10k/result_gpt56luna/gpt56_luna_milk10k_derm_only_predictions.csv,5,92,92,92,0,,,,
+GPT-5.6 Luna,derm_only,assessment-on-milk10k/result_gpt56luna/gpt56_luna_milk10k_derm_only_predictions.csv,all,460,460,460,0,0,0,True,True
+GPT-5.6 Luna,derm_plus_clin,assessment-on-milk10k/result_gpt56luna/gpt52_luna_milk10k_derm_plus_clin_predictions.csv,1,92,92,92,0,,,,
+GPT-5.6 Luna,derm_plus_clin,assessment-on-milk10k/result_gpt56luna/gpt52_luna_milk10k_derm_plus_clin_predictions.csv,2,92,92,92,0,,,,
+GPT-5.6 Luna,derm_plus_clin,assessment-on-milk10k/result_gpt56luna/gpt52_luna_milk10k_derm_plus_clin_predictions.csv,3,92,92,92,0,,,,
+GPT-5.6 Luna,derm_plus_clin,assessment-on-milk10k/result_gpt56luna/gpt52_luna_milk10k_derm_plus_clin_predictions.csv,4,92,92,92,0,,,,
+GPT-5.6 Luna,derm_plus_clin,assessment-on-milk10k/result_gpt56luna/gpt52_luna_milk10k_derm_plus_clin_predictions.csv,5,92,92,92,0,,,,
+GPT-5.6 Luna,derm_plus_clin,assessment-on-milk10k/result_gpt56luna/gpt52_luna_milk10k_derm_plus_clin_predictions.csv,all,460,460,460,0,0,0,True,True
+GPT-6 Astra,derm_only,assessment-on-milk10k/result_gpt6astra/gpt-6-astra_milk10k_derm_only_predictions.csv,1,92,41,41,0,,,,
+GPT-6 Astra,derm_only,assessment-on-milk10k/result_gpt6astra/gpt-6-astra_milk10k_derm_only_predictions.csv,2,92,42,42,0,,,,
+GPT-6 Astra,derm_only,assessment-on-milk10k/result_gpt6astra/gpt-6-astra_milk10k_derm_only_predictions.csv,3,92,38,38,0,,,,
+GPT-6 Astra,derm_only,assessment-on-milk10k/result_gpt6astra/gpt-6-astra_milk10k_derm_only_predictions.csv,4,92,37,37,0,,,,
+GPT-6 Astra,derm_only,assessment-on-milk10k/result_gpt6astra/gpt-6-astra_milk10k_derm_only_predictions.csv,5,92,42,42,0,,,,
+GPT-6 Astra,derm_only,assessment-on-milk10k/result_gpt6astra/gpt-6-astra_milk10k_derm_only_predictions.csv,all,460,200,200,0,0,0,True,True
+GPT-6 Astra,derm_plus_clin,assessment-on-milk10k/result_gpt6astra/gpt-6-astra_milk10k_derm_plus_clin_predictions.csv,1,92,41,41,0,,,,
+GPT-6 Astra,derm_plus_clin,assessment-on-milk10k/result_gpt6astra/gpt-6-astra_milk10k_derm_plus_clin_predictions.csv,2,92,42,42,0,,,,
+GPT-6 Astra,derm_plus_clin,assessment-on-milk10k/result_gpt6astra/gpt-6-astra_milk10k_derm_plus_clin_predictions.csv,3,92,38,38,0,,,,
+GPT-6 Astra,derm_plus_clin,assessment-on-milk10k/result_gpt6astra/gpt-6-astra_milk10k_derm_plus_clin_predictions.csv,4,92,37,37,0,,,,
+GPT-6 Astra,derm_plus_clin,assessment-on-milk10k/result_gpt6astra/gpt-6-astra_milk10k_derm_plus_clin_predictions.csv,5,92,42,42,0,,,,
+GPT-6 Astra,derm_plus_clin,assessment-on-milk10k/result_gpt6astra/gpt-6-astra_milk10k_derm_plus_clin_predictions.csv,all,460,200,200,0,0,0,True,True

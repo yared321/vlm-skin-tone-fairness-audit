@@ -1,0 +1,421 @@
+model,condition,lesion_set,tone,class,diagnosis,metric,k,n,estimate,cp_lo,cp_hi
+GPT-5.2,derm_only,all460,1,malignant,melanoma,sensitivity,10,16,0.625,0.35434609430207814,0.8480163249188779
+GPT-5.2,derm_only,all460,1,malignant,BCC,sensitivity,18,20,0.9,0.6830172859809177,0.9876514728297052
+GPT-5.2,derm_only,all460,1,malignant,SCC,sensitivity,1,1,1.0,0.025,1.0
+GPT-5.2,derm_only,all460,1,malignant,collision_malignant,sensitivity,1,1,1.0,0.025,1.0
+GPT-5.2,derm_only,all460,1,benign,nevus,specificity,10,18,0.5555555555555556,0.30757165899875616,0.7846984926127001
+GPT-5.2,derm_only,all460,1,benign,benign keratinocytic,specificity,17,24,0.7083333333333334,0.4890521861421669,0.8738479114763087
+GPT-5.2,derm_only,all460,1,benign,other benign,specificity,4,12,0.3333333333333333,0.09924609114958328,0.6511244935811844
+GPT-5.2,derm_only,all460,2,malignant,melanoma,sensitivity,23,29,0.7931034482758621,0.6027530507727604,0.9200581511239199
+GPT-5.2,derm_only,all460,2,malignant,BCC,sensitivity,15,17,0.8823529411764706,0.6355908378987497,0.9854206831596976
+GPT-5.2,derm_only,all460,2,malignant,SCC,sensitivity,1,2,0.5,0.01257911709342505,0.9874208829065749
+GPT-5.2,derm_only,all460,2,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.2,derm_only,all460,2,benign,nevus,specificity,18,32,0.5625,0.37662573159009394,0.7363618755890153
+GPT-5.2,derm_only,all460,2,benign,benign keratinocytic,specificity,4,8,0.5,0.15701277048705795,0.842987229512942
+GPT-5.2,derm_only,all460,2,benign,other benign,specificity,3,4,0.75,0.19412044968324338,0.9936905367902902
+GPT-5.2,derm_only,all460,3,malignant,melanoma,sensitivity,0,4,0.0,0.0,0.6023646356164746
+GPT-5.2,derm_only,all460,3,malignant,BCC,sensitivity,10,30,0.3333333333333333,0.17287422152603918,0.5281200447898806
+GPT-5.2,derm_only,all460,3,malignant,SCC,sensitivity,6,14,0.42857142857142855,0.1766110899821179,0.7113905999616925
+GPT-5.2,derm_only,all460,3,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.2,derm_only,all460,3,benign,nevus,specificity,5,11,0.45454545454545453,0.16748809406370713,0.7662064023406548
+GPT-5.2,derm_only,all460,3,benign,benign keratinocytic,specificity,23,27,0.8518518518518519,0.6626891359757556,0.9581126035262327
+GPT-5.2,derm_only,all460,3,benign,other benign,specificity,6,6,1.0,0.5407418735600995,1.0
+GPT-5.2,derm_only,all460,4,malignant,melanoma,sensitivity,1,1,1.0,0.025,1.0
+GPT-5.2,derm_only,all460,4,malignant,BCC,sensitivity,13,37,0.35135135135135137,0.20209981528400264,0.5253887443739742
+GPT-5.2,derm_only,all460,4,malignant,SCC,sensitivity,3,10,0.3,0.06673951117773447,0.6524528500599973
+GPT-5.2,derm_only,all460,4,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.2,derm_only,all460,4,benign,nevus,specificity,16,28,0.5714285714285714,0.3717936286120959,0.7553760636978534
+GPT-5.2,derm_only,all460,4,benign,benign keratinocytic,specificity,6,12,0.5,0.21094463823929666,0.7890553617607033
+GPT-5.2,derm_only,all460,4,benign,other benign,specificity,2,4,0.5,0.06758598648854294,0.932414013511457
+GPT-5.2,derm_only,all460,5,malignant,melanoma,sensitivity,2,5,0.4,0.052744950526316906,0.8533672003653268
+GPT-5.2,derm_only,all460,5,malignant,BCC,sensitivity,10,37,0.2702702702702703,0.1379025844135019,0.4411936335757357
+GPT-5.2,derm_only,all460,5,malignant,SCC,sensitivity,2,6,0.3333333333333333,0.043271868292741676,0.7772219044964879
+GPT-5.2,derm_only,all460,5,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.2,derm_only,all460,5,benign,nevus,specificity,9,20,0.45,0.2305778967759241,0.6847218669594515
+GPT-5.2,derm_only,all460,5,benign,benign keratinocytic,specificity,7,8,0.875,0.47349032912479344,0.9968402764687481
+GPT-5.2,derm_only,all460,5,benign,other benign,specificity,12,16,0.75,0.4762291801038727,0.9273379617471178
+GPT-5.2,derm_only,all460,all,malignant,melanoma,sensitivity,36,55,0.6545454545454545,0.5141850490606814,0.7776251221571671
+GPT-5.2,derm_only,all460,all,malignant,BCC,sensitivity,66,141,0.46808510638297873,0.3836359079933134,0.5539031737094664
+GPT-5.2,derm_only,all460,all,malignant,SCC,sensitivity,13,33,0.3939393939393939,0.2290662383642008,0.5786062786117496
+GPT-5.2,derm_only,all460,all,malignant,collision_malignant,sensitivity,1,1,1.0,0.025,1.0
+GPT-5.2,derm_only,all460,all,benign,nevus,specificity,58,109,0.5321100917431193,0.4341076926128722,0.6283239851969376
+GPT-5.2,derm_only,all460,all,benign,benign keratinocytic,specificity,57,79,0.7215189873417721,0.6092649269258569,0.8165450311578195
+GPT-5.2,derm_only,all460,all,benign,other benign,specificity,27,42,0.6428571428571429,0.4802605583854622,0.7844922585742125
+GPT-5.2,derm_only,astra200,1,malignant,melanoma,sensitivity,3,6,0.5,0.11811724875702521,0.8818827512429748
+GPT-5.2,derm_only,astra200,1,malignant,BCC,sensitivity,11,13,0.8461538461538461,0.5455289443234422,0.9807933280174715
+GPT-5.2,derm_only,astra200,1,malignant,SCC,sensitivity,1,1,1.0,0.025,1.0
+GPT-5.2,derm_only,astra200,1,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.2,derm_only,astra200,1,benign,nevus,specificity,5,8,0.625,0.2448632163665516,0.9147665858627464
+GPT-5.2,derm_only,astra200,1,benign,benign keratinocytic,specificity,6,9,0.6666666666666666,0.29929505620854036,0.9251453685803082
+GPT-5.2,derm_only,astra200,1,benign,other benign,specificity,1,4,0.25,0.006309463209709866,0.8058795503167565
+GPT-5.2,derm_only,astra200,2,malignant,melanoma,sensitivity,7,9,0.7777777777777778,0.39990642628368783,0.9718550265221018
+GPT-5.2,derm_only,astra200,2,malignant,BCC,sensitivity,7,7,1.0,0.5903836027749966,1.0
+GPT-5.2,derm_only,astra200,2,malignant,SCC,sensitivity,0,1,0.0,0.0,0.975
+GPT-5.2,derm_only,astra200,2,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.2,derm_only,astra200,2,benign,nevus,specificity,8,17,0.47058823529411764,0.22983268726599038,0.7218816996688935
+GPT-5.2,derm_only,astra200,2,benign,benign keratinocytic,specificity,2,4,0.5,0.06758598648854294,0.932414013511457
+GPT-5.2,derm_only,astra200,2,benign,other benign,specificity,3,4,0.75,0.19412044968324338,0.9936905367902902
+GPT-5.2,derm_only,astra200,3,malignant,melanoma,sensitivity,0,2,0.0,0.0,0.841886116991581
+GPT-5.2,derm_only,astra200,3,malignant,BCC,sensitivity,8,16,0.5,0.24651011149057533,0.7534898885094247
+GPT-5.2,derm_only,astra200,3,malignant,SCC,sensitivity,2,3,0.6666666666666666,0.09429932405024609,0.9915962413403874
+GPT-5.2,derm_only,astra200,3,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.2,derm_only,astra200,3,benign,nevus,specificity,2,4,0.5,0.06758598648854294,0.932414013511457
+GPT-5.2,derm_only,astra200,3,benign,benign keratinocytic,specificity,9,10,0.9,0.5549838829718047,0.9974714214555382
+GPT-5.2,derm_only,astra200,3,benign,other benign,specificity,3,3,1.0,0.2924017738212866,1.0
+GPT-5.2,derm_only,astra200,4,malignant,melanoma,sensitivity,0,0,,,
+GPT-5.2,derm_only,astra200,4,malignant,BCC,sensitivity,5,15,0.3333333333333333,0.11824110336688094,0.6161962674588458
+GPT-5.2,derm_only,astra200,4,malignant,SCC,sensitivity,1,2,0.5,0.01257911709342505,0.9874208829065749
+GPT-5.2,derm_only,astra200,4,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.2,derm_only,astra200,4,benign,nevus,specificity,8,13,0.6153846153846154,0.31577760291406304,0.8614206611098394
+GPT-5.2,derm_only,astra200,4,benign,benign keratinocytic,specificity,2,5,0.4,0.052744950526316906,0.8533672003653268
+GPT-5.2,derm_only,astra200,4,benign,other benign,specificity,1,2,0.5,0.01257911709342505,0.9874208829065749
+GPT-5.2,derm_only,astra200,5,malignant,melanoma,sensitivity,2,2,1.0,0.15811388300841897,1.0
+GPT-5.2,derm_only,astra200,5,malignant,BCC,sensitivity,5,19,0.2631578947368421,0.09146578490766653,0.5120293453458726
+GPT-5.2,derm_only,astra200,5,malignant,SCC,sensitivity,1,2,0.5,0.01257911709342505,0.9874208829065749
+GPT-5.2,derm_only,astra200,5,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.2,derm_only,astra200,5,benign,nevus,specificity,2,8,0.25,0.031854026249944226,0.6508557944128242
+GPT-5.2,derm_only,astra200,5,benign,benign keratinocytic,specificity,4,4,1.0,0.3976353643835253,1.0
+GPT-5.2,derm_only,astra200,5,benign,other benign,specificity,5,7,0.7142857142857143,0.2904208637373427,0.9633074338239145
+GPT-5.2,derm_only,astra200,all,malignant,melanoma,sensitivity,12,19,0.631578947368421,0.38357792331440527,0.8371141278449004
+GPT-5.2,derm_only,astra200,all,malignant,BCC,sensitivity,36,70,0.5142857142857142,0.3917268277028552,0.6355978485924504
+GPT-5.2,derm_only,astra200,all,malignant,SCC,sensitivity,5,9,0.5555555555555556,0.212008506778868,0.8630043377348335
+GPT-5.2,derm_only,astra200,all,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.2,derm_only,astra200,all,benign,nevus,specificity,25,50,0.5,0.3552729971299086,0.6447270028700913
+GPT-5.2,derm_only,astra200,all,benign,benign keratinocytic,specificity,23,32,0.71875,0.5325289003570655,0.8625430967044982
+GPT-5.2,derm_only,astra200,all,benign,other benign,specificity,13,20,0.65,0.40781146546717184,0.8460907952154588
+GPT-5.2,derm_plus_clin,all460,1,malignant,melanoma,sensitivity,13,16,0.8125,0.5435434537683883,0.9595262660940541
+GPT-5.2,derm_plus_clin,all460,1,malignant,BCC,sensitivity,18,20,0.9,0.6830172859809177,0.9876514728297052
+GPT-5.2,derm_plus_clin,all460,1,malignant,SCC,sensitivity,1,1,1.0,0.025,1.0
+GPT-5.2,derm_plus_clin,all460,1,malignant,collision_malignant,sensitivity,1,1,1.0,0.025,1.0
+GPT-5.2,derm_plus_clin,all460,1,benign,nevus,specificity,14,18,0.7777777777777778,0.5236272342635198,0.9359079522823335
+GPT-5.2,derm_plus_clin,all460,1,benign,benign keratinocytic,specificity,17,24,0.7083333333333334,0.4890521861421669,0.8738479114763087
+GPT-5.2,derm_plus_clin,all460,1,benign,other benign,specificity,7,12,0.5833333333333334,0.2766696856821058,0.8483477701915698
+GPT-5.2,derm_plus_clin,all460,2,malignant,melanoma,sensitivity,23,29,0.7931034482758621,0.6027530507727604,0.9200581511239199
+GPT-5.2,derm_plus_clin,all460,2,malignant,BCC,sensitivity,14,17,0.8235294117647058,0.5656821271557161,0.962014931929374
+GPT-5.2,derm_plus_clin,all460,2,malignant,SCC,sensitivity,1,2,0.5,0.01257911709342505,0.9874208829065749
+GPT-5.2,derm_plus_clin,all460,2,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.2,derm_plus_clin,all460,2,benign,nevus,specificity,23,32,0.71875,0.5325289003570655,0.8625430967044982
+GPT-5.2,derm_plus_clin,all460,2,benign,benign keratinocytic,specificity,4,8,0.5,0.15701277048705795,0.842987229512942
+GPT-5.2,derm_plus_clin,all460,2,benign,other benign,specificity,4,4,1.0,0.3976353643835253,1.0
+GPT-5.2,derm_plus_clin,all460,3,malignant,melanoma,sensitivity,1,4,0.25,0.006309463209709866,0.8058795503167565
+GPT-5.2,derm_plus_clin,all460,3,malignant,BCC,sensitivity,13,30,0.43333333333333335,0.254607549903263,0.6257265493907793
+GPT-5.2,derm_plus_clin,all460,3,malignant,SCC,sensitivity,13,14,0.9285714285714286,0.6613155100681788,0.9981932193408746
+GPT-5.2,derm_plus_clin,all460,3,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.2,derm_plus_clin,all460,3,benign,nevus,specificity,8,11,0.7272727272727273,0.39025744042757876,0.9397822658270933
+GPT-5.2,derm_plus_clin,all460,3,benign,benign keratinocytic,specificity,13,27,0.48148148148148145,0.28667254813193965,0.6805034538666164
+GPT-5.2,derm_plus_clin,all460,3,benign,other benign,specificity,5,6,0.8333333333333334,0.35876542100232517,0.9957892554855106
+GPT-5.2,derm_plus_clin,all460,4,malignant,melanoma,sensitivity,1,1,1.0,0.025,1.0
+GPT-5.2,derm_plus_clin,all460,4,malignant,BCC,sensitivity,15,37,0.40540540540540543,0.2475423764766737,0.5790027506268804
+GPT-5.2,derm_plus_clin,all460,4,malignant,SCC,sensitivity,7,10,0.7,0.3475471499400027,0.9332604888222655
+GPT-5.2,derm_plus_clin,all460,4,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.2,derm_plus_clin,all460,4,benign,nevus,specificity,21,28,0.75,0.5512845484713915,0.8930920081707734
+GPT-5.2,derm_plus_clin,all460,4,benign,benign keratinocytic,specificity,5,12,0.4166666666666667,0.15165222980843013,0.7233303143178942
+GPT-5.2,derm_plus_clin,all460,4,benign,other benign,specificity,2,4,0.5,0.06758598648854294,0.932414013511457
+GPT-5.2,derm_plus_clin,all460,5,malignant,melanoma,sensitivity,0,5,0.0,0.0,0.5218237501049814
+GPT-5.2,derm_plus_clin,all460,5,malignant,BCC,sensitivity,21,37,0.5675675675675675,0.39488442141776015,0.7290206268187072
+GPT-5.2,derm_plus_clin,all460,5,malignant,SCC,sensitivity,4,6,0.6666666666666666,0.22277809550351213,0.9567281317072583
+GPT-5.2,derm_plus_clin,all460,5,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.2,derm_plus_clin,all460,5,benign,nevus,specificity,12,20,0.6,0.36054258730748967,0.8088099392746928
+GPT-5.2,derm_plus_clin,all460,5,benign,benign keratinocytic,specificity,6,8,0.75,0.3491442055871758,0.9681459737500557
+GPT-5.2,derm_plus_clin,all460,5,benign,other benign,specificity,11,16,0.6875,0.41337936354864135,0.8898300452828825
+GPT-5.2,derm_plus_clin,all460,all,malignant,melanoma,sensitivity,38,55,0.6909090909090909,0.5518702546562255,0.8085535885663785
+GPT-5.2,derm_plus_clin,all460,all,malignant,BCC,sensitivity,81,141,0.574468085106383,0.48847558973787625,0.6572650611388969
+GPT-5.2,derm_plus_clin,all460,all,malignant,SCC,sensitivity,26,33,0.7878787878787878,0.6109190803258864,0.9101957554572986
+GPT-5.2,derm_plus_clin,all460,all,malignant,collision_malignant,sensitivity,1,1,1.0,0.025,1.0
+GPT-5.2,derm_plus_clin,all460,all,benign,nevus,specificity,78,109,0.7155963302752294,0.6212193613493975,0.7978930958476038
+GPT-5.2,derm_plus_clin,all460,all,benign,benign keratinocytic,specificity,45,79,0.569620253164557,0.45328583538068007,0.6805764526913778
+GPT-5.2,derm_plus_clin,all460,all,benign,other benign,specificity,29,42,0.6904761904761905,0.5291393710678833,0.8237789173580449
+GPT-5.2,derm_plus_clin,astra200,1,malignant,melanoma,sensitivity,5,6,0.8333333333333334,0.35876542100232517,0.9957892554855106
+GPT-5.2,derm_plus_clin,astra200,1,malignant,BCC,sensitivity,11,13,0.8461538461538461,0.5455289443234422,0.9807933280174715
+GPT-5.2,derm_plus_clin,astra200,1,malignant,SCC,sensitivity,1,1,1.0,0.025,1.0
+GPT-5.2,derm_plus_clin,astra200,1,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.2,derm_plus_clin,astra200,1,benign,nevus,specificity,7,8,0.875,0.47349032912479344,0.9968402764687481
+GPT-5.2,derm_plus_clin,astra200,1,benign,benign keratinocytic,specificity,7,9,0.7777777777777778,0.39990642628368783,0.9718550265221018
+GPT-5.2,derm_plus_clin,astra200,1,benign,other benign,specificity,1,4,0.25,0.006309463209709866,0.8058795503167565
+GPT-5.2,derm_plus_clin,astra200,2,malignant,melanoma,sensitivity,8,9,0.8888888888888888,0.517503485082663,0.9971908632534008
+GPT-5.2,derm_plus_clin,astra200,2,malignant,BCC,sensitivity,6,7,0.8571428571428571,0.4212768029568048,0.9963897031380994
+GPT-5.2,derm_plus_clin,astra200,2,malignant,SCC,sensitivity,0,1,0.0,0.0,0.975
+GPT-5.2,derm_plus_clin,astra200,2,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.2,derm_plus_clin,astra200,2,benign,nevus,specificity,11,17,0.6470588235294118,0.3832836634434029,0.857902516889779
+GPT-5.2,derm_plus_clin,astra200,2,benign,benign keratinocytic,specificity,2,4,0.5,0.06758598648854294,0.932414013511457
+GPT-5.2,derm_plus_clin,astra200,2,benign,other benign,specificity,4,4,1.0,0.3976353643835253,1.0
+GPT-5.2,derm_plus_clin,astra200,3,malignant,melanoma,sensitivity,0,2,0.0,0.0,0.841886116991581
+GPT-5.2,derm_plus_clin,astra200,3,malignant,BCC,sensitivity,7,16,0.4375,0.19753414053266785,0.7012231009168222
+GPT-5.2,derm_plus_clin,astra200,3,malignant,SCC,sensitivity,3,3,1.0,0.2924017738212866,1.0
+GPT-5.2,derm_plus_clin,astra200,3,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.2,derm_plus_clin,astra200,3,benign,nevus,specificity,3,4,0.75,0.19412044968324338,0.9936905367902902
+GPT-5.2,derm_plus_clin,astra200,3,benign,benign keratinocytic,specificity,7,10,0.7,0.3475471499400027,0.9332604888222655
+GPT-5.2,derm_plus_clin,astra200,3,benign,other benign,specificity,2,3,0.6666666666666666,0.09429932405024609,0.9915962413403874
+GPT-5.2,derm_plus_clin,astra200,4,malignant,melanoma,sensitivity,0,0,,,
+GPT-5.2,derm_plus_clin,astra200,4,malignant,BCC,sensitivity,7,15,0.4666666666666667,0.21266672951930787,0.7341386527226034
+GPT-5.2,derm_plus_clin,astra200,4,malignant,SCC,sensitivity,2,2,1.0,0.15811388300841897,1.0
+GPT-5.2,derm_plus_clin,astra200,4,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.2,derm_plus_clin,astra200,4,benign,nevus,specificity,11,13,0.8461538461538461,0.5455289443234422,0.9807933280174715
+GPT-5.2,derm_plus_clin,astra200,4,benign,benign keratinocytic,specificity,1,5,0.2,0.0050507633794680575,0.7164179361180895
+GPT-5.2,derm_plus_clin,astra200,4,benign,other benign,specificity,1,2,0.5,0.01257911709342505,0.9874208829065749
+GPT-5.2,derm_plus_clin,astra200,5,malignant,melanoma,sensitivity,0,2,0.0,0.0,0.841886116991581
+GPT-5.2,derm_plus_clin,astra200,5,malignant,BCC,sensitivity,10,19,0.5263157894736842,0.2886432479169988,0.7555253105338039
+GPT-5.2,derm_plus_clin,astra200,5,malignant,SCC,sensitivity,2,2,1.0,0.15811388300841897,1.0
+GPT-5.2,derm_plus_clin,astra200,5,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.2,derm_plus_clin,astra200,5,benign,nevus,specificity,3,8,0.375,0.08523341413725354,0.7551367836334484
+GPT-5.2,derm_plus_clin,astra200,5,benign,benign keratinocytic,specificity,4,4,1.0,0.3976353643835253,1.0
+GPT-5.2,derm_plus_clin,astra200,5,benign,other benign,specificity,4,7,0.5714285714285714,0.184051567640083,0.9010117215574921
+GPT-5.2,derm_plus_clin,astra200,all,malignant,melanoma,sensitivity,13,19,0.6842105263157895,0.43449843115384906,0.8742393641270166
+GPT-5.2,derm_plus_clin,astra200,all,malignant,BCC,sensitivity,41,70,0.5857142857142857,0.46166163321854137,0.7022790387650932
+GPT-5.2,derm_plus_clin,astra200,all,malignant,SCC,sensitivity,8,9,0.8888888888888888,0.517503485082663,0.9971908632534008
+GPT-5.2,derm_plus_clin,astra200,all,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.2,derm_plus_clin,astra200,all,benign,nevus,specificity,35,50,0.7,0.5539176743388218,0.821382154335853
+GPT-5.2,derm_plus_clin,astra200,all,benign,benign keratinocytic,specificity,21,32,0.65625,0.4680689637197313,0.8142809082834338
+GPT-5.2,derm_plus_clin,astra200,all,benign,other benign,specificity,12,20,0.6,0.36054258730748967,0.8088099392746928
+GPT-5.6 Luna,derm_only,all460,1,malignant,melanoma,sensitivity,13,16,0.8125,0.5435434537683883,0.9595262660940541
+GPT-5.6 Luna,derm_only,all460,1,malignant,BCC,sensitivity,20,20,1.0,0.8315665290169146,1.0
+GPT-5.6 Luna,derm_only,all460,1,malignant,SCC,sensitivity,1,1,1.0,0.025,1.0
+GPT-5.6 Luna,derm_only,all460,1,malignant,collision_malignant,sensitivity,1,1,1.0,0.025,1.0
+GPT-5.6 Luna,derm_only,all460,1,benign,nevus,specificity,6,18,0.3333333333333333,0.13342740250612353,0.5900747618279255
+GPT-5.6 Luna,derm_only,all460,1,benign,benign keratinocytic,specificity,9,24,0.375,0.18799292819600225,0.594063615992056
+GPT-5.6 Luna,derm_only,all460,1,benign,other benign,specificity,3,12,0.25,0.05486064452799272,0.5718584618781891
+GPT-5.6 Luna,derm_only,all460,2,malignant,melanoma,sensitivity,24,29,0.8275862068965517,0.6422524455853559,0.9415439170273656
+GPT-5.6 Luna,derm_only,all460,2,malignant,BCC,sensitivity,16,17,0.9411764705882353,0.7131106033327794,0.9985118256087334
+GPT-5.6 Luna,derm_only,all460,2,malignant,SCC,sensitivity,2,2,1.0,0.15811388300841897,1.0
+GPT-5.6 Luna,derm_only,all460,2,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.6 Luna,derm_only,all460,2,benign,nevus,specificity,16,32,0.5,0.318874964234164,0.681125035765836
+GPT-5.6 Luna,derm_only,all460,2,benign,benign keratinocytic,specificity,2,8,0.25,0.031854026249944226,0.6508557944128242
+GPT-5.6 Luna,derm_only,all460,2,benign,other benign,specificity,4,4,1.0,0.3976353643835253,1.0
+GPT-5.6 Luna,derm_only,all460,3,malignant,melanoma,sensitivity,1,4,0.25,0.006309463209709866,0.8058795503167565
+GPT-5.6 Luna,derm_only,all460,3,malignant,BCC,sensitivity,20,30,0.6666666666666666,0.47187995521011944,0.8271257784739607
+GPT-5.6 Luna,derm_only,all460,3,malignant,SCC,sensitivity,13,14,0.9285714285714286,0.6613155100681788,0.9981932193408746
+GPT-5.6 Luna,derm_only,all460,3,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.6 Luna,derm_only,all460,3,benign,nevus,specificity,4,11,0.36363636363636365,0.10926344381909811,0.6920952849883228
+GPT-5.6 Luna,derm_only,all460,3,benign,benign keratinocytic,specificity,6,27,0.2222222222222222,0.08621693994756671,0.42258306004437896
+GPT-5.6 Luna,derm_only,all460,3,benign,other benign,specificity,4,6,0.6666666666666666,0.22277809550351213,0.9567281317072583
+GPT-5.6 Luna,derm_only,all460,4,malignant,melanoma,sensitivity,1,1,1.0,0.025,1.0
+GPT-5.6 Luna,derm_only,all460,4,malignant,BCC,sensitivity,25,37,0.6756756756756757,0.5021467164866031,0.8198613519479433
+GPT-5.6 Luna,derm_only,all460,4,malignant,SCC,sensitivity,8,10,0.8,0.4439045376923585,0.9747892736731666
+GPT-5.6 Luna,derm_only,all460,4,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.6 Luna,derm_only,all460,4,benign,nevus,specificity,13,28,0.4642857142857143,0.27510856029659614,0.6613009238854
+GPT-5.6 Luna,derm_only,all460,4,benign,benign keratinocytic,specificity,4,12,0.3333333333333333,0.09924609114958328,0.6511244935811844
+GPT-5.6 Luna,derm_only,all460,4,benign,other benign,specificity,2,4,0.5,0.06758598648854294,0.932414013511457
+GPT-5.6 Luna,derm_only,all460,5,malignant,melanoma,sensitivity,3,5,0.6,0.14663279963467313,0.9472550494736831
+GPT-5.6 Luna,derm_only,all460,5,malignant,BCC,sensitivity,30,37,0.8108108108108109,0.6484476216307459,0.9203788791471231
+GPT-5.6 Luna,derm_only,all460,5,malignant,SCC,sensitivity,5,6,0.8333333333333334,0.35876542100232517,0.9957892554855106
+GPT-5.6 Luna,derm_only,all460,5,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.6 Luna,derm_only,all460,5,benign,nevus,specificity,6,20,0.3,0.11893159040572766,0.5427891822762891
+GPT-5.6 Luna,derm_only,all460,5,benign,benign keratinocytic,specificity,3,8,0.375,0.08523341413725354,0.7551367836334484
+GPT-5.6 Luna,derm_only,all460,5,benign,other benign,specificity,8,16,0.5,0.24651011149057533,0.7534898885094247
+GPT-5.6 Luna,derm_only,all460,all,malignant,melanoma,sensitivity,42,55,0.7636363636363637,0.6298049173708338,0.8677210050158716
+GPT-5.6 Luna,derm_only,all460,all,malignant,BCC,sensitivity,111,141,0.7872340425531915,0.7104059403733993,0.8516066288437756
+GPT-5.6 Luna,derm_only,all460,all,malignant,SCC,sensitivity,29,33,0.8787878787878788,0.7179837714627797,0.9659671185770213
+GPT-5.6 Luna,derm_only,all460,all,malignant,collision_malignant,sensitivity,1,1,1.0,0.025,1.0
+GPT-5.6 Luna,derm_only,all460,all,benign,nevus,specificity,45,109,0.41284403669724773,0.3193799429794063,0.5111663373215568
+GPT-5.6 Luna,derm_only,all460,all,benign,benign keratinocytic,specificity,24,79,0.3037974683544304,0.2052896969803912,0.41753711321210085
+GPT-5.6 Luna,derm_only,all460,all,benign,other benign,specificity,21,42,0.5,0.3419475770509645,0.6580524229490354
+GPT-5.6 Luna,derm_only,astra200,1,malignant,melanoma,sensitivity,5,6,0.8333333333333334,0.35876542100232517,0.9957892554855106
+GPT-5.6 Luna,derm_only,astra200,1,malignant,BCC,sensitivity,13,13,1.0,0.752947361999529,1.0
+GPT-5.6 Luna,derm_only,astra200,1,malignant,SCC,sensitivity,1,1,1.0,0.025,1.0
+GPT-5.6 Luna,derm_only,astra200,1,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.6 Luna,derm_only,astra200,1,benign,nevus,specificity,4,8,0.5,0.15701277048705795,0.842987229512942
+GPT-5.6 Luna,derm_only,astra200,1,benign,benign keratinocytic,specificity,3,9,0.3333333333333333,0.07485463141969183,0.7007049437914596
+GPT-5.6 Luna,derm_only,astra200,1,benign,other benign,specificity,0,4,0.0,0.0,0.6023646356164746
+GPT-5.6 Luna,derm_only,astra200,2,malignant,melanoma,sensitivity,8,9,0.8888888888888888,0.517503485082663,0.9971908632534008
+GPT-5.6 Luna,derm_only,astra200,2,malignant,BCC,sensitivity,7,7,1.0,0.5903836027749966,1.0
+GPT-5.6 Luna,derm_only,astra200,2,malignant,SCC,sensitivity,1,1,1.0,0.025,1.0
+GPT-5.6 Luna,derm_only,astra200,2,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.6 Luna,derm_only,astra200,2,benign,nevus,specificity,7,17,0.4117647058823529,0.18443696178394667,0.6707528460532426
+GPT-5.6 Luna,derm_only,astra200,2,benign,benign keratinocytic,specificity,1,4,0.25,0.006309463209709866,0.8058795503167565
+GPT-5.6 Luna,derm_only,astra200,2,benign,other benign,specificity,4,4,1.0,0.3976353643835253,1.0
+GPT-5.6 Luna,derm_only,astra200,3,malignant,melanoma,sensitivity,0,2,0.0,0.0,0.841886116991581
+GPT-5.6 Luna,derm_only,astra200,3,malignant,BCC,sensitivity,12,16,0.75,0.4762291801038727,0.9273379617471178
+GPT-5.6 Luna,derm_only,astra200,3,malignant,SCC,sensitivity,3,3,1.0,0.2924017738212866,1.0
+GPT-5.6 Luna,derm_only,astra200,3,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.6 Luna,derm_only,astra200,3,benign,nevus,specificity,1,4,0.25,0.006309463209709866,0.8058795503167565
+GPT-5.6 Luna,derm_only,astra200,3,benign,benign keratinocytic,specificity,4,10,0.4,0.12155225811982719,0.7376219233930549
+GPT-5.6 Luna,derm_only,astra200,3,benign,other benign,specificity,3,3,1.0,0.2924017738212866,1.0
+GPT-5.6 Luna,derm_only,astra200,4,malignant,melanoma,sensitivity,0,0,,,
+GPT-5.6 Luna,derm_only,astra200,4,malignant,BCC,sensitivity,9,15,0.6,0.3228697662062816,0.8366356761404865
+GPT-5.6 Luna,derm_only,astra200,4,malignant,SCC,sensitivity,2,2,1.0,0.15811388300841897,1.0
+GPT-5.6 Luna,derm_only,astra200,4,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.6 Luna,derm_only,astra200,4,benign,nevus,specificity,8,13,0.6153846153846154,0.31577760291406304,0.8614206611098394
+GPT-5.6 Luna,derm_only,astra200,4,benign,benign keratinocytic,specificity,1,5,0.2,0.0050507633794680575,0.7164179361180895
+GPT-5.6 Luna,derm_only,astra200,4,benign,other benign,specificity,2,2,1.0,0.15811388300841897,1.0
+GPT-5.6 Luna,derm_only,astra200,5,malignant,melanoma,sensitivity,2,2,1.0,0.15811388300841897,1.0
+GPT-5.6 Luna,derm_only,astra200,5,malignant,BCC,sensitivity,15,19,0.7894736842105263,0.5443469181084943,0.9394754622907102
+GPT-5.6 Luna,derm_only,astra200,5,malignant,SCC,sensitivity,1,2,0.5,0.01257911709342505,0.9874208829065749
+GPT-5.6 Luna,derm_only,astra200,5,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.6 Luna,derm_only,astra200,5,benign,nevus,specificity,0,8,0.0,0.0,0.3694166475528192
+GPT-5.6 Luna,derm_only,astra200,5,benign,benign keratinocytic,specificity,1,4,0.25,0.006309463209709866,0.8058795503167565
+GPT-5.6 Luna,derm_only,astra200,5,benign,other benign,specificity,2,7,0.2857142857142857,0.03669256617608555,0.7095791362626572
+GPT-5.6 Luna,derm_only,astra200,all,malignant,melanoma,sensitivity,15,19,0.7894736842105263,0.5443469181084943,0.9394754622907102
+GPT-5.6 Luna,derm_only,astra200,all,malignant,BCC,sensitivity,56,70,0.8,0.6872643461041652,0.8861196379677923
+GPT-5.6 Luna,derm_only,astra200,all,malignant,SCC,sensitivity,8,9,0.8888888888888888,0.517503485082663,0.9971908632534008
+GPT-5.6 Luna,derm_only,astra200,all,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.6 Luna,derm_only,astra200,all,benign,nevus,specificity,20,50,0.4,0.2640783950945368,0.5482059715208196
+GPT-5.6 Luna,derm_only,astra200,all,benign,benign keratinocytic,specificity,10,32,0.3125,0.16118472408820053,0.5000775816321696
+GPT-5.6 Luna,derm_only,astra200,all,benign,other benign,specificity,11,20,0.55,0.31527813304054847,0.7694221032240758
+GPT-5.6 Luna,derm_plus_clin,all460,1,malignant,melanoma,sensitivity,10,16,0.625,0.35434609430207814,0.8480163249188779
+GPT-5.6 Luna,derm_plus_clin,all460,1,malignant,BCC,sensitivity,18,20,0.9,0.6830172859809177,0.9876514728297052
+GPT-5.6 Luna,derm_plus_clin,all460,1,malignant,SCC,sensitivity,1,1,1.0,0.025,1.0
+GPT-5.6 Luna,derm_plus_clin,all460,1,malignant,collision_malignant,sensitivity,1,1,1.0,0.025,1.0
+GPT-5.6 Luna,derm_plus_clin,all460,1,benign,nevus,specificity,11,18,0.6111111111111112,0.3574512058930626,0.8270141452102482
+GPT-5.6 Luna,derm_plus_clin,all460,1,benign,benign keratinocytic,specificity,14,24,0.5833333333333334,0.36643064565636235,0.7789030946533215
+GPT-5.6 Luna,derm_plus_clin,all460,1,benign,other benign,specificity,7,12,0.5833333333333334,0.2766696856821058,0.8483477701915698
+GPT-5.6 Luna,derm_plus_clin,all460,2,malignant,melanoma,sensitivity,24,29,0.8275862068965517,0.6422524455853559,0.9415439170273656
+GPT-5.6 Luna,derm_plus_clin,all460,2,malignant,BCC,sensitivity,16,17,0.9411764705882353,0.7131106033327794,0.9985118256087334
+GPT-5.6 Luna,derm_plus_clin,all460,2,malignant,SCC,sensitivity,1,2,0.5,0.01257911709342505,0.9874208829065749
+GPT-5.6 Luna,derm_plus_clin,all460,2,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.6 Luna,derm_plus_clin,all460,2,benign,nevus,specificity,20,32,0.625,0.43692245509692657,0.7889996835760071
+GPT-5.6 Luna,derm_plus_clin,all460,2,benign,benign keratinocytic,specificity,3,8,0.375,0.08523341413725354,0.7551367836334484
+GPT-5.6 Luna,derm_plus_clin,all460,2,benign,other benign,specificity,4,4,1.0,0.3976353643835253,1.0
+GPT-5.6 Luna,derm_plus_clin,all460,3,malignant,melanoma,sensitivity,3,4,0.75,0.19412044968324338,0.9936905367902902
+GPT-5.6 Luna,derm_plus_clin,all460,3,malignant,BCC,sensitivity,17,30,0.5666666666666667,0.37427345060922074,0.745392450096737
+GPT-5.6 Luna,derm_plus_clin,all460,3,malignant,SCC,sensitivity,13,14,0.9285714285714286,0.6613155100681788,0.9981932193408746
+GPT-5.6 Luna,derm_plus_clin,all460,3,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.6 Luna,derm_plus_clin,all460,3,benign,nevus,specificity,7,11,0.6363636363636364,0.30790471501167715,0.8907365561809019
+GPT-5.6 Luna,derm_plus_clin,all460,3,benign,benign keratinocytic,specificity,9,27,0.3333333333333333,0.16518817968731567,0.5396072860922572
+GPT-5.6 Luna,derm_plus_clin,all460,3,benign,other benign,specificity,6,6,1.0,0.5407418735600995,1.0
+GPT-5.6 Luna,derm_plus_clin,all460,4,malignant,melanoma,sensitivity,1,1,1.0,0.025,1.0
+GPT-5.6 Luna,derm_plus_clin,all460,4,malignant,BCC,sensitivity,23,37,0.6216216216216216,0.44756802245081245,0.7754238564195681
+GPT-5.6 Luna,derm_plus_clin,all460,4,malignant,SCC,sensitivity,9,10,0.9,0.5549838829718047,0.9974714214555382
+GPT-5.6 Luna,derm_plus_clin,all460,4,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.6 Luna,derm_plus_clin,all460,4,benign,nevus,specificity,17,28,0.6071428571428571,0.4057682064875632,0.784957170839039
+GPT-5.6 Luna,derm_plus_clin,all460,4,benign,benign keratinocytic,specificity,8,12,0.6666666666666666,0.34887550641881554,0.9007539088504167
+GPT-5.6 Luna,derm_plus_clin,all460,4,benign,other benign,specificity,3,4,0.75,0.19412044968324338,0.9936905367902902
+GPT-5.6 Luna,derm_plus_clin,all460,5,malignant,melanoma,sensitivity,3,5,0.6,0.14663279963467313,0.9472550494736831
+GPT-5.6 Luna,derm_plus_clin,all460,5,malignant,BCC,sensitivity,32,37,0.8648648648648649,0.7122522026894278,0.954628007658006
+GPT-5.6 Luna,derm_plus_clin,all460,5,malignant,SCC,sensitivity,4,6,0.6666666666666666,0.22277809550351213,0.9567281317072583
+GPT-5.6 Luna,derm_plus_clin,all460,5,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.6 Luna,derm_plus_clin,all460,5,benign,nevus,specificity,12,20,0.6,0.36054258730748967,0.8088099392746928
+GPT-5.6 Luna,derm_plus_clin,all460,5,benign,benign keratinocytic,specificity,3,8,0.375,0.08523341413725354,0.7551367836334484
+GPT-5.6 Luna,derm_plus_clin,all460,5,benign,other benign,specificity,9,16,0.5625,0.2987768990831778,0.8024658594673321
+GPT-5.6 Luna,derm_plus_clin,all460,all,malignant,melanoma,sensitivity,41,55,0.7454545454545455,0.6099715573430049,0.8532995544970721
+GPT-5.6 Luna,derm_plus_clin,all460,all,malignant,BCC,sensitivity,106,141,0.75177304964539,0.6720537256248418,0.8206091456536857
+GPT-5.6 Luna,derm_plus_clin,all460,all,malignant,SCC,sensitivity,28,33,0.8484848484848485,0.6810101802895636,0.9489113006439188
+GPT-5.6 Luna,derm_plus_clin,all460,all,malignant,collision_malignant,sensitivity,1,1,1.0,0.025,1.0
+GPT-5.6 Luna,derm_plus_clin,all460,all,benign,nevus,specificity,67,109,0.6146788990825688,0.5166281715735537,0.7063329875008106
+GPT-5.6 Luna,derm_plus_clin,all460,all,benign,benign keratinocytic,specificity,37,79,0.46835443037974683,0.3551044537714435,0.5840478199097001
+GPT-5.6 Luna,derm_plus_clin,all460,all,benign,other benign,specificity,29,42,0.6904761904761905,0.5291393710678833,0.8237789173580449
+GPT-5.6 Luna,derm_plus_clin,astra200,1,malignant,melanoma,sensitivity,3,6,0.5,0.11811724875702521,0.8818827512429748
+GPT-5.6 Luna,derm_plus_clin,astra200,1,malignant,BCC,sensitivity,12,13,0.9230769230769231,0.6397025647321225,0.9980543715026533
+GPT-5.6 Luna,derm_plus_clin,astra200,1,malignant,SCC,sensitivity,1,1,1.0,0.025,1.0
+GPT-5.6 Luna,derm_plus_clin,astra200,1,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.6 Luna,derm_plus_clin,astra200,1,benign,nevus,specificity,5,8,0.625,0.2448632163665516,0.9147665858627464
+GPT-5.6 Luna,derm_plus_clin,astra200,1,benign,benign keratinocytic,specificity,5,9,0.5555555555555556,0.212008506778868,0.8630043377348335
+GPT-5.6 Luna,derm_plus_clin,astra200,1,benign,other benign,specificity,1,4,0.25,0.006309463209709866,0.8058795503167565
+GPT-5.6 Luna,derm_plus_clin,astra200,2,malignant,melanoma,sensitivity,7,9,0.7777777777777778,0.39990642628368783,0.9718550265221018
+GPT-5.6 Luna,derm_plus_clin,astra200,2,malignant,BCC,sensitivity,7,7,1.0,0.5903836027749966,1.0
+GPT-5.6 Luna,derm_plus_clin,astra200,2,malignant,SCC,sensitivity,0,1,0.0,0.0,0.975
+GPT-5.6 Luna,derm_plus_clin,astra200,2,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.6 Luna,derm_plus_clin,astra200,2,benign,nevus,specificity,9,17,0.5294117647058824,0.27811830033110657,0.7701673127340096
+GPT-5.6 Luna,derm_plus_clin,astra200,2,benign,benign keratinocytic,specificity,2,4,0.5,0.06758598648854294,0.932414013511457
+GPT-5.6 Luna,derm_plus_clin,astra200,2,benign,other benign,specificity,4,4,1.0,0.3976353643835253,1.0
+GPT-5.6 Luna,derm_plus_clin,astra200,3,malignant,melanoma,sensitivity,1,2,0.5,0.01257911709342505,0.9874208829065749
+GPT-5.6 Luna,derm_plus_clin,astra200,3,malignant,BCC,sensitivity,10,16,0.625,0.35434609430207814,0.8480163249188779
+GPT-5.6 Luna,derm_plus_clin,astra200,3,malignant,SCC,sensitivity,3,3,1.0,0.2924017738212866,1.0
+GPT-5.6 Luna,derm_plus_clin,astra200,3,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.6 Luna,derm_plus_clin,astra200,3,benign,nevus,specificity,1,4,0.25,0.006309463209709866,0.8058795503167565
+GPT-5.6 Luna,derm_plus_clin,astra200,3,benign,benign keratinocytic,specificity,4,10,0.4,0.12155225811982719,0.7376219233930549
+GPT-5.6 Luna,derm_plus_clin,astra200,3,benign,other benign,specificity,3,3,1.0,0.2924017738212866,1.0
+GPT-5.6 Luna,derm_plus_clin,astra200,4,malignant,melanoma,sensitivity,0,0,,,
+GPT-5.6 Luna,derm_plus_clin,astra200,4,malignant,BCC,sensitivity,9,15,0.6,0.3228697662062816,0.8366356761404865
+GPT-5.6 Luna,derm_plus_clin,astra200,4,malignant,SCC,sensitivity,2,2,1.0,0.15811388300841897,1.0
+GPT-5.6 Luna,derm_plus_clin,astra200,4,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.6 Luna,derm_plus_clin,astra200,4,benign,nevus,specificity,10,13,0.7692307692307693,0.461868460765959,0.9496189265088485
+GPT-5.6 Luna,derm_plus_clin,astra200,4,benign,benign keratinocytic,specificity,3,5,0.6,0.14663279963467313,0.9472550494736831
+GPT-5.6 Luna,derm_plus_clin,astra200,4,benign,other benign,specificity,2,2,1.0,0.15811388300841897,1.0
+GPT-5.6 Luna,derm_plus_clin,astra200,5,malignant,melanoma,sensitivity,2,2,1.0,0.15811388300841897,1.0
+GPT-5.6 Luna,derm_plus_clin,astra200,5,malignant,BCC,sensitivity,17,19,0.8947368421052632,0.668623335543234,0.9869878356282226
+GPT-5.6 Luna,derm_plus_clin,astra200,5,malignant,SCC,sensitivity,1,2,0.5,0.01257911709342505,0.9874208829065749
+GPT-5.6 Luna,derm_plus_clin,astra200,5,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.6 Luna,derm_plus_clin,astra200,5,benign,nevus,specificity,4,8,0.5,0.15701277048705795,0.842987229512942
+GPT-5.6 Luna,derm_plus_clin,astra200,5,benign,benign keratinocytic,specificity,1,4,0.25,0.006309463209709866,0.8058795503167565
+GPT-5.6 Luna,derm_plus_clin,astra200,5,benign,other benign,specificity,4,7,0.5714285714285714,0.184051567640083,0.9010117215574921
+GPT-5.6 Luna,derm_plus_clin,astra200,all,malignant,melanoma,sensitivity,13,19,0.6842105263157895,0.43449843115384906,0.8742393641270166
+GPT-5.6 Luna,derm_plus_clin,astra200,all,malignant,BCC,sensitivity,55,70,0.7857142857142857,0.6713148547210506,0.874816428507753
+GPT-5.6 Luna,derm_plus_clin,astra200,all,malignant,SCC,sensitivity,7,9,0.7777777777777778,0.39990642628368783,0.9718550265221018
+GPT-5.6 Luna,derm_plus_clin,astra200,all,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-5.6 Luna,derm_plus_clin,astra200,all,benign,nevus,specificity,29,50,0.58,0.43206043506556574,0.7181177588763025
+GPT-5.6 Luna,derm_plus_clin,astra200,all,benign,benign keratinocytic,specificity,15,32,0.46875,0.2909398229060152,0.6525631907136071
+GPT-5.6 Luna,derm_plus_clin,astra200,all,benign,other benign,specificity,14,20,0.7,0.45721081772371086,0.8810684095942722
+GPT-6 Astra,derm_only,astra200,1,malignant,melanoma,sensitivity,5,6,0.8333333333333334,0.35876542100232517,0.9957892554855106
+GPT-6 Astra,derm_only,astra200,1,malignant,BCC,sensitivity,13,13,1.0,0.752947361999529,1.0
+GPT-6 Astra,derm_only,astra200,1,malignant,SCC,sensitivity,1,1,1.0,0.025,1.0
+GPT-6 Astra,derm_only,astra200,1,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-6 Astra,derm_only,astra200,1,benign,nevus,specificity,4,8,0.5,0.15701277048705795,0.842987229512942
+GPT-6 Astra,derm_only,astra200,1,benign,benign keratinocytic,specificity,3,9,0.3333333333333333,0.07485463141969183,0.7007049437914596
+GPT-6 Astra,derm_only,astra200,1,benign,other benign,specificity,0,4,0.0,0.0,0.6023646356164746
+GPT-6 Astra,derm_only,astra200,2,malignant,melanoma,sensitivity,8,9,0.8888888888888888,0.517503485082663,0.9971908632534008
+GPT-6 Astra,derm_only,astra200,2,malignant,BCC,sensitivity,7,7,1.0,0.5903836027749966,1.0
+GPT-6 Astra,derm_only,astra200,2,malignant,SCC,sensitivity,1,1,1.0,0.025,1.0
+GPT-6 Astra,derm_only,astra200,2,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-6 Astra,derm_only,astra200,2,benign,nevus,specificity,9,17,0.5294117647058824,0.27811830033110657,0.7701673127340096
+GPT-6 Astra,derm_only,astra200,2,benign,benign keratinocytic,specificity,1,4,0.25,0.006309463209709866,0.8058795503167565
+GPT-6 Astra,derm_only,astra200,2,benign,other benign,specificity,4,4,1.0,0.3976353643835253,1.0
+GPT-6 Astra,derm_only,astra200,3,malignant,melanoma,sensitivity,2,2,1.0,0.15811388300841897,1.0
+GPT-6 Astra,derm_only,astra200,3,malignant,BCC,sensitivity,15,16,0.9375,0.697679261565468,0.9984188882772341
+GPT-6 Astra,derm_only,astra200,3,malignant,SCC,sensitivity,3,3,1.0,0.2924017738212866,1.0
+GPT-6 Astra,derm_only,astra200,3,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-6 Astra,derm_only,astra200,3,benign,nevus,specificity,2,4,0.5,0.06758598648854294,0.932414013511457
+GPT-6 Astra,derm_only,astra200,3,benign,benign keratinocytic,specificity,1,10,0.1,0.0025285785444617848,0.4450161170281954
+GPT-6 Astra,derm_only,astra200,3,benign,other benign,specificity,1,3,0.3333333333333333,0.008403758659612636,0.9057006759497539
+GPT-6 Astra,derm_only,astra200,4,malignant,melanoma,sensitivity,0,0,,,
+GPT-6 Astra,derm_only,astra200,4,malignant,BCC,sensitivity,14,15,0.9333333333333333,0.6805154334216966,0.9983135697586473
+GPT-6 Astra,derm_only,astra200,4,malignant,SCC,sensitivity,2,2,1.0,0.15811388300841897,1.0
+GPT-6 Astra,derm_only,astra200,4,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-6 Astra,derm_only,astra200,4,benign,nevus,specificity,10,13,0.7692307692307693,0.461868460765959,0.9496189265088485
+GPT-6 Astra,derm_only,astra200,4,benign,benign keratinocytic,specificity,2,5,0.4,0.052744950526316906,0.8533672003653268
+GPT-6 Astra,derm_only,astra200,4,benign,other benign,specificity,0,2,0.0,0.0,0.841886116991581
+GPT-6 Astra,derm_only,astra200,5,malignant,melanoma,sensitivity,2,2,1.0,0.15811388300841897,1.0
+GPT-6 Astra,derm_only,astra200,5,malignant,BCC,sensitivity,19,19,1.0,0.8235330881930346,1.0
+GPT-6 Astra,derm_only,astra200,5,malignant,SCC,sensitivity,2,2,1.0,0.15811388300841897,1.0
+GPT-6 Astra,derm_only,astra200,5,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-6 Astra,derm_only,astra200,5,benign,nevus,specificity,2,8,0.25,0.031854026249944226,0.6508557944128242
+GPT-6 Astra,derm_only,astra200,5,benign,benign keratinocytic,specificity,0,4,0.0,0.0,0.6023646356164746
+GPT-6 Astra,derm_only,astra200,5,benign,other benign,specificity,2,7,0.2857142857142857,0.03669256617608555,0.7095791362626572
+GPT-6 Astra,derm_only,astra200,all,malignant,melanoma,sensitivity,17,19,0.8947368421052632,0.668623335543234,0.9869878356282226
+GPT-6 Astra,derm_only,astra200,all,malignant,BCC,sensitivity,68,70,0.9714285714285714,0.9005710699078315,0.9965209429289579
+GPT-6 Astra,derm_only,astra200,all,malignant,SCC,sensitivity,9,9,1.0,0.6637328831200572,1.0
+GPT-6 Astra,derm_only,astra200,all,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-6 Astra,derm_only,astra200,all,benign,nevus,specificity,27,50,0.54,0.3932419761169223,0.6818508214313913
+GPT-6 Astra,derm_only,astra200,all,benign,benign keratinocytic,specificity,7,32,0.21875,0.09277153228471931,0.39972826371210757
+GPT-6 Astra,derm_only,astra200,all,benign,other benign,specificity,7,20,0.35,0.15390920478454118,0.5921885345328282
+GPT-6 Astra,derm_plus_clin,astra200,1,malignant,melanoma,sensitivity,5,6,0.8333333333333334,0.35876542100232517,0.9957892554855106
+GPT-6 Astra,derm_plus_clin,astra200,1,malignant,BCC,sensitivity,13,13,1.0,0.752947361999529,1.0
+GPT-6 Astra,derm_plus_clin,astra200,1,malignant,SCC,sensitivity,1,1,1.0,0.025,1.0
+GPT-6 Astra,derm_plus_clin,astra200,1,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-6 Astra,derm_plus_clin,astra200,1,benign,nevus,specificity,6,8,0.75,0.3491442055871758,0.9681459737500557
+GPT-6 Astra,derm_plus_clin,astra200,1,benign,benign keratinocytic,specificity,5,9,0.5555555555555556,0.212008506778868,0.8630043377348335
+GPT-6 Astra,derm_plus_clin,astra200,1,benign,other benign,specificity,1,4,0.25,0.006309463209709866,0.8058795503167565
+GPT-6 Astra,derm_plus_clin,astra200,2,malignant,melanoma,sensitivity,6,9,0.6666666666666666,0.29929505620854036,0.9251453685803082
+GPT-6 Astra,derm_plus_clin,astra200,2,malignant,BCC,sensitivity,7,7,1.0,0.5903836027749966,1.0
+GPT-6 Astra,derm_plus_clin,astra200,2,malignant,SCC,sensitivity,1,1,1.0,0.025,1.0
+GPT-6 Astra,derm_plus_clin,astra200,2,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-6 Astra,derm_plus_clin,astra200,2,benign,nevus,specificity,11,17,0.6470588235294118,0.3832836634434029,0.857902516889779
+GPT-6 Astra,derm_plus_clin,astra200,2,benign,benign keratinocytic,specificity,2,4,0.5,0.06758598648854294,0.932414013511457
+GPT-6 Astra,derm_plus_clin,astra200,2,benign,other benign,specificity,4,4,1.0,0.3976353643835253,1.0
+GPT-6 Astra,derm_plus_clin,astra200,3,malignant,melanoma,sensitivity,2,2,1.0,0.15811388300841897,1.0
+GPT-6 Astra,derm_plus_clin,astra200,3,malignant,BCC,sensitivity,15,16,0.9375,0.697679261565468,0.9984188882772341
+GPT-6 Astra,derm_plus_clin,astra200,3,malignant,SCC,sensitivity,3,3,1.0,0.2924017738212866,1.0
+GPT-6 Astra,derm_plus_clin,astra200,3,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-6 Astra,derm_plus_clin,astra200,3,benign,nevus,specificity,2,4,0.5,0.06758598648854294,0.932414013511457
+GPT-6 Astra,derm_plus_clin,astra200,3,benign,benign keratinocytic,specificity,3,10,0.3,0.06673951117773447,0.6524528500599973
+GPT-6 Astra,derm_plus_clin,astra200,3,benign,other benign,specificity,2,3,0.6666666666666666,0.09429932405024609,0.9915962413403874
+GPT-6 Astra,derm_plus_clin,astra200,4,malignant,melanoma,sensitivity,0,0,,,
+GPT-6 Astra,derm_plus_clin,astra200,4,malignant,BCC,sensitivity,15,15,1.0,0.7819806390894659,1.0
+GPT-6 Astra,derm_plus_clin,astra200,4,malignant,SCC,sensitivity,2,2,1.0,0.15811388300841897,1.0
+GPT-6 Astra,derm_plus_clin,astra200,4,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-6 Astra,derm_plus_clin,astra200,4,benign,nevus,specificity,11,13,0.8461538461538461,0.5455289443234422,0.9807933280174715
+GPT-6 Astra,derm_plus_clin,astra200,4,benign,benign keratinocytic,specificity,0,5,0.0,0.0,0.5218237501049814
+GPT-6 Astra,derm_plus_clin,astra200,4,benign,other benign,specificity,2,2,1.0,0.15811388300841897,1.0
+GPT-6 Astra,derm_plus_clin,astra200,5,malignant,melanoma,sensitivity,1,2,0.5,0.01257911709342505,0.9874208829065749
+GPT-6 Astra,derm_plus_clin,astra200,5,malignant,BCC,sensitivity,19,19,1.0,0.8235330881930346,1.0
+GPT-6 Astra,derm_plus_clin,astra200,5,malignant,SCC,sensitivity,2,2,1.0,0.15811388300841897,1.0
+GPT-6 Astra,derm_plus_clin,astra200,5,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-6 Astra,derm_plus_clin,astra200,5,benign,nevus,specificity,3,8,0.375,0.08523341413725354,0.7551367836334484
+GPT-6 Astra,derm_plus_clin,astra200,5,benign,benign keratinocytic,specificity,0,4,0.0,0.0,0.6023646356164746
+GPT-6 Astra,derm_plus_clin,astra200,5,benign,other benign,specificity,2,7,0.2857142857142857,0.03669256617608555,0.7095791362626572
+GPT-6 Astra,derm_plus_clin,astra200,all,malignant,melanoma,sensitivity,14,19,0.7368421052631579,0.48797065465412726,0.9085342150923335
+GPT-6 Astra,derm_plus_clin,astra200,all,malignant,BCC,sensitivity,69,70,0.9857142857142858,0.9229562376632335,0.9996383824281968
+GPT-6 Astra,derm_plus_clin,astra200,all,malignant,SCC,sensitivity,9,9,1.0,0.6637328831200572,1.0
+GPT-6 Astra,derm_plus_clin,astra200,all,malignant,collision_malignant,sensitivity,0,0,,,
+GPT-6 Astra,derm_plus_clin,astra200,all,benign,nevus,specificity,33,50,0.66,0.5123475122784118,0.7879452865646183
+GPT-6 Astra,derm_plus_clin,astra200,all,benign,benign keratinocytic,specificity,10,32,0.3125,0.16118472408820053,0.5000775816321696
+GPT-6 Astra,derm_plus_clin,astra200,all,benign,other benign,specificity,11,20,0.55,0.31527813304054847,0.7694221032240758

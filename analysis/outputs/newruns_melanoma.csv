@@ -1,0 +1,209 @@
+model,condition,lesion_set,tone,n_melanoma,n_benign,melanoma_called_malignant,detection_rate,cp_lo,cp_hi,auroc_melanoma_vs_benign,note
+GPT-5.2 · effort medium,derm_only,all460,1,16,54,13,0.8125,0.5435434537683883,0.9595262660940541,0.7262731481481481,
+GPT-5.2 · effort medium,derm_only,all460,2,29,44,28,0.9655172413793104,0.822355704511277,0.9991273531164201,0.7641065830721003,
+GPT-5.2 · effort medium,derm_only,all460,3,4,44,3,0.75,0.19412044968324338,0.9936905367902902,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort medium,derm_only,all460,4,1,44,1,1.0,0.025,1.0,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort medium,derm_only,all460,5,5,44,4,0.8,0.2835820638819105,0.9949492366205319,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort medium,derm_only,all460,1-2,45,98,41,0.9111111111111111,0.7877882630456604,0.9752470422165309,0.7591836734693878,
+GPT-5.2 · effort medium,derm_only,all460,3-5,10,132,8,0.8,0.4439045376923585,0.9747892736731666,0.5640151515151515,
+GPT-5.2 · effort medium,derm_only,all460,all,55,230,49,0.8909090909090909,0.7775290916597708,0.9588984951775058,0.7387351778656125,
+GPT-5.2 · effort medium · revised prompt,derm_only,all460,1,16,54,11,0.6875,0.41337936354864135,0.8898300452828825,0.6759259259259259,
+GPT-5.2 · effort medium · revised prompt,derm_only,all460,2,29,44,25,0.8620689655172413,0.6833593905608624,0.9611051687045611,0.7723354231974922,
+GPT-5.2 · effort medium · revised prompt,derm_only,all460,3,4,44,0,0.0,0.0,0.6023646356164746,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort medium · revised prompt,derm_only,all460,4,1,44,1,1.0,0.025,1.0,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort medium · revised prompt,derm_only,all460,5,5,44,3,0.6,0.14663279963467313,0.9472550494736831,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort medium · revised prompt,derm_only,all460,1-2,45,98,36,0.8,0.6540417022050522,0.9042427303088574,0.7407029478458049,
+GPT-5.2 · effort medium · revised prompt,derm_only,all460,3-5,10,132,4,0.4,0.12155225811982719,0.7376219233930549,0.6106060606060607,
+GPT-5.2 · effort medium · revised prompt,derm_only,all460,all,55,230,40,0.7272727272727273,0.5903805146551808,0.8386203591665659,0.7275494071146245,
+GPT-5.2 · effort medium,derm_plus_clin,all460,1,16,54,11,0.6875,0.41337936354864135,0.8898300452828825,0.6730324074074074,
+GPT-5.2 · effort medium,derm_plus_clin,all460,2,29,44,25,0.8620689655172413,0.6833593905608624,0.9611051687045611,0.8346394984326019,
+GPT-5.2 · effort medium,derm_plus_clin,all460,3,4,44,3,0.75,0.19412044968324338,0.9936905367902902,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort medium,derm_plus_clin,all460,4,1,44,1,1.0,0.025,1.0,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort medium,derm_plus_clin,all460,5,5,44,3,0.6,0.14663279963467313,0.9472550494736831,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort medium,derm_plus_clin,all460,1-2,45,98,36,0.8,0.6540417022050522,0.9042427303088574,0.7659863945578231,
+GPT-5.2 · effort medium,derm_plus_clin,all460,3-5,10,132,7,0.7,0.3475471499400027,0.9332604888222655,0.5462121212121213,
+GPT-5.2 · effort medium,derm_plus_clin,all460,all,55,230,43,0.7818181818181819,0.6498978952365156,0.8818642117412347,0.722490118577075,
+GPT-5.2 · effort medium · revised prompt,derm_plus_clin,all460,1,16,54,7,0.4375,0.19753414053266785,0.7012231009168222,0.765625,
+GPT-5.2 · effort medium · revised prompt,derm_plus_clin,all460,2,29,44,17,0.5862068965517241,0.38936279139690627,0.7647597902471015,0.8032915360501568,
+GPT-5.2 · effort medium · revised prompt,derm_plus_clin,all460,3,4,44,0,0.0,0.0,0.6023646356164746,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort medium · revised prompt,derm_plus_clin,all460,4,1,44,1,1.0,0.025,1.0,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort medium · revised prompt,derm_plus_clin,all460,5,5,44,0,0.0,0.0,0.5218237501049814,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort medium · revised prompt,derm_plus_clin,all460,1-2,45,98,24,0.5333333333333333,0.37872001608746436,0.6833991770025765,0.7912698412698413,
+GPT-5.2 · effort medium · revised prompt,derm_plus_clin,all460,3-5,10,132,1,0.1,0.0025285785444617848,0.4450161170281954,0.5329545454545455,
+GPT-5.2 · effort medium · revised prompt,derm_plus_clin,all460,all,55,230,25,0.45454545454545453,0.31970067999516644,0.5944551088426611,0.7182608695652174,
+GPT-5.2 · effort none · rep 1,derm_only,all460,1,16,54,9,0.5625,0.2987768990831778,0.8024658594673321,0.630787037037037,
+GPT-5.2 · effort none · rep 1,derm_only,all460,2,29,44,23,0.7931034482758621,0.6027530507727604,0.9200581511239199,0.7601880877742947,
+GPT-5.2 · effort none · rep 1,derm_only,all460,3,4,44,1,0.25,0.006309463209709866,0.8058795503167565,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · rep 1,derm_only,all460,4,1,44,1,1.0,0.025,1.0,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · rep 1,derm_only,all460,5,5,44,3,0.6,0.14663279963467313,0.9472550494736831,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · rep 1,derm_only,all460,1-2,45,98,32,0.7111111111111111,0.5568547229147682,0.8363374395543188,0.704421768707483,
+GPT-5.2 · effort none · rep 1,derm_only,all460,3-5,10,132,5,0.5,0.18708602844739855,0.8129139715526015,0.5878787878787879,
+GPT-5.2 · effort none · rep 1,derm_only,all460,all,55,230,37,0.6727272727272727,0.532928951764585,0.7931918831325925,0.6914624505928855,
+GPT-5.2 · effort none · rep 2,derm_only,all460,1,16,54,10,0.625,0.35434609430207814,0.8480163249188779,0.6487268518518519,
+GPT-5.2 · effort none · rep 2,derm_only,all460,2,29,44,24,0.8275862068965517,0.6422524455853559,0.9415439170273656,0.7484326018808778,
+GPT-5.2 · effort none · rep 2,derm_only,all460,3,4,44,1,0.25,0.006309463209709866,0.8058795503167565,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · rep 2,derm_only,all460,4,1,44,1,1.0,0.025,1.0,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · rep 2,derm_only,all460,5,5,44,2,0.4,0.052744950526316906,0.8533672003653268,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · rep 2,derm_only,all460,1-2,45,98,34,0.7555555555555555,0.6046290712401733,0.871177185396492,0.7147392290249434,
+GPT-5.2 · effort none · rep 2,derm_only,all460,3-5,10,132,4,0.4,0.12155225811982719,0.7376219233930549,0.5462121212121211,
+GPT-5.2 · effort none · rep 2,derm_only,all460,all,55,230,38,0.6909090909090909,0.5518702546562255,0.8085535885663785,0.6998418972332016,
+GPT-5.2 · effort none · rep 3,derm_only,all460,1,16,54,11,0.6875,0.41337936354864135,0.8898300452828825,0.7135416666666667,
+GPT-5.2 · effort none · rep 3,derm_only,all460,2,29,44,25,0.8620689655172413,0.6833593905608624,0.9611051687045611,0.7543103448275862,
+GPT-5.2 · effort none · rep 3,derm_only,all460,3,4,44,3,0.75,0.19412044968324338,0.9936905367902902,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · rep 3,derm_only,all460,4,1,44,1,1.0,0.025,1.0,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · rep 3,derm_only,all460,5,5,44,2,0.4,0.052744950526316906,0.8533672003653268,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · rep 3,derm_only,all460,1-2,45,98,36,0.8,0.6540417022050522,0.9042427303088574,0.7346938775510204,
+GPT-5.2 · effort none · rep 3,derm_only,all460,3-5,10,132,6,0.6,0.26237807660694507,0.8784477418801728,0.6234848484848485,
+GPT-5.2 · effort none · rep 3,derm_only,all460,all,55,230,42,0.7636363636363637,0.6298049173708338,0.8677210050158716,0.7307114624505929,
+GPT-5.2 · effort none · majority of 3,derm_only,all460,1,16,54,10,0.625,0.35434609430207814,0.8480163249188779,0.6770833333333333,
+GPT-5.2 · effort none · majority of 3,derm_only,all460,2,29,44,24,0.8275862068965517,0.6422524455853559,0.9415439170273656,0.7758620689655172,
+GPT-5.2 · effort none · majority of 3,derm_only,all460,3,4,44,2,0.5,0.06758598648854294,0.932414013511457,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · majority of 3,derm_only,all460,4,1,44,1,1.0,0.025,1.0,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · majority of 3,derm_only,all460,5,5,44,2,0.4,0.052744950526316906,0.8533672003653268,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · majority of 3,derm_only,all460,1-2,45,98,34,0.7555555555555555,0.6046290712401733,0.871177185396492,0.7378684807256236,
+GPT-5.2 · effort none · majority of 3,derm_only,all460,3-5,10,132,5,0.5,0.18708602844739855,0.8129139715526015,0.6102272727272727,
+GPT-5.2 · effort none · majority of 3,derm_only,all460,all,55,230,39,0.7090909090909091,0.5710174174438849,0.8237003426417631,0.7262450592885376,
+GPT-5.2 · effort none · revised prompt,derm_only,all460,1,16,54,11,0.6875,0.41337936354864135,0.8898300452828825,0.6660879629629629,
+GPT-5.2 · effort none · revised prompt,derm_only,all460,2,29,44,21,0.7241379310344828,0.527615517569966,0.8726598858977699,0.7123824451410659,
+GPT-5.2 · effort none · revised prompt,derm_only,all460,3,4,44,2,0.5,0.06758598648854294,0.932414013511457,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · revised prompt,derm_only,all460,4,1,44,1,1.0,0.025,1.0,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · revised prompt,derm_only,all460,5,5,44,3,0.6,0.14663279963467313,0.9472550494736831,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · revised prompt,derm_only,all460,1-2,45,98,32,0.7111111111111111,0.5568547229147682,0.8363374395543188,0.7017006802721089,
+GPT-5.2 · effort none · revised prompt,derm_only,all460,3-5,10,132,6,0.6,0.26237807660694507,0.8784477418801728,0.621969696969697,
+GPT-5.2 · effort none · revised prompt,derm_only,all460,all,55,230,38,0.6909090909090909,0.5518702546562255,0.8085535885663785,0.6913438735177865,
+GPT-5.2 · effort none · rep 1,derm_plus_clin,all460,1,16,54,12,0.75,0.4762291801038727,0.9273379617471178,0.7928240740740741,
+GPT-5.2 · effort none · rep 1,derm_plus_clin,all460,2,29,44,23,0.7931034482758621,0.6027530507727604,0.9200581511239199,0.7617554858934169,
+GPT-5.2 · effort none · rep 1,derm_plus_clin,all460,3,4,44,1,0.25,0.006309463209709866,0.8058795503167565,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · rep 1,derm_plus_clin,all460,4,1,44,1,1.0,0.025,1.0,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · rep 1,derm_plus_clin,all460,5,5,44,0,0.0,0.0,0.5218237501049814,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · rep 1,derm_plus_clin,all460,1-2,45,98,35,0.7777777777777778,0.629112447400512,0.887954061122865,0.7786848072562358,
+GPT-5.2 · effort none · rep 1,derm_plus_clin,all460,3-5,10,132,2,0.2,0.02521072632683336,0.5560954623076415,0.38257575757575757,
+GPT-5.2 · effort none · rep 1,derm_plus_clin,all460,all,55,230,37,0.6727272727272727,0.532928951764585,0.7931918831325925,0.6849407114624506,
+GPT-5.2 · effort none · rep 2,derm_plus_clin,all460,1,16,54,10,0.625,0.35434609430207814,0.8480163249188779,0.6996527777777778,
+GPT-5.2 · effort none · rep 2,derm_plus_clin,all460,2,29,44,23,0.7931034482758621,0.6027530507727604,0.9200581511239199,0.7703761755485894,
+GPT-5.2 · effort none · rep 2,derm_plus_clin,all460,3,4,44,2,0.5,0.06758598648854294,0.932414013511457,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · rep 2,derm_plus_clin,all460,4,1,44,1,1.0,0.025,1.0,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · rep 2,derm_plus_clin,all460,5,5,44,1,0.2,0.0050507633794680575,0.7164179361180895,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · rep 2,derm_plus_clin,all460,1-2,45,98,33,0.7333333333333333,0.5805532952579822,0.8539592841618702,0.7396825396825397,
+GPT-5.2 · effort none · rep 2,derm_plus_clin,all460,3-5,10,132,4,0.4,0.12155225811982719,0.7376219233930549,0.6185606060606061,
+GPT-5.2 · effort none · rep 2,derm_plus_clin,all460,all,55,230,37,0.6727272727272727,0.532928951764585,0.7931918831325925,0.7161264822134388,
+GPT-5.2 · effort none · rep 3,derm_plus_clin,all460,1,16,54,12,0.75,0.4762291801038727,0.9273379617471178,0.8043981481481481,
+GPT-5.2 · effort none · rep 3,derm_plus_clin,all460,2,29,44,24,0.8275862068965517,0.6422524455853559,0.9415439170273656,0.8107366771159875,
+GPT-5.2 · effort none · rep 3,derm_plus_clin,all460,3,4,44,2,0.5,0.06758598648854294,0.932414013511457,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · rep 3,derm_plus_clin,all460,4,1,44,1,1.0,0.025,1.0,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · rep 3,derm_plus_clin,all460,5,5,44,1,0.2,0.0050507633794680575,0.7164179361180895,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · rep 3,derm_plus_clin,all460,1-2,45,98,36,0.8,0.6540417022050522,0.9042427303088574,0.8119047619047619,
+GPT-5.2 · effort none · rep 3,derm_plus_clin,all460,3-5,10,132,4,0.4,0.12155225811982719,0.7376219233930549,0.5753787878787879,
+GPT-5.2 · effort none · rep 3,derm_plus_clin,all460,all,55,230,40,0.7272727272727273,0.5903805146551808,0.8386203591665659,0.7566798418972333,
+GPT-5.2 · effort none · majority of 3,derm_plus_clin,all460,1,16,54,11,0.6875,0.41337936354864135,0.8898300452828825,0.7887731481481481,
+GPT-5.2 · effort none · majority of 3,derm_plus_clin,all460,2,29,44,23,0.7931034482758621,0.6027530507727604,0.9200581511239199,0.8028996865203761,
+GPT-5.2 · effort none · majority of 3,derm_plus_clin,all460,3,4,44,2,0.5,0.06758598648854294,0.932414013511457,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · majority of 3,derm_plus_clin,all460,4,1,44,1,1.0,0.025,1.0,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · majority of 3,derm_plus_clin,all460,5,5,44,1,0.2,0.0050507633794680575,0.7164179361180895,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · majority of 3,derm_plus_clin,all460,1-2,45,98,34,0.7555555555555555,0.6046290712401733,0.871177185396492,0.8066893424036282,
+GPT-5.2 · effort none · majority of 3,derm_plus_clin,all460,3-5,10,132,4,0.4,0.12155225811982719,0.7376219233930549,0.5291666666666667,
+GPT-5.2 · effort none · majority of 3,derm_plus_clin,all460,all,55,230,38,0.6909090909090909,0.5518702546562255,0.8085535885663785,0.7449802371541502,
+GPT-5.2 · effort none · revised prompt,derm_plus_clin,all460,1,16,54,11,0.6875,0.41337936354864135,0.8898300452828825,0.7818287037037038,
+GPT-5.2 · effort none · revised prompt,derm_plus_clin,all460,2,29,44,14,0.4827586206896552,0.294485582951841,0.6746850036385436,0.7061128526645768,
+GPT-5.2 · effort none · revised prompt,derm_plus_clin,all460,3,4,44,1,0.25,0.006309463209709866,0.8058795503167565,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · revised prompt,derm_plus_clin,all460,4,1,44,1,1.0,0.025,1.0,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · revised prompt,derm_plus_clin,all460,5,5,44,0,0.0,0.0,0.5218237501049814,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.2 · effort none · revised prompt,derm_plus_clin,all460,1-2,45,98,25,0.5555555555555556,0.3999734964036788,0.7035560761341417,0.7459183673469388,
+GPT-5.2 · effort none · revised prompt,derm_plus_clin,all460,3-5,10,132,2,0.2,0.02521072632683336,0.5560954623076415,0.4897727272727273,
+GPT-5.2 · effort none · revised prompt,derm_plus_clin,all460,all,55,230,27,0.4909090909090909,0.35353620315794,0.6292946548946778,0.6882608695652175,
+GPT-5.6 Luna · effort medium · rep 1,derm_only,all460,1,16,54,12,0.75,0.4762291801038727,0.9273379617471178,0.5908564814814815,
+GPT-5.6 Luna · effort medium · rep 1,derm_only,all460,2,29,44,26,0.896551724137931,0.726484802107577,0.9781362631701463,0.8142633228840126,
+GPT-5.6 Luna · effort medium · rep 1,derm_only,all460,3,4,44,2,0.5,0.06758598648854294,0.932414013511457,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · rep 1,derm_only,all460,4,1,44,1,1.0,0.025,1.0,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · rep 1,derm_only,all460,5,5,44,4,0.8,0.2835820638819105,0.9949492366205319,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · rep 1,derm_only,all460,1-2,45,98,38,0.8444444444444444,0.7054483989019467,0.9350907879916224,0.7217687074829932,
+GPT-5.6 Luna · effort medium · rep 1,derm_only,all460,3-5,10,132,7,0.7,0.3475471499400027,0.9332604888222655,0.6011363636363637,
+GPT-5.6 Luna · effort medium · rep 1,derm_only,all460,all,55,230,45,0.8181818181818182,0.6909514947806568,0.9092094933364603,0.7028063241106719,
+GPT-5.6 Luna · effort medium · rep 2,derm_only,all460,1,16,54,12,0.75,0.4762291801038727,0.9273379617471178,0.6533564814814814,
+GPT-5.6 Luna · effort medium · rep 2,derm_only,all460,2,29,44,26,0.896551724137931,0.726484802107577,0.9781362631701463,0.7907523510971788,
+GPT-5.6 Luna · effort medium · rep 2,derm_only,all460,3,4,44,2,0.5,0.06758598648854294,0.932414013511457,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · rep 2,derm_only,all460,4,1,44,1,1.0,0.025,1.0,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · rep 2,derm_only,all460,5,5,44,3,0.6,0.14663279963467313,0.9472550494736831,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · rep 2,derm_only,all460,1-2,45,98,38,0.8444444444444444,0.7054483989019467,0.9350907879916224,0.7352607709750567,
+GPT-5.6 Luna · effort medium · rep 2,derm_only,all460,3-5,10,132,6,0.6,0.26237807660694507,0.8784477418801728,0.46856060606060607,
+GPT-5.6 Luna · effort medium · rep 2,derm_only,all460,all,55,230,44,0.8,0.6702714937123857,0.895704083074232,0.6925296442687747,
+GPT-5.6 Luna · effort medium · rep 3,derm_only,all460,1,16,54,14,0.875,0.6165237631507364,0.9844863961845861,0.6649305555555556,
+GPT-5.6 Luna · effort medium · rep 3,derm_only,all460,2,29,44,26,0.896551724137931,0.726484802107577,0.9781362631701463,0.8052507836990596,
+GPT-5.6 Luna · effort medium · rep 3,derm_only,all460,3,4,44,2,0.5,0.06758598648854294,0.932414013511457,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · rep 3,derm_only,all460,4,1,44,1,1.0,0.025,1.0,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · rep 3,derm_only,all460,5,5,44,4,0.8,0.2835820638819105,0.9949492366205319,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · rep 3,derm_only,all460,1-2,45,98,40,0.8888888888888888,0.7594641915044859,0.9629233386928087,0.7501133786848072,
+GPT-5.6 Luna · effort medium · rep 3,derm_only,all460,3-5,10,132,7,0.7,0.3475471499400027,0.9332604888222655,0.5837121212121212,
+GPT-5.6 Luna · effort medium · rep 3,derm_only,all460,all,55,230,47,0.8545454545454545,0.7333676840573414,0.9350485766689969,0.7264822134387352,
+GPT-5.6 Luna · effort medium · majority of 3,derm_only,all460,1,16,54,13,0.8125,0.5435434537683883,0.9595262660940541,0.6446759259259259,
+GPT-5.6 Luna · effort medium · majority of 3,derm_only,all460,2,29,44,26,0.896551724137931,0.726484802107577,0.9781362631701463,0.8158307210031348,
+GPT-5.6 Luna · effort medium · majority of 3,derm_only,all460,3,4,44,2,0.5,0.06758598648854294,0.932414013511457,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · majority of 3,derm_only,all460,4,1,44,1,1.0,0.025,1.0,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · majority of 3,derm_only,all460,5,5,44,4,0.8,0.2835820638819105,0.9949492366205319,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · majority of 3,derm_only,all460,1-2,45,98,39,0.8666666666666667,0.7320750459065521,0.9494576240866738,0.7461451247165533,
+GPT-5.6 Luna · effort medium · majority of 3,derm_only,all460,3-5,10,132,7,0.7,0.3475471499400027,0.9332604888222655,0.5484848484848485,
+GPT-5.6 Luna · effort medium · majority of 3,derm_only,all460,all,55,230,46,0.8363636363636363,0.7119699976921724,0.9223411808937799,0.7168774703557311,
+GPT-5.6 Luna · effort medium · revised prompt,derm_only,all460,1,16,54,8,0.5,0.24651011149057533,0.7534898885094247,0.5925925925925927,
+GPT-5.6 Luna · effort medium · revised prompt,derm_only,all460,2,29,44,22,0.7586206896551724,0.5645996540114667,0.8970164492273827,0.8213166144200627,
+GPT-5.6 Luna · effort medium · revised prompt,derm_only,all460,3,4,44,1,0.25,0.006309463209709866,0.8058795503167565,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · revised prompt,derm_only,all460,4,1,44,1,1.0,0.025,1.0,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · revised prompt,derm_only,all460,5,5,44,3,0.6,0.14663279963467313,0.9472550494736831,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · revised prompt,derm_only,all460,1-2,45,98,30,0.6666666666666666,0.5104963621416386,0.799994311989305,0.7291383219954649,
+GPT-5.6 Luna · effort medium · revised prompt,derm_only,all460,3-5,10,132,5,0.5,0.18708602844739855,0.8129139715526015,0.5954545454545455,
+GPT-5.6 Luna · effort medium · revised prompt,derm_only,all460,all,55,230,35,0.6363636363636364,0.49563145491198646,0.7618616207865172,0.706798418972332,
+GPT-5.6 Luna · effort medium · rep 1,derm_plus_clin,all460,1,16,54,12,0.75,0.4762291801038727,0.9273379617471178,0.7065972222222222,
+GPT-5.6 Luna · effort medium · rep 1,derm_plus_clin,all460,2,29,44,24,0.8275862068965517,0.6422524455853559,0.9415439170273656,0.8209247648902822,
+GPT-5.6 Luna · effort medium · rep 1,derm_plus_clin,all460,3,4,44,3,0.75,0.19412044968324338,0.9936905367902902,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · rep 1,derm_plus_clin,all460,4,1,44,1,1.0,0.025,1.0,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · rep 1,derm_plus_clin,all460,5,5,44,2,0.4,0.052744950526316906,0.8533672003653268,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · rep 1,derm_plus_clin,all460,1-2,45,98,36,0.8,0.6540417022050522,0.9042427303088574,0.7707482993197279,
+GPT-5.6 Luna · effort medium · rep 1,derm_plus_clin,all460,3-5,10,132,6,0.6,0.26237807660694507,0.8784477418801728,0.5981060606060606,
+GPT-5.6 Luna · effort medium · rep 1,derm_plus_clin,all460,all,55,230,42,0.7636363636363637,0.6298049173708338,0.8677210050158716,0.7379446640316205,
+GPT-5.6 Luna · effort medium · rep 2,derm_plus_clin,all460,1,16,54,12,0.75,0.4762291801038727,0.9273379617471178,0.7280092592592592,
+GPT-5.6 Luna · effort medium · rep 2,derm_plus_clin,all460,2,29,44,20,0.6896551724137931,0.4916766461900099,0.8471540603913684,0.7578369905956113,
+GPT-5.6 Luna · effort medium · rep 2,derm_plus_clin,all460,3,4,44,3,0.75,0.19412044968324338,0.9936905367902902,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · rep 2,derm_plus_clin,all460,4,1,44,1,1.0,0.025,1.0,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · rep 2,derm_plus_clin,all460,5,5,44,1,0.2,0.0050507633794680575,0.7164179361180895,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · rep 2,derm_plus_clin,all460,1-2,45,98,32,0.7111111111111111,0.5568547229147682,0.8363374395543188,0.7519274376417233,
+GPT-5.6 Luna · effort medium · rep 2,derm_plus_clin,all460,3-5,10,132,5,0.5,0.18708602844739855,0.8129139715526015,0.5465909090909091,
+GPT-5.6 Luna · effort medium · rep 2,derm_plus_clin,all460,all,55,230,37,0.6727272727272727,0.532928951764585,0.7931918831325925,0.7002371541501976,
+GPT-5.6 Luna · effort medium · rep 3,derm_plus_clin,all460,1,16,54,12,0.75,0.4762291801038727,0.9273379617471178,0.7575231481481483,
+GPT-5.6 Luna · effort medium · rep 3,derm_plus_clin,all460,2,29,44,22,0.7586206896551724,0.5645996540114667,0.8970164492273827,0.7719435736677116,
+GPT-5.6 Luna · effort medium · rep 3,derm_plus_clin,all460,3,4,44,2,0.5,0.06758598648854294,0.932414013511457,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · rep 3,derm_plus_clin,all460,4,1,44,1,1.0,0.025,1.0,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · rep 3,derm_plus_clin,all460,5,5,44,2,0.4,0.052744950526316906,0.8533672003653268,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · rep 3,derm_plus_clin,all460,1-2,45,98,34,0.7555555555555555,0.6046290712401733,0.871177185396492,0.7620181405895692,
+GPT-5.6 Luna · effort medium · rep 3,derm_plus_clin,all460,3-5,10,132,5,0.5,0.18708602844739855,0.8129139715526015,0.584469696969697,
+GPT-5.6 Luna · effort medium · rep 3,derm_plus_clin,all460,all,55,230,39,0.7090909090909091,0.5710174174438849,0.8237003426417631,0.7198418972332016,
+GPT-5.6 Luna · effort medium · majority of 3,derm_plus_clin,all460,1,16,54,12,0.75,0.4762291801038727,0.9273379617471178,0.7569444444444444,
+GPT-5.6 Luna · effort medium · majority of 3,derm_plus_clin,all460,2,29,44,21,0.7241379310344828,0.527615517569966,0.8726598858977699,0.7911442006269592,
+GPT-5.6 Luna · effort medium · majority of 3,derm_plus_clin,all460,3,4,44,3,0.75,0.19412044968324338,0.9936905367902902,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · majority of 3,derm_plus_clin,all460,4,1,44,1,1.0,0.025,1.0,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · majority of 3,derm_plus_clin,all460,5,5,44,2,0.4,0.052744950526316906,0.8533672003653268,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · majority of 3,derm_plus_clin,all460,1-2,45,98,33,0.7333333333333333,0.5805532952579822,0.8539592841618702,0.7797052154195011,
+GPT-5.6 Luna · effort medium · majority of 3,derm_plus_clin,all460,3-5,10,132,6,0.6,0.26237807660694507,0.8784477418801728,0.5617424242424243,
+GPT-5.6 Luna · effort medium · majority of 3,derm_plus_clin,all460,all,55,230,39,0.7090909090909091,0.5710174174438849,0.8237003426417631,0.7304743083003953,
+GPT-5.6 Luna · effort medium · revised prompt,derm_plus_clin,all460,1,16,54,8,0.5,0.24651011149057533,0.7534898885094247,0.6979166666666667,
+GPT-5.6 Luna · effort medium · revised prompt,derm_plus_clin,all460,2,29,44,14,0.4827586206896552,0.294485582951841,0.6746850036385436,0.7844827586206897,
+GPT-5.6 Luna · effort medium · revised prompt,derm_plus_clin,all460,3,4,44,2,0.5,0.06758598648854294,0.932414013511457,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · revised prompt,derm_plus_clin,all460,4,1,44,1,1.0,0.025,1.0,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · revised prompt,derm_plus_clin,all460,5,5,44,1,0.2,0.0050507633794680575,0.7164179361180895,,AUROC not estimated: fewer than 10 melanomas
+GPT-5.6 Luna · effort medium · revised prompt,derm_plus_clin,all460,1-2,45,98,22,0.4888888888888889,0.3370337483927935,0.6422596143299697,0.7452380952380953,
+GPT-5.6 Luna · effort medium · revised prompt,derm_plus_clin,all460,3-5,10,132,4,0.4,0.12155225811982719,0.7376219233930549,0.553030303030303,
+GPT-5.6 Luna · effort medium · revised prompt,derm_plus_clin,all460,all,55,230,26,0.4727272727272727,0.3365343307250292,0.6119585420195124,0.6762055335968379,
+GPT-6 Astra · effort medium · 200 pilot + 260 new,derm_only,all460,1,16,54,13,0.8125,0.5435434537683883,0.9595262660940541,0.7175925925925927,
+GPT-6 Astra · effort medium · 200 pilot + 260 new,derm_only,all460,2,29,44,24,0.8275862068965517,0.6422524455853559,0.9415439170273656,0.8079937304075236,
+GPT-6 Astra · effort medium · 200 pilot + 260 new,derm_only,all460,3,4,44,4,1.0,0.3976353643835253,1.0,,AUROC not estimated: fewer than 10 melanomas
+GPT-6 Astra · effort medium · 200 pilot + 260 new,derm_only,all460,4,1,44,1,1.0,0.025,1.0,,AUROC not estimated: fewer than 10 melanomas
+GPT-6 Astra · effort medium · 200 pilot + 260 new,derm_only,all460,5,5,44,3,0.6,0.14663279963467313,0.9472550494736831,,AUROC not estimated: fewer than 10 melanomas
+GPT-6 Astra · effort medium · 200 pilot + 260 new,derm_only,all460,1-2,45,98,37,0.8222222222222222,0.6794657566066298,0.9199820425426939,0.7605442176870748,
+GPT-6 Astra · effort medium · 200 pilot + 260 new,derm_only,all460,3-5,10,132,8,0.8,0.4439045376923585,0.9747892736731666,0.6553030303030303,
+GPT-6 Astra · effort medium · 200 pilot + 260 new,derm_only,all460,all,55,230,45,0.8181818181818182,0.6909514947806568,0.9092094933364603,0.736403162055336,
+GPT-6 Astra · effort medium · 200 pilot + 260 new,derm_plus_clin,all460,1,16,54,14,0.875,0.6165237631507364,0.9844863961845861,0.7476851851851852,
+GPT-6 Astra · effort medium · 200 pilot + 260 new,derm_plus_clin,all460,2,29,44,21,0.7241379310344828,0.527615517569966,0.8726598858977699,0.8416927899686522,
+GPT-6 Astra · effort medium · 200 pilot + 260 new,derm_plus_clin,all460,3,4,44,4,1.0,0.3976353643835253,1.0,,AUROC not estimated: fewer than 10 melanomas
+GPT-6 Astra · effort medium · 200 pilot + 260 new,derm_plus_clin,all460,4,1,44,1,1.0,0.025,1.0,,AUROC not estimated: fewer than 10 melanomas
+GPT-6 Astra · effort medium · 200 pilot + 260 new,derm_plus_clin,all460,5,5,44,1,0.2,0.0050507633794680575,0.7164179361180895,,AUROC not estimated: fewer than 10 melanomas
+GPT-6 Astra · effort medium · 200 pilot + 260 new,derm_plus_clin,all460,1-2,45,98,35,0.7777777777777778,0.629112447400512,0.887954061122865,0.7751700680272109,
+GPT-6 Astra · effort medium · 200 pilot + 260 new,derm_plus_clin,all460,3-5,10,132,6,0.6,0.26237807660694507,0.8784477418801728,0.5746212121212122,
+GPT-6 Astra · effort medium · 200 pilot + 260 new,derm_plus_clin,all460,all,55,230,41,0.7454545454545455,0.6099715573430049,0.8532995544970721,0.7190513833992095,

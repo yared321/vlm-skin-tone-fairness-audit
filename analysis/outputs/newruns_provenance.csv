@@ -1,0 +1,15 @@
+run,model,model_returned,effort_sent,effort,condition,prompt_id,calls,ok,retried,first_utc,last_utc
+armA_52_luna,gpt-5.2,gpt-5.2-2025-12-11,(default),none,derm_only,original,1380,1380,0,2026-12-04T15:44:14.430296+00:00,2026-12-04T16:36:47.505677+00:00
+armA_52_luna,gpt-5.2,gpt-5.2-2025-12-11,(default),none,derm_plus_clin,original,1380,1380,0,2026-12-04T15:48:12.843931+00:00,2026-12-04T16:41:11.600390+00:00
+armA_52_luna,gpt-5.6-luna,gpt-5.6-luna,(default),medium,derm_only,original,1380,1380,1,2026-12-04T15:52:29.192813+00:00,2026-12-04T16:48:43.983554+00:00
+armA_52_luna,gpt-5.6-luna,gpt-5.6-luna,(default),medium,derm_plus_clin,original,1380,1380,0,2026-12-04T15:59:54.554663+00:00,2026-12-04T16:57:58.414094+00:00
+armB,gpt-5.2,gpt-5.2-2025-12-11,(default),none,derm_only,revised,460,460,0,2026-12-04T17:58:59.626984+00:00,2026-12-04T18:03:46.232437+00:00
+armB,gpt-5.2,gpt-5.2-2025-12-11,(default),none,derm_plus_clin,revised,460,460,0,2026-12-04T18:03:46.877639+00:00,2026-12-04T18:08:50.150385+00:00
+armB,gpt-5.6-luna,gpt-5.6-luna,(default),medium,derm_only,revised,460,460,0,2026-12-04T18:08:51.192420+00:00,2026-12-04T18:18:07.836648+00:00
+armB,gpt-5.6-luna,gpt-5.6-luna,(default),medium,derm_plus_clin,revised,460,460,0,2026-12-04T18:18:07.876409+00:00,2026-12-04T18:27:25.476982+00:00
+armB_medium,gpt-5.2,gpt-5.2-2025-12-11,medium,medium,derm_only,revised,460,460,0,2026-12-04T17:59:33.777792+00:00,2026-12-04T18:10:32.717975+00:00
+armB_medium,gpt-5.2,gpt-5.2-2025-12-11,medium,medium,derm_plus_clin,revised,460,460,0,2026-12-04T18:10:34.880821+00:00,2026-12-04T18:23:22.027515+00:00
+armM,gpt-5.2,gpt-5.2-2025-12-11,medium,medium,derm_only,original,460,460,0,2026-12-04T15:44:44.095864+00:00,2026-12-04T15:51:58.981053+00:00
+armM,gpt-5.2,gpt-5.2-2025-12-11,medium,medium,derm_plus_clin,original,460,460,0,2026-12-04T15:51:59.303459+00:00,2026-12-04T16:00:29.129920+00:00
+astra_rest,gpt-6-astra,gpt-6-astra,(default),medium,derm_only,original,260,260,0,2026-12-04T15:44:14.430034+00:00,2026-12-04T15:49:44.896860+00:00
+astra_rest,gpt-6-astra,gpt-6-astra,(default),medium,derm_plus_clin,original,260,260,0,2026-12-04T15:49:44.981439+00:00,2026-12-04T15:55:02.244825+00:00

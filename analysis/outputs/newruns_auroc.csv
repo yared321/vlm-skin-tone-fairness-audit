@@ -1,0 +1,41 @@
+unit,condition,contrast,auroc,ci95_lo,ci95_hi
+GPT-5.2 · effort medium,derm_only,,0.66882797731569,0.6207355860113422,0.7128934310018903
+GPT-5.2 · effort medium · revised prompt,derm_only,,0.6752362948960303,0.6266065689981097,0.7189702268431002
+GPT-5.2 · effort medium,derm_plus_clin,,0.7379678638941399,0.693875236294896,0.7780560018903591
+GPT-5.2 · effort medium · revised prompt,derm_plus_clin,,0.726578449905482,0.6815198487712666,0.7666743856332703
+GPT-5.2 · effort none · rep 1,derm_only,,0.6314272211720227,0.581383979206049,0.6764957466918714
+GPT-5.2 · effort none · rep 2,derm_only,,0.6298015122873346,0.5814827504725898,0.6760763232514176
+GPT-5.2 · effort none · rep 3,derm_only,,0.6402457466918715,0.5907360586011342,0.6853634215500943
+GPT-5.2 · effort none · majority of 3,derm_only,,0.6351606805293005,0.5843698015122873,0.6795992438563327
+GPT-5.2 · effort none · revised prompt,derm_only,,0.6383081285444233,0.5897516540642722,0.6836488657844991
+GPT-5.2 · effort none · rep 1,derm_plus_clin,,0.7074480151228734,0.6608955576559546,0.7500094517958412
+GPT-5.2 · effort none · rep 2,derm_plus_clin,,0.7318620037807184,0.6864421077504727,0.7734513232514176
+GPT-5.2 · effort none · rep 3,derm_plus_clin,,0.7411247637051039,0.6982308601134215,0.7801424858223062
+GPT-5.2 · effort none · majority of 3,derm_plus_clin,,0.744413988657845,0.6982079395085066,0.7841280718336482
+GPT-5.2 · effort none · revised prompt,derm_plus_clin,,0.66586011342155,0.6181146030245747,0.7107006143667296
+GPT-5.6 Luna · effort medium · rep 1,derm_only,,0.6895085066162571,0.6433067107750472,0.7306195652173912
+GPT-5.6 Luna · effort medium · rep 2,derm_only,,0.6802079395085066,0.6311474480151229,0.7220756143667296
+GPT-5.6 Luna · effort medium · rep 3,derm_only,,0.6879395085066162,0.639460066162571,0.7308241965973534
+GPT-5.6 Luna · effort medium · majority of 3,derm_only,,0.6997164461247638,0.6516214555765595,0.7406070415879015
+GPT-5.6 Luna · effort medium · revised prompt,derm_only,,0.7031474480151229,0.6556323251417769,0.7457658317580339
+GPT-5.6 Luna · effort medium · rep 1,derm_plus_clin,,0.7422306238185254,0.6966750945179584,0.7826578449905482
+GPT-5.6 Luna · effort medium · rep 2,derm_plus_clin,,0.7231285444234404,0.6753156899810965,0.7653830340264651
+GPT-5.6 Luna · effort medium · rep 3,derm_plus_clin,,0.7269659735349717,0.6822280245746691,0.7668969754253308
+GPT-5.6 Luna · effort medium · majority of 3,derm_plus_clin,,0.7458223062381852,0.7011434310018905,0.785117674858223
+GPT-5.6 Luna · effort medium · revised prompt,derm_plus_clin,,0.721843100189036,0.6774194234404538,0.7644910207939509
+GPT-6 Astra · effort medium · 200 pilot + 260 new,derm_only,,0.7848298676748583,0.742805056710775,0.8205713610586011
+GPT-6 Astra · effort medium · 200 pilot + 260 new,derm_plus_clin,,0.8167863894139886,0.7807826086956522,0.8492566162570888
+GPT-6 Astra · effort medium · 200 pilot + 260 new,derm_only,minus GPT-5.2 · effort none · rep 1,0.15340264650283564,0.10779040642722117,0.20130765595463126
+GPT-6 Astra · effort medium · 200 pilot + 260 new,derm_only,minus GPT-5.2 · effort medium,0.1160018903591683,0.08005623818525522,0.15090477315689987
+GPT-5.2 · effort medium,derm_only,minus GPT-5.2 · effort none · rep 1,0.037400756143667335,0.0005524574669187634,0.07668005671077496
+GPT-6 Astra · effort medium · 200 pilot + 260 new,derm_only,minus GPT-5.6 Luna · effort medium · rep 1,0.09532136105860123,0.06033506616257086,0.13223275047258973
+GPT-5.2 · effort none · revised prompt,derm_only,minus GPT-5.2 · effort none · rep 1,0.0068809073724006575,-0.03408435727788274,0.046683601134215554
+GPT-5.6 Luna · effort medium · revised prompt,derm_only,minus GPT-5.6 Luna · effort medium · rep 1,0.01363894139886579,-0.020371691871455547,0.04904655009451798
+GPT-5.2 · effort medium · revised prompt,derm_only,minus GPT-5.2 · effort medium,0.006408317580340328,-0.027960775047258937,0.039595935727788314
+GPT-6 Astra · effort medium · 200 pilot + 260 new,derm_plus_clin,minus GPT-5.2 · effort none · rep 1,0.10933837429111526,0.07282537807183373,0.14918383742911143
+GPT-6 Astra · effort medium · 200 pilot + 260 new,derm_plus_clin,minus GPT-5.2 · effort medium,0.07881852551984869,0.04353213610586014,0.11554465973534958
+GPT-5.2 · effort medium,derm_plus_clin,minus GPT-5.2 · effort none · rep 1,0.030519848771266567,-0.0035938090737240636,0.06675212665406417
+GPT-6 Astra · effort medium · 200 pilot + 260 new,derm_plus_clin,minus GPT-5.6 Luna · effort medium · rep 1,0.07455576559546317,0.03723936672967862,0.11297093572778842
+GPT-5.2 · effort none · revised prompt,derm_plus_clin,minus GPT-5.2 · effort none · rep 1,-0.041587901701323315,-0.07616280718336471,-0.004923913043478295
+GPT-5.6 Luna · effort medium · revised prompt,derm_plus_clin,minus GPT-5.6 Luna · effort medium · rep 1,-0.02038752362948948,-0.0555890831758033,0.015513468809073708
+GPT-5.2 · effort medium · revised prompt,derm_plus_clin,minus GPT-5.2 · effort medium,-0.011389413988657893,-0.04382466918714556,0.021299385633270256

@@ -1,0 +1,3 @@
+model,condition,attempts,in_mean,out_mean,out_max,reasoning_mean,latency_mean_s,in_total,out_total,planned_calls,proj_in_M,proj_out_M,proj_hours_serial,observed_cost_usd,proj_cost_usd
+gpt-5.2,derm_only,10,404.0,83.7,109,65.7,4.504,4040,837,460,0.18584,0.038502,0.575511111111111,0.018788,0.8642480000000001
+gpt-5.2,derm_plus_clin,10,752.0,136.4,303,118.4,3.786,7520,1364,460,0.34592,0.062744,0.4837666666666667,0.032256,1.4837759999999998

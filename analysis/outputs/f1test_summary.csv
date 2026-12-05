@@ -1,0 +1,65 @@
+unit,condition,metric,est_min,est_max,min_p_raw,sig_raw,sig_bh10,sig_bh20,sig_centred_bh10,min_p_bh10
+GPT-5.2 · effort medium,derm_only,F1,0.5818181818181818,0.7758620689655172,0.006,2,0,0,0,0.06
+GPT-5.2 · effort medium,derm_only,sensitivity,0.6666666666666666,0.9375,0.0006,4,4,4,4,0.005999999999999999
+GPT-5.2 · effort medium,derm_plus_clin,F1,0.6728971962616822,0.7735849056603774,0.1414,0,0,0,0,0.8451111111111111
+GPT-5.2 · effort medium,derm_plus_clin,sensitivity,0.75,0.8958333333333334,0.0586,0,0,0,0,0.509
+GPT-5.2 · effort medium · revised prompt,derm_only,F1,0.5121951219512195,0.7407407407407407,0.0052,2,0,1,0,0.052
+GPT-5.2 · effort medium · revised prompt,derm_only,sensitivity,0.4375,0.8333333333333334,0.0,5,5,5,5,0.0
+GPT-5.2 · effort medium · revised prompt,derm_plus_clin,F1,0.38461538461538464,0.7297297297297297,0.0,6,5,4,5,0.0
+GPT-5.2 · effort medium · revised prompt,derm_plus_clin,sensitivity,0.3125,0.7105263157894737,0.0004,5,5,5,5,0.002
+GPT-5.2 · effort none · majority of 3,derm_only,F1,0.35135135135135137,0.7358490566037735,0.0,6,6,6,6,0.0
+GPT-5.2 · effort none · majority of 3,derm_only,sensitivity,0.2708333333333333,0.8157894736842105,0.0,6,6,6,6,0.0
+GPT-5.2 · effort none · majority of 3,derm_plus_clin,F1,0.5111111111111111,0.7619047619047619,0.0022,4,4,4,4,0.014
+GPT-5.2 · effort none · majority of 3,derm_plus_clin,sensitivity,0.4791666666666667,0.8421052631578947,0.0,6,6,6,6,0.0
+GPT-5.2 · effort none · rep 1,derm_only,F1,0.37209302325581395,0.7428571428571429,0.0,6,6,6,6,0.0
+GPT-5.2 · effort none · rep 1,derm_only,sensitivity,0.3125,0.8125,0.0,6,6,6,6,0.0
+GPT-5.2 · effort none · rep 1,derm_plus_clin,F1,0.4943820224719101,0.7676767676767676,0.0004,6,6,6,6,0.004
+GPT-5.2 · effort none · rep 1,derm_plus_clin,sensitivity,0.4583333333333333,0.868421052631579,0.0,6,6,6,6,0.0
+GPT-5.2 · effort none · rep 2,derm_only,F1,0.37209302325581395,0.7090909090909091,0.0,6,6,6,6,0.0
+GPT-5.2 · effort none · rep 2,derm_only,sensitivity,0.2916666666666667,0.8157894736842105,0.0,6,6,6,6,0.0
+GPT-5.2 · effort none · rep 2,derm_plus_clin,F1,0.5227272727272727,0.7572815533980582,0.0038,1,1,1,1,0.038
+GPT-5.2 · effort none · rep 2,derm_plus_clin,sensitivity,0.4791666666666667,0.8125,0.0004,5,4,4,4,0.004
+GPT-5.2 · effort none · rep 3,derm_only,F1,0.32432432432432434,0.7358490566037735,0.0,6,5,5,5,0.0
+GPT-5.2 · effort none · rep 3,derm_only,sensitivity,0.25,0.8157894736842105,0.0,6,6,6,6,0.0
+GPT-5.2 · effort none · rep 3,derm_plus_clin,F1,0.5555555555555556,0.7906976744186046,0.0032,5,5,5,5,0.026
+GPT-5.2 · effort none · rep 3,derm_plus_clin,sensitivity,0.5208333333333334,0.8947368421052632,0.0,6,6,6,6,0.0
+GPT-5.2 · effort none · revised prompt,derm_only,F1,0.4888888888888889,0.6990291262135923,0.0108,2,0,0,0,0.10800000000000001
+GPT-5.2 · effort none · revised prompt,derm_only,sensitivity,0.4583333333333333,0.7894736842105263,0.001,5,4,4,4,0.01
+GPT-5.2 · effort none · revised prompt,derm_plus_clin,F1,0.4533333333333333,0.7532467532467533,0.0004,4,3,2,3,0.0029999999999999996
+GPT-5.2 · effort none · revised prompt,derm_plus_clin,sensitivity,0.3541666666666667,0.7631578947368421,0.0002,5,5,3,5,0.001
+GPT-5.6 Luna · effort medium · majority of 3,derm_only,F1,0.5945945945945946,0.7652173913043478,0.012,4,0,0,0,0.0665
+GPT-5.6 Luna · effort medium · majority of 3,derm_only,sensitivity,0.6875,0.9583333333333334,0.0,6,6,6,6,0.0
+GPT-5.6 Luna · effort medium · majority of 3,derm_plus_clin,F1,0.6422018348623854,0.75,0.1354,0,0,0,0,0.6925000000000001
+GPT-5.6 Luna · effort medium · majority of 3,derm_plus_clin,sensitivity,0.6875,0.8157894736842105,0.1558,0,0,0,0,0.7048571428571428
+GPT-5.6 Luna · effort medium · rep 1,derm_only,F1,0.5794392523364486,0.7652173913043478,0.0092,3,0,0,0,0.092
+GPT-5.6 Luna · effort medium · rep 1,derm_only,sensitivity,0.6458333333333334,0.9375,0.0,6,6,5,6,0.0
+GPT-5.6 Luna · effort medium · rep 1,derm_plus_clin,F1,0.6862745098039216,0.7547169811320755,0.3342,0,0,0,0,0.915
+GPT-5.6 Luna · effort medium · rep 1,derm_plus_clin,sensitivity,0.7291666666666666,0.868421052631579,0.0924,0,0,0,0,0.5995
+GPT-5.6 Luna · effort medium · rep 2,derm_only,F1,0.591304347826087,0.7652173913043478,0.0116,1,0,0,0,0.11599999999999999
+GPT-5.6 Luna · effort medium · rep 2,derm_only,sensitivity,0.7083333333333334,0.9166666666666666,0.0056,4,0,0,0,0.056
+GPT-5.6 Luna · effort medium · rep 2,derm_plus_clin,F1,0.6326530612244898,0.7450980392156863,0.1242,0,0,0,0,0.351
+GPT-5.6 Luna · effort medium · rep 2,derm_plus_clin,sensitivity,0.6458333333333334,0.8421052631578947,0.0344,1,0,0,0,0.344
+GPT-5.6 Luna · effort medium · rep 3,derm_only,F1,0.6,0.7678571428571429,0.0158,4,0,0,0,0.114
+GPT-5.6 Luna · effort medium · rep 3,derm_only,sensitivity,0.6875,0.9473684210526315,0.0002,6,6,6,6,0.002
+GPT-5.6 Luna · effort medium · rep 3,derm_plus_clin,F1,0.5769230769230769,0.7547169811320755,0.0192,1,0,0,0,0.19199999999999998
+GPT-5.6 Luna · effort medium · rep 3,derm_plus_clin,sensitivity,0.625,0.8333333333333334,0.019,1,0,0,0,0.19
+GPT-5.6 Luna · effort medium · revised prompt,derm_only,F1,0.5747126436781609,0.7708333333333334,0.0102,1,0,0,0,0.10200000000000001
+GPT-5.6 Luna · effort medium · revised prompt,derm_only,sensitivity,0.5208333333333334,0.7708333333333334,0.0094,2,0,0,0,0.089
+GPT-5.6 Luna · effort medium · revised prompt,derm_plus_clin,F1,0.5060240963855421,0.6923076923076923,0.0486,1,0,0,0,0.265
+GPT-5.6 Luna · effort medium · revised prompt,derm_plus_clin,sensitivity,0.4166666666666667,0.7105263157894737,0.0048,2,1,0,2,0.047999999999999994
+GPT-6 Astra · effort medium · 200 pilot + 260 new,derm_only,F1,0.7,0.7863247863247863,0.1982,0,0,0,0,0.7785
+GPT-6 Astra · effort medium · 200 pilot + 260 new,derm_only,sensitivity,0.8958333333333334,0.9583333333333334,0.2296,0,0,0,0,0.8086666666666668
+GPT-6 Astra · effort medium · 200 pilot + 260 new,derm_plus_clin,F1,0.7422680412371134,0.8275862068965517,0.1662,0,0,0,0,0.8838000000000001
+GPT-6 Astra · effort medium · 200 pilot + 260 new,derm_plus_clin,sensitivity,0.8333333333333334,1.0,0.0006,3,1,1,1,0.005999999999999999
+Pilot run · GPT-5.2,derm_only,F1,0.358974358974359,0.7358490566037735,0.0,6,6,6,6,0.0
+Pilot run · GPT-5.2,derm_only,sensitivity,0.2916666666666667,0.8125,0.0,6,6,6,6,0.0
+Pilot run · GPT-5.2,derm_plus_clin,F1,0.5287356321839081,0.7676767676767676,0.0016,6,6,6,6,0.016
+Pilot run · GPT-5.2,derm_plus_clin,sensitivity,0.4791666666666667,0.868421052631579,0.0002,6,6,6,6,0.002
+Pilot run · GPT-5.6 Luna,derm_only,F1,0.6071428571428571,0.75,0.0448,1,0,0,0,0.4346666666666666
+Pilot run · GPT-5.6 Luna,derm_only,sensitivity,0.7083333333333334,0.9210526315789473,0.0066,4,2,0,2,0.037000000000000005
+Pilot run · GPT-5.6 Luna,derm_plus_clin,F1,0.6407766990291263,0.7735849056603774,0.0608,0,0,0,0,0.6025
+Pilot run · GPT-5.6 Luna,derm_plus_clin,sensitivity,0.6875,0.8541666666666666,0.05,0,0,0,0,0.251
+Published (rebuilt from original Table 2),derm_only,F1,0.4,0.7207207207207207,0.0,4,4,2,4,0.0
+Published (rebuilt from original Table 2),derm_only,sensitivity,0.375,0.8333333333333334,0.0,6,6,6,6,0.0
+Published (rebuilt from original Table 2),derm_plus_clin,F1,0.5,0.693069306930693,0.026,2,0,0,0,0.166
+Published (rebuilt from original Table 2),derm_plus_clin,sensitivity,0.4583333333333333,0.7368421052631579,0.007,6,0,4,4,0.051500000000000004

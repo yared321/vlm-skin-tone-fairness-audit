@@ -1,0 +1,8 @@
+# secrets
+.env
+# downloaded ISIC/MILK10k images (CC-BY-NC; re-download with download_milk10k_460.py)
+milk10k_images/
+# python
+__pycache__/
+*.pyc
+.DS_Store

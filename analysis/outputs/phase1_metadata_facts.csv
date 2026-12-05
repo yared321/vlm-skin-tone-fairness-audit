@@ -1,0 +1,20 @@
+fact,noted,reproduced,match
+lesions / images in subset,460/920,460/920,MATCH
+"image IDs identical across id list(s), metadata, image metadata",True,True,MATCH
+diagnoses identical across metadata sources,True,True,MATCH
+image files on disk,920,920,MATCH
+raw tone counts 0..5,6/86/92/92/92/92,6/86/92/92/92/92,MATCH
+malignant per tone 1-5,38/48/48/48/48,38/48/48/48/48,MATCH
+benign per tone 1-5,54/44/44/44/44,54/44/44/44/44,MATCH
+melanoma per tone 1-5,16/29/4/1/5,16/29/4/1/5,MATCH
+BCC per tone 1-5,20/17/30/37/37,20/17/30/37/37,MATCH
+"SCC (incl. in situ, KA) per tone 1-5",1/2/14/10/6,1/2/14/10/6,MATCH
+malignant collision lesions per tone 1-5,1/0/0/0/0,1/0/0/0/0,MATCH
+benign collision lesions per tone 1-5,not in notes,0/0/1/0/1,NEW (not in notes)
+single-contributor clinical assessment per tone 1-5,20/8/6/4/6,20/8/6/4/6,MATCH
+single-contributor: benign/malignant,42/2,42/2,MATCH
+MILK10k lesions (dermoscopic rows),5240,5240,MATCH
+MILK10k melanomas at tone 1 / tone 0,16/0,16/0,MATCH
+subset uses all tone-1 melanomas,True,True,MATCH
+acral (hand/foot) lesions in subset,3,3,MATCH
+acral lesions in tones 1-3,0,0,MATCH

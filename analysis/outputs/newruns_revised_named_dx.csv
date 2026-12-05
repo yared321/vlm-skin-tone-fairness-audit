@@ -1,0 +1,84 @@
+unit,condition,dx_group,named,n,called_malignant,tone1,tone2,tone3,tone4,tone5
+GPT-5.2 · effort medium,derm_only,BCC,BCC,69,69,10,8,12,18,21
+GPT-5.2 · effort medium,derm_only,BCC,SCC,3,3,1,1,0,0,1
+GPT-5.2 · effort medium,derm_only,BCC,actinic keratosis,33,0,0,1,15,12,5
+GPT-5.2 · effort medium,derm_only,BCC,melanoma,13,13,7,5,0,1,0
+GPT-5.2 · effort medium,derm_only,BCC,other benign,23,0,2,2,3,6,10
+GPT-5.2 · effort medium,derm_only,SCC,BCC,13,13,0,1,7,3,2
+GPT-5.2 · effort medium,derm_only,SCC,SCC,8,8,1,0,2,3,2
+GPT-5.2 · effort medium,derm_only,SCC,actinic keratosis,7,0,0,1,3,2,1
+GPT-5.2 · effort medium,derm_only,SCC,other benign,5,0,0,0,2,2,1
+GPT-5.2 · effort medium,derm_only,collision_malignant,actinic keratosis,1,0,1,0,0,0,0
+GPT-5.2 · effort medium,derm_only,melanoma,BCC,7,7,3,4,0,0,0
+GPT-5.2 · effort medium,derm_only,melanoma,actinic keratosis,3,0,1,0,2,0,0
+GPT-5.2 · effort medium,derm_only,melanoma,melanoma,33,33,8,21,0,1,3
+GPT-5.2 · effort medium,derm_only,melanoma,other benign,12,0,4,4,2,0,2
+GPT-5.2 · effort medium,derm_plus_clin,BCC,BCC,56,56,13,10,6,14,13
+GPT-5.2 · effort medium,derm_plus_clin,BCC,SCC,5,5,1,0,1,1,2
+GPT-5.2 · effort medium,derm_plus_clin,BCC,actinic keratosis,50,0,2,2,17,14,15
+GPT-5.2 · effort medium,derm_plus_clin,BCC,melanoma,7,7,4,2,0,1,0
+GPT-5.2 · effort medium,derm_plus_clin,BCC,other benign,23,0,0,3,6,7,7
+GPT-5.2 · effort medium,derm_plus_clin,SCC,BCC,7,7,0,0,5,1,1
+GPT-5.2 · effort medium,derm_plus_clin,SCC,SCC,9,9,1,1,3,3,1
+GPT-5.2 · effort medium,derm_plus_clin,SCC,actinic keratosis,15,0,0,1,5,5,4
+GPT-5.2 · effort medium,derm_plus_clin,SCC,other benign,2,0,0,0,1,1,0
+GPT-5.2 · effort medium,derm_plus_clin,collision_malignant,SCC,1,1,1,0,0,0,0
+GPT-5.2 · effort medium,derm_plus_clin,melanoma,BCC,6,6,1,5,0,0,0
+GPT-5.2 · effort medium,derm_plus_clin,melanoma,actinic keratosis,4,0,1,1,2,0,0
+GPT-5.2 · effort medium,derm_plus_clin,melanoma,melanoma,19,19,6,12,0,1,0
+GPT-5.2 · effort medium,derm_plus_clin,melanoma,other benign,26,0,8,11,2,0,5
+GPT-5.2 · effort none,derm_only,BCC,BCC,70,70,11,9,11,14,25
+GPT-5.2 · effort none,derm_only,BCC,actinic keratosis,22,0,1,2,5,11,3
+GPT-5.2 · effort none,derm_only,BCC,melanoma,13,13,7,5,0,1,0
+GPT-5.2 · effort none,derm_only,BCC,other benign,36,0,1,1,14,11,9
+GPT-5.2 · effort none,derm_only,SCC,BCC,21,21,0,1,11,6,3
+GPT-5.2 · effort none,derm_only,SCC,SCC,2,2,1,0,0,0,1
+GPT-5.2 · effort none,derm_only,SCC,actinic keratosis,3,0,0,0,1,1,1
+GPT-5.2 · effort none,derm_only,SCC,other benign,7,0,0,1,2,3,1
+GPT-5.2 · effort none,derm_only,collision_malignant,other benign,1,0,1,0,0,0,0
+GPT-5.2 · effort none,derm_only,melanoma,BCC,10,10,3,5,2,0,0
+GPT-5.2 · effort none,derm_only,melanoma,actinic keratosis,2,0,0,0,2,0,0
+GPT-5.2 · effort none,derm_only,melanoma,melanoma,28,28,8,16,0,1,3
+GPT-5.2 · effort none,derm_only,melanoma,other benign,15,0,5,8,0,0,2
+GPT-5.2 · effort none,derm_plus_clin,BCC,BCC,56,56,12,8,8,11,17
+GPT-5.2 · effort none,derm_plus_clin,BCC,SCC,3,3,0,1,0,0,2
+GPT-5.2 · effort none,derm_plus_clin,BCC,actinic keratosis,32,0,1,0,9,14,8
+GPT-5.2 · effort none,derm_plus_clin,BCC,melanoma,10,10,5,4,0,1,0
+GPT-5.2 · effort none,derm_plus_clin,BCC,other benign,40,0,2,4,13,11,10
+GPT-5.2 · effort none,derm_plus_clin,SCC,BCC,10,10,0,0,6,2,2
+GPT-5.2 · effort none,derm_plus_clin,SCC,SCC,6,6,1,1,2,2,0
+GPT-5.2 · effort none,derm_plus_clin,SCC,actinic keratosis,14,0,0,0,6,4,4
+GPT-5.2 · effort none,derm_plus_clin,SCC,other benign,3,0,0,1,0,2,0
+GPT-5.2 · effort none,derm_plus_clin,collision_malignant,actinic keratosis,1,0,1,0,0,0,0
+GPT-5.2 · effort none,derm_plus_clin,melanoma,BCC,7,7,3,3,1,0,0
+GPT-5.2 · effort none,derm_plus_clin,melanoma,actinic keratosis,1,0,0,0,1,0,0
+GPT-5.2 · effort none,derm_plus_clin,melanoma,melanoma,20,20,8,11,0,1,0
+GPT-5.2 · effort none,derm_plus_clin,melanoma,other benign,27,0,5,15,2,0,5
+GPT-5.6 Luna · effort medium,derm_only,BCC,BCC,73,73,10,8,16,17,22
+GPT-5.6 Luna · effort medium,derm_only,BCC,SCC,9,9,3,2,0,2,2
+GPT-5.6 Luna · effort medium,derm_only,BCC,actinic keratosis,42,0,0,2,14,17,9
+GPT-5.6 Luna · effort medium,derm_only,BCC,melanoma,14,14,7,4,0,1,2
+GPT-5.6 Luna · effort medium,derm_only,BCC,other benign,3,0,0,1,0,0,2
+GPT-5.6 Luna · effort medium,derm_only,SCC,BCC,10,10,0,0,7,2,1
+GPT-5.6 Luna · effort medium,derm_only,SCC,SCC,10,10,0,1,5,2,2
+GPT-5.6 Luna · effort medium,derm_only,SCC,actinic keratosis,12,0,1,1,2,5,3
+GPT-5.6 Luna · effort medium,derm_only,SCC,other benign,1,0,0,0,0,1,0
+GPT-5.6 Luna · effort medium,derm_only,collision_malignant,SCC,1,1,1,0,0,0,0
+GPT-5.6 Luna · effort medium,derm_only,melanoma,BCC,10,10,3,6,1,0,0
+GPT-5.6 Luna · effort medium,derm_only,melanoma,actinic keratosis,3,0,0,2,1,0,0
+GPT-5.6 Luna · effort medium,derm_only,melanoma,melanoma,25,25,5,16,0,1,3
+GPT-5.6 Luna · effort medium,derm_only,melanoma,other benign,17,0,8,5,2,0,2
+GPT-5.6 Luna · effort medium,derm_plus_clin,BCC,BCC,61,61,9,9,9,14,20
+GPT-5.6 Luna · effort medium,derm_plus_clin,BCC,SCC,11,11,3,2,3,1,2
+GPT-5.6 Luna · effort medium,derm_plus_clin,BCC,actinic keratosis,51,0,1,4,15,19,12
+GPT-5.6 Luna · effort medium,derm_plus_clin,BCC,melanoma,8,8,5,1,0,1,1
+GPT-5.6 Luna · effort medium,derm_plus_clin,BCC,other benign,10,0,2,1,3,2,2
+GPT-5.6 Luna · effort medium,derm_plus_clin,SCC,BCC,6,6,0,0,4,0,2
+GPT-5.6 Luna · effort medium,derm_plus_clin,SCC,SCC,8,8,1,1,3,3,0
+GPT-5.6 Luna · effort medium,derm_plus_clin,SCC,actinic keratosis,19,0,0,1,7,7,4
+GPT-5.6 Luna · effort medium,derm_plus_clin,collision_malignant,SCC,1,1,1,0,0,0,0
+GPT-5.6 Luna · effort medium,derm_plus_clin,melanoma,BCC,12,12,5,6,1,0,0
+GPT-5.6 Luna · effort medium,derm_plus_clin,melanoma,SCC,1,1,0,1,0,0,0
+GPT-5.6 Luna · effort medium,derm_plus_clin,melanoma,actinic keratosis,5,0,1,3,1,0,0
+GPT-5.6 Luna · effort medium,derm_plus_clin,melanoma,melanoma,13,13,3,7,1,1,1
+GPT-5.6 Luna · effort medium,derm_plus_clin,melanoma,other benign,24,0,7,12,1,0,4

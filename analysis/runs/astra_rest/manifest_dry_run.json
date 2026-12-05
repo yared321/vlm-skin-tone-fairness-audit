@@ -1,0 +1,26 @@
+{
+  "run_tag": "astra_rest",
+  "created_utc": "2026-12-04T15:40:40.171345+00:00",
+  "args": {
+    "models": "['gpt-6-astra']",
+    "conditions": "['derm_only', 'derm_plus_clin']",
+    "prompt": "original",
+    "lesion_file": "analysis/runs/astra_remaining_260.csv",
+    "repeats": "1",
+    "run_tag": "astra_rest",
+    "reasoning_effort": "None",
+    "max_retries": "3",
+    "workers": "4",
+    "seed": "20261204",
+    "dry_run": "True",
+    "budget_usd": "None"
+  },
+  "n_lesions": 260,
+  "n_jobs_pending": 520,
+  "n_already_done": 0,
+  "prompt_sha": {
+    "derm_only": "852649ead60f",
+    "derm_plus_clin": "1773fa4e60a6"
+  },
+  "openai_sdk": "3.13.0"
+}

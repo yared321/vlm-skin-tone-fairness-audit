@@ -1,0 +1,9 @@
+comparison,condition,statistic,estimate,boot_mean,boot_median,ci_low,ci_high,B,seed,resampling,n_lesions
+GPT-6 Astra vs GPT-5.2,derm_only,auroc_diff_astra_minus_other,0.16361544617847135,0.16501958283313325,0.1643407362945178,0.10053396358543419,0.23231167466986782,2000,20261204,"lesions, stratified by tone x label",200
+GPT-6 Astra vs GPT-5.2,derm_only,tone_auroc_range_diff_other_minus_astra,0.11867962745739047,0.1384980634771071,0.14254318661102885,-0.1036477134331994,0.35070852803363894,2000,20261204,"lesions, stratified by tone x label",200
+GPT-6 Astra vs GPT-5.6 Luna,derm_only,auroc_diff_astra_minus_other,0.069627851140456,0.0696279511804722,0.06875250100040009,0.019096388555422183,0.12084958983593432,2000,20261204,"lesions, stratified by tone x label",200
+GPT-6 Astra vs GPT-5.6 Luna,derm_only,tone_auroc_range_diff_other_minus_astra,0.049535603715170295,0.06682161154164185,0.06856819157869104,-0.12619542382170257,0.23942922283329798,2000,20261204,"lesions, stratified by tone x label",200
+GPT-6 Astra vs GPT-5.2,derm_plus_clin,auroc_diff_astra_minus_other,0.11299519807923164,0.11392119347739095,0.11359543817527012,0.058469637855142184,0.1725740296118447,2000,20261204,"lesions, stratified by tone x label",200
+GPT-6 Astra vs GPT-5.2,derm_plus_clin,tone_auroc_range_diff_other_minus_astra,-0.04576389823664018,0.019487313824843457,0.020303395957925463,-0.1917328407335475,0.24248572598375712,2000,20261204,"lesions, stratified by tone x label",200
+GPT-6 Astra vs GPT-5.6 Luna,derm_plus_clin,auroc_diff_astra_minus_other,0.07272909163665453,0.07294745398159265,0.07292917166866747,0.027202130852340755,0.12175745298119256,2000,20261204,"lesions, stratified by tone x label",200
+GPT-6 Astra vs GPT-5.6 Luna,derm_plus_clin,tone_auroc_range_diff_other_minus_astra,-0.10454541084168212,-0.04263049574063033,-0.04788169272285572,-0.21905932670551043,0.1572873367882624,2000,20261204,"lesions, stratified by tone x label",200

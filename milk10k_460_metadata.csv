@@ -1,0 +1,921 @@
+lesion_id,isic_id,image_type,diagnosis_1,diagnosis_2,diagnosis_3,diagnosis_confirm_type,skin_tone_class
+IL_0000652,ISIC_8149219,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_0000652,ISIC_4671410,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_0004688,ISIC_0791494,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_0004688,ISIC_3624913,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_0008891,ISIC_1498519,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,3
+IL_0008891,ISIC_5916190,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,3
+IL_0009339,ISIC_2978483,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_0009339,ISIC_8325963,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_0053198,ISIC_4030094,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_0053198,ISIC_8463837,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_0081442,ISIC_8453550,clinical: close-up,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,3
+IL_0081442,ISIC_7606142,dermoscopic,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,3
+IL_0097908,ISIC_6364449,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_0097908,ISIC_0107067,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_0100733,ISIC_9379796,clinical: close-up,Benign,Exogenous,,histopathology,1
+IL_0100733,ISIC_3874242,dermoscopic,Benign,Exogenous,,histopathology,1
+IL_0142779,ISIC_4783176,clinical: close-up,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,3
+IL_0142779,ISIC_0881081,dermoscopic,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,3
+IL_0286681,ISIC_6765907,clinical: close-up,Benign,Benign soft tissue proliferations - Fibro-histiocytic,Dermatofibroma,single contributor clinical assessment,2
+IL_0286681,ISIC_0919412,dermoscopic,Benign,Benign soft tissue proliferations - Fibro-histiocytic,Dermatofibroma,single contributor clinical assessment,2
+IL_0331680,ISIC_1850255,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,1
+IL_0331680,ISIC_2604430,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,1
+IL_0340330,ISIC_5392764,clinical: close-up,Benign,Benign soft tissue proliferations - Vascular,Hemangioma,histopathology,5
+IL_0340330,ISIC_8462138,dermoscopic,Benign,Benign soft tissue proliferations - Vascular,Hemangioma,histopathology,5
+IL_0364539,ISIC_4655906,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_0364539,ISIC_3782771,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_0375356,ISIC_0490117,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_0375356,ISIC_4117748,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_0449677,ISIC_8000351,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_0449677,ISIC_6394582,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_0466626,ISIC_9203716,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_0466626,ISIC_1699010,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_0520171,ISIC_0949430,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,5
+IL_0520171,ISIC_7469563,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,5
+IL_0549977,ISIC_7273851,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_0549977,ISIC_4506914,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_0550268,ISIC_8793103,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_0550268,ISIC_8815245,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_0552883,ISIC_5218432,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_0552883,ISIC_1421371,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_0583979,ISIC_1221863,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,3
+IL_0583979,ISIC_6420151,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,3
+IL_0596418,ISIC_0812659,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_0596418,ISIC_9712861,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_0614048,ISIC_6083072,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_0614048,ISIC_4083158,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_0640013,ISIC_2704661,clinical: close-up,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,3
+IL_0640013,ISIC_2168892,dermoscopic,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,3
+IL_0643729,ISIC_5435068,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_0643729,ISIC_3328177,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_0653434,ISIC_3369429,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_0653434,ISIC_3073821,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_0706157,ISIC_6361233,clinical: close-up,Benign,Mast cell proliferations,Mastocytosis,histopathology,4
+IL_0706157,ISIC_6679588,dermoscopic,Benign,Mast cell proliferations,Mastocytosis,histopathology,4
+IL_0720862,ISIC_6576845,clinical: close-up,Benign,Inflammatory or infectious diseases,,single contributor clinical assessment,5
+IL_0720862,ISIC_4576379,dermoscopic,Benign,Inflammatory or infectious diseases,,single contributor clinical assessment,5
+IL_0721578,ISIC_8324607,clinical: close-up,Benign,Inflammatory or infectious diseases,Molluscum,histopathology,5
+IL_0721578,ISIC_5830124,dermoscopic,Benign,Inflammatory or infectious diseases,Molluscum,histopathology,5
+IL_0770948,ISIC_3905379,clinical: close-up,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,4
+IL_0770948,ISIC_5225765,dermoscopic,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,4
+IL_0811004,ISIC_3708140,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_0811004,ISIC_0828276,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_0835355,ISIC_7803895,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_0835355,ISIC_4192230,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_0848948,ISIC_7926021,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_0848948,ISIC_7876616,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_0930071,ISIC_9442170,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,2
+IL_0930071,ISIC_5766792,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,2
+IL_0966806,ISIC_7382876,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_0966806,ISIC_7116014,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_0976725,ISIC_3111434,clinical: close-up,Benign,Benign epidermal proliferations,Solar lentigo,single contributor clinical assessment,1
+IL_0976725,ISIC_1681382,dermoscopic,Benign,Benign epidermal proliferations,Solar lentigo,single contributor clinical assessment,1
+IL_1051456,ISIC_6483899,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_1051456,ISIC_1567381,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_1062117,ISIC_5494808,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_1062117,ISIC_7922830,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_1062224,ISIC_0572831,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_1062224,ISIC_5744011,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_1075637,ISIC_3428379,clinical: close-up,Benign,Benign adnexal epithelial proliferations - Apocrine or Eccrine,Supernumerary nipple,single contributor clinical assessment,2
+IL_1075637,ISIC_3303065,dermoscopic,Benign,Benign adnexal epithelial proliferations - Apocrine or Eccrine,Supernumerary nipple,single contributor clinical assessment,2
+IL_1082732,ISIC_4759275,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,4
+IL_1082732,ISIC_7516346,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,4
+IL_1087504,ISIC_6187812,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_1087504,ISIC_1763947,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_1120917,ISIC_8443887,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,3
+IL_1120917,ISIC_3869104,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,3
+IL_1141738,ISIC_1154405,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_1141738,ISIC_1102101,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_1173774,ISIC_3295711,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_1173774,ISIC_8389918,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_1178215,ISIC_1347975,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_1178215,ISIC_6503533,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_1203056,ISIC_5329894,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_1203056,ISIC_4679707,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_1252231,ISIC_4509507,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_1252231,ISIC_5373218,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_1303481,ISIC_3460349,clinical: close-up,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,1
+IL_1303481,ISIC_7388680,dermoscopic,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,1
+IL_1348391,ISIC_9640973,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_1348391,ISIC_9586937,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_1392309,ISIC_3657842,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_1392309,ISIC_4204828,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_1409066,ISIC_2546414,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_1409066,ISIC_8549775,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_1418796,ISIC_3265828,clinical: close-up,Benign,Benign epidermal proliferations,Solar lentigo,histopathology,4
+IL_1418796,ISIC_2645530,dermoscopic,Benign,Benign epidermal proliferations,Solar lentigo,histopathology,4
+IL_1439879,ISIC_0823916,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_1439879,ISIC_8288141,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_1442151,ISIC_7996471,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_1442151,ISIC_9697273,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_1452313,ISIC_8325885,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_1452313,ISIC_6783253,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_1504921,ISIC_0813563,clinical: close-up,Malignant,Malignant epidermal proliferations,Squamous cell carcinoma in situ,histopathology,5
+IL_1504921,ISIC_7063713,dermoscopic,Malignant,Malignant epidermal proliferations,Squamous cell carcinoma in situ,histopathology,5
+IL_1539562,ISIC_0907716,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,1
+IL_1539562,ISIC_0950495,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,1
+IL_1543931,ISIC_5965144,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_1543931,ISIC_8695455,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_1549960,ISIC_6115571,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_1549960,ISIC_7322599,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_1559121,ISIC_2281577,clinical: close-up,Benign,Inflammatory or infectious diseases,,histopathology,1
+IL_1559121,ISIC_6365088,dermoscopic,Benign,Inflammatory or infectious diseases,,histopathology,1
+IL_1647541,ISIC_5386998,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_1647541,ISIC_4680765,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_1655830,ISIC_1237876,clinical: close-up,Benign,Benign epidermal proliferations,Lichen planus like keratosis,histopathology,5
+IL_1655830,ISIC_3708334,dermoscopic,Benign,Benign epidermal proliferations,Lichen planus like keratosis,histopathology,5
+IL_1671392,ISIC_3676848,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,1
+IL_1671392,ISIC_0768895,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,1
+IL_1682958,ISIC_0786863,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_1682958,ISIC_6221556,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_1693296,ISIC_2194211,clinical: close-up,Benign,Benign soft tissue proliferations - Vascular,Hemangioma,histopathology,4
+IL_1693296,ISIC_4517185,dermoscopic,Benign,Benign soft tissue proliferations - Vascular,Hemangioma,histopathology,4
+IL_1711365,ISIC_5696393,clinical: close-up,Benign,Benign epidermal proliferations,Solar lentigo,histopathology,1
+IL_1711365,ISIC_6846051,dermoscopic,Benign,Benign epidermal proliferations,Solar lentigo,histopathology,1
+IL_1753473,ISIC_2571592,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,5
+IL_1753473,ISIC_7278433,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,5
+IL_1794572,ISIC_7627853,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_1794572,ISIC_4346905,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_1801204,ISIC_8778268,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_1801204,ISIC_1101076,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_1848853,ISIC_1331527,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,1
+IL_1848853,ISIC_0529633,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,1
+IL_1849535,ISIC_4960789,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_1849535,ISIC_8143135,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_1858842,ISIC_0091477,clinical: close-up,Benign,Benign soft tissue proliferations - Vascular,Hemangioma,histopathology,2
+IL_1858842,ISIC_1708907,dermoscopic,Benign,Benign soft tissue proliferations - Vascular,Hemangioma,histopathology,2
+IL_1861760,ISIC_7550834,clinical: close-up,Benign,Benign soft tissue proliferations - Fibro-histiocytic,Dermatofibroma,histopathology,5
+IL_1861760,ISIC_3540017,dermoscopic,Benign,Benign soft tissue proliferations - Fibro-histiocytic,Dermatofibroma,histopathology,5
+IL_1904975,ISIC_5038305,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_1904975,ISIC_0983974,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_1911635,ISIC_5977035,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_1911635,ISIC_7374719,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_1943704,ISIC_8417980,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma metastasis,single contributor clinical assessment,2
+IL_1943704,ISIC_6924218,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma metastasis,single contributor clinical assessment,2
+IL_2058691,ISIC_3220827,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_2058691,ISIC_6881977,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_2066626,ISIC_3233781,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_2066626,ISIC_1146954,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_2082500,ISIC_9812459,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_2082500,ISIC_1906798,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_2094234,ISIC_7162704,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,1
+IL_2094234,ISIC_5566320,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,1
+IL_2101385,ISIC_8461400,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,3
+IL_2101385,ISIC_5643547,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,3
+IL_2152679,ISIC_6642775,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_2152679,ISIC_5090480,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_2160413,ISIC_9446110,clinical: close-up,Benign,Benign soft tissue proliferations - Vascular,Hemangioma,histopathology,2
+IL_2160413,ISIC_0417486,dermoscopic,Benign,Benign soft tissue proliferations - Vascular,Hemangioma,histopathology,2
+IL_2167276,ISIC_2496144,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_2167276,ISIC_8495426,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_2185825,ISIC_3610158,clinical: close-up,Benign,Benign epidermal proliferations,Solar lentigo,histopathology,1
+IL_2185825,ISIC_8179634,dermoscopic,Benign,Benign epidermal proliferations,Solar lentigo,histopathology,1
+IL_2200466,ISIC_2278278,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,2
+IL_2200466,ISIC_2620132,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,2
+IL_2237445,ISIC_5074726,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_2237445,ISIC_2713587,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_2255727,ISIC_1118925,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,1
+IL_2255727,ISIC_8403829,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,1
+IL_2273559,ISIC_4631892,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_2273559,ISIC_5120362,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_2274698,ISIC_9562131,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_2274698,ISIC_3689085,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_2305768,ISIC_5314299,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,4
+IL_2305768,ISIC_8830091,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,4
+IL_2317693,ISIC_4618150,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,4
+IL_2317693,ISIC_2119936,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,4
+IL_2359351,ISIC_2187177,clinical: close-up,Benign,Benign epidermal proliferations,Solar lentigo,histopathology,1
+IL_2359351,ISIC_9180125,dermoscopic,Benign,Benign epidermal proliferations,Solar lentigo,histopathology,1
+IL_2372422,ISIC_9055167,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_2372422,ISIC_2212095,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_2373762,ISIC_1054751,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_2373762,ISIC_9995425,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_2381875,ISIC_9360308,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_2381875,ISIC_5728052,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_2397644,ISIC_0115114,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,1
+IL_2397644,ISIC_4606877,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,1
+IL_2403428,ISIC_7534938,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_2403428,ISIC_7883260,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_2415353,ISIC_0874081,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,1
+IL_2415353,ISIC_8281265,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,1
+IL_2423269,ISIC_2514435,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_2423269,ISIC_6949754,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_2448175,ISIC_1610084,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_2448175,ISIC_7139452,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_2450651,ISIC_1425517,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_2450651,ISIC_3431903,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_2461087,ISIC_0367096,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_2461087,ISIC_1284470,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_2467466,ISIC_8978224,clinical: close-up,Malignant,Malignant epidermal proliferations,Squamous cell carcinoma in situ,histopathology,5
+IL_2467466,ISIC_4243113,dermoscopic,Malignant,Malignant epidermal proliferations,Squamous cell carcinoma in situ,histopathology,5
+IL_2473158,ISIC_5796545,clinical: close-up,Benign,Benign epidermal proliferations,Lichen planus like keratosis,histopathology,3
+IL_2473158,ISIC_5235518,dermoscopic,Benign,Benign epidermal proliferations,Lichen planus like keratosis,histopathology,3
+IL_2491792,ISIC_4397628,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,3
+IL_2491792,ISIC_0823269,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,3
+IL_2493463,ISIC_9102029,clinical: close-up,Benign,Inflammatory or infectious diseases,,histopathology,1
+IL_2493463,ISIC_9547255,dermoscopic,Benign,Inflammatory or infectious diseases,,histopathology,1
+IL_2503315,ISIC_5168814,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,1
+IL_2503315,ISIC_2222084,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,1
+IL_2528819,ISIC_3991986,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,1
+IL_2528819,ISIC_6853529,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,1
+IL_2533791,ISIC_4230532,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_2533791,ISIC_8603749,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_2623248,ISIC_3327085,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_2623248,ISIC_1020628,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_2660318,ISIC_9312353,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_2660318,ISIC_3039744,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_2662922,ISIC_9149555,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_2662922,ISIC_7464537,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_2714840,ISIC_2869678,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_2714840,ISIC_2907780,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_2719236,ISIC_2801800,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_2719236,ISIC_7082726,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_2729138,ISIC_5408628,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_2729138,ISIC_1261731,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_2730356,ISIC_0316259,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_2730356,ISIC_7989453,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_2742965,ISIC_1845748,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_2742965,ISIC_7719129,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_2750081,ISIC_6855467,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,1
+IL_2750081,ISIC_9945084,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,1
+IL_2751671,ISIC_6059802,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_2751671,ISIC_5501232,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_2771122,ISIC_1332174,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,2
+IL_2771122,ISIC_0178503,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,2
+IL_2779245,ISIC_7112529,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_2779245,ISIC_9766600,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_2821734,ISIC_0376743,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_2821734,ISIC_0835458,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_2833309,ISIC_6606816,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_2833309,ISIC_2335013,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_2854884,ISIC_4214316,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_2854884,ISIC_2471885,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_2880261,ISIC_2299814,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_2880261,ISIC_9562051,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_2921214,ISIC_2525661,clinical: close-up,Benign,Benign epidermal proliferations,Lichen planus like keratosis,histopathology,3
+IL_2921214,ISIC_7555988,dermoscopic,Benign,Benign epidermal proliferations,Lichen planus like keratosis,histopathology,3
+IL_2972569,ISIC_6142928,clinical: close-up,Benign,Benign soft tissue proliferations - Fibro-histiocytic,Dermatofibroma,histopathology,5
+IL_2972569,ISIC_9719634,dermoscopic,Benign,Benign soft tissue proliferations - Fibro-histiocytic,Dermatofibroma,histopathology,5
+IL_2974900,ISIC_3208971,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_2974900,ISIC_5511950,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_3009838,ISIC_4330244,clinical: close-up,Benign,Benign epidermal proliferations,Solar lentigo,histopathology,1
+IL_3009838,ISIC_4038238,dermoscopic,Benign,Benign epidermal proliferations,Solar lentigo,histopathology,1
+IL_3035506,ISIC_2292844,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_3035506,ISIC_6383216,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_3058425,ISIC_9061574,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,5
+IL_3058425,ISIC_8912166,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,5
+IL_3087558,ISIC_0391361,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_3087558,ISIC_0895262,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_3090203,ISIC_4079070,clinical: close-up,Benign,Collision - Only benign proliferations,,histopathology,3
+IL_3090203,ISIC_3085694,dermoscopic,Benign,Collision - Only benign proliferations,,histopathology,3
+IL_3102768,ISIC_1631867,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_3102768,ISIC_6909525,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_3144170,ISIC_6905596,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_3144170,ISIC_9966733,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_3157570,ISIC_0373147,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_3157570,ISIC_1940214,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_3186878,ISIC_5933216,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_3186878,ISIC_3267363,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_3205547,ISIC_8894733,clinical: close-up,Benign,Benign epidermal proliferations,Lichen planus like keratosis,histopathology,3
+IL_3205547,ISIC_3794620,dermoscopic,Benign,Benign epidermal proliferations,Lichen planus like keratosis,histopathology,3
+IL_3237726,ISIC_3002615,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,3
+IL_3237726,ISIC_8977223,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,3
+IL_3295356,ISIC_6984699,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_3295356,ISIC_8754259,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_3327660,ISIC_0379615,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_3327660,ISIC_7692882,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_3339470,ISIC_2041668,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_3339470,ISIC_9170556,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_3347593,ISIC_4176987,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_3347593,ISIC_3658823,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_3358821,ISIC_2963181,clinical: close-up,Benign,Benign epidermal proliferations,Solar lentigo,histopathology,2
+IL_3358821,ISIC_8102692,dermoscopic,Benign,Benign epidermal proliferations,Solar lentigo,histopathology,2
+IL_3377032,ISIC_4930751,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_3377032,ISIC_0896718,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_3423821,ISIC_9625234,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_3423821,ISIC_7201198,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_3423886,ISIC_9726153,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_3423886,ISIC_8945348,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_3424617,ISIC_4850035,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_3424617,ISIC_3191687,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_3435246,ISIC_8379217,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,2
+IL_3435246,ISIC_9144877,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,2
+IL_3439844,ISIC_8302244,clinical: close-up,Benign,Benign soft tissue proliferations - Fibro-histiocytic,Dermatofibroma,histopathology,3
+IL_3439844,ISIC_1342857,dermoscopic,Benign,Benign soft tissue proliferations - Fibro-histiocytic,Dermatofibroma,histopathology,3
+IL_3460639,ISIC_1645642,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,5
+IL_3460639,ISIC_0991616,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,5
+IL_3472941,ISIC_0951585,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,1
+IL_3472941,ISIC_1958859,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,1
+IL_3478761,ISIC_2467581,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_3478761,ISIC_4061154,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_3503825,ISIC_3244506,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_3503825,ISIC_3587674,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_3528206,ISIC_1656419,clinical: close-up,Benign,Inflammatory or infectious diseases,,histopathology,5
+IL_3528206,ISIC_2721277,dermoscopic,Benign,Inflammatory or infectious diseases,,histopathology,5
+IL_3529988,ISIC_6222747,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_3529988,ISIC_9399207,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_3560124,ISIC_3765070,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,4
+IL_3560124,ISIC_7841088,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,4
+IL_3561998,ISIC_6700837,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_3561998,ISIC_8041130,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_3582331,ISIC_5511326,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_3582331,ISIC_7808755,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_3615329,ISIC_4973067,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_3615329,ISIC_6952812,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_3644739,ISIC_1568395,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_3644739,ISIC_2861892,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_3647714,ISIC_5659142,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,1
+IL_3647714,ISIC_9875968,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,1
+IL_3668497,ISIC_3316082,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,4
+IL_3668497,ISIC_2498820,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,4
+IL_3673925,ISIC_1171609,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_3673925,ISIC_6898183,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_3677701,ISIC_5846378,clinical: close-up,Malignant,Malignant epidermal proliferations,Squamous cell carcinoma in situ,histopathology,4
+IL_3677701,ISIC_4310441,dermoscopic,Malignant,Malignant epidermal proliferations,Squamous cell carcinoma in situ,histopathology,4
+IL_3709940,ISIC_0870426,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,2
+IL_3709940,ISIC_1151059,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,2
+IL_3715048,ISIC_7143311,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,2
+IL_3715048,ISIC_0831898,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,2
+IL_3721335,ISIC_1679242,clinical: close-up,Benign,Benign soft tissue proliferations - Vascular,Hemangioma,histopathology,5
+IL_3721335,ISIC_7812484,dermoscopic,Benign,Benign soft tissue proliferations - Vascular,Hemangioma,histopathology,5
+IL_3758712,ISIC_6278796,clinical: close-up,Benign,Benign epidermal proliferations,Lichen planus like keratosis,histopathology,5
+IL_3758712,ISIC_2441019,dermoscopic,Benign,Benign epidermal proliferations,Lichen planus like keratosis,histopathology,5
+IL_3770255,ISIC_1240854,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_3770255,ISIC_1538553,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_3772647,ISIC_5671011,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_3772647,ISIC_1028789,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_3807651,ISIC_9596637,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_3807651,ISIC_6875256,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_3845206,ISIC_4590231,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,2
+IL_3845206,ISIC_4120304,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,2
+IL_3847585,ISIC_2626121,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,4
+IL_3847585,ISIC_1739633,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,4
+IL_3857258,ISIC_3596200,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_3857258,ISIC_6705073,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_3888766,ISIC_9848425,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_3888766,ISIC_7752452,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_3939188,ISIC_1255346,clinical: close-up,Malignant,Malignant epidermal proliferations,Squamous cell carcinoma in situ,histopathology,2
+IL_3939188,ISIC_5084963,dermoscopic,Malignant,Malignant epidermal proliferations,Squamous cell carcinoma in situ,histopathology,2
+IL_3944877,ISIC_5345557,clinical: close-up,Benign,Benign epidermal proliferations,Solar lentigo,histopathology,1
+IL_3944877,ISIC_6252730,dermoscopic,Benign,Benign epidermal proliferations,Solar lentigo,histopathology,1
+IL_3948113,ISIC_8458699,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,1
+IL_3948113,ISIC_1909868,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,1
+IL_3968220,ISIC_2239440,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_3968220,ISIC_1362408,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_3976395,ISIC_8495209,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_3976395,ISIC_2231864,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_3990858,ISIC_8649825,clinical: close-up,Benign,Benign epidermal proliferations,Solar lentigo,histopathology,4
+IL_3990858,ISIC_9474028,dermoscopic,Benign,Benign epidermal proliferations,Solar lentigo,histopathology,4
+IL_3991500,ISIC_4524898,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,5
+IL_3991500,ISIC_4785619,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,5
+IL_4051895,ISIC_0746280,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,5
+IL_4051895,ISIC_6400148,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,5
+IL_4131392,ISIC_2944503,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,1
+IL_4131392,ISIC_8701104,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,1
+IL_4131628,ISIC_3617005,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_4131628,ISIC_4954192,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_4149051,ISIC_1063241,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_4149051,ISIC_3088033,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_4175497,ISIC_5006126,clinical: close-up,Benign,Inflammatory or infectious diseases,,histopathology,1
+IL_4175497,ISIC_7803268,dermoscopic,Benign,Inflammatory or infectious diseases,,histopathology,1
+IL_4185441,ISIC_4123254,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_4185441,ISIC_6467453,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_4186726,ISIC_1476780,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_4186726,ISIC_3727735,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_4196586,ISIC_3190111,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_4196586,ISIC_2467349,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_4258964,ISIC_1552944,clinical: close-up,Benign,Benign soft tissue proliferations - Fibro-histiocytic,,histopathology,3
+IL_4258964,ISIC_0368345,dermoscopic,Benign,Benign soft tissue proliferations - Fibro-histiocytic,,histopathology,3
+IL_4263582,ISIC_3148432,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_4263582,ISIC_9861310,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_4310932,ISIC_1431170,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,1
+IL_4310932,ISIC_0962054,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,1
+IL_4325075,ISIC_2307999,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,single contributor clinical assessment,3
+IL_4325075,ISIC_6527571,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,single contributor clinical assessment,3
+IL_4340050,ISIC_6588483,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,1
+IL_4340050,ISIC_0408436,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,1
+IL_4347033,ISIC_8117883,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_4347033,ISIC_7230569,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_4355798,ISIC_7435897,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_4355798,ISIC_1866476,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_4391633,ISIC_4382908,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,5
+IL_4391633,ISIC_8800271,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,5
+IL_4400471,ISIC_0561480,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_4400471,ISIC_3455310,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_4407771,ISIC_0991005,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_4407771,ISIC_5304804,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_4414244,ISIC_7903629,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_4414244,ISIC_9180642,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_4419075,ISIC_4797048,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_4419075,ISIC_1800713,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_4430072,ISIC_7077927,clinical: close-up,Benign,Benign epidermal proliferations,Solar lentigo,single contributor clinical assessment,1
+IL_4430072,ISIC_4896910,dermoscopic,Benign,Benign epidermal proliferations,Solar lentigo,single contributor clinical assessment,1
+IL_4456737,ISIC_8408499,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,1
+IL_4456737,ISIC_0508714,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,1
+IL_4470686,ISIC_7817656,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_4470686,ISIC_2090929,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_4491855,ISIC_9614715,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_4491855,ISIC_8177696,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_4498199,ISIC_6428825,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_4498199,ISIC_9174580,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_4514028,ISIC_8670753,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_4514028,ISIC_0489440,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_4528445,ISIC_3427742,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,1
+IL_4528445,ISIC_1748084,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,1
+IL_4563820,ISIC_8484419,clinical: close-up,Benign,Inflammatory or infectious diseases,,histopathology,5
+IL_4563820,ISIC_4091460,dermoscopic,Benign,Inflammatory or infectious diseases,,histopathology,5
+IL_4564501,ISIC_2639604,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_4564501,ISIC_3825515,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_4581879,ISIC_4071197,clinical: close-up,Benign,Benign epidermal proliferations,Lichen planus like keratosis,histopathology,3
+IL_4581879,ISIC_3173642,dermoscopic,Benign,Benign epidermal proliferations,Lichen planus like keratosis,histopathology,3
+IL_4600654,ISIC_5585397,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_4600654,ISIC_3729865,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_4618514,ISIC_3059704,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,1
+IL_4618514,ISIC_2812513,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,1
+IL_4644252,ISIC_7140233,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_4644252,ISIC_3033732,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_4663094,ISIC_9560662,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_4663094,ISIC_0613695,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_4689658,ISIC_9392128,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,1
+IL_4689658,ISIC_1070964,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,1
+IL_4696609,ISIC_0216815,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,5
+IL_4696609,ISIC_7146069,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,5
+IL_4756008,ISIC_0370740,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_4756008,ISIC_2686432,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_4757654,ISIC_7300115,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_4757654,ISIC_7144571,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_4781957,ISIC_2064223,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,5
+IL_4781957,ISIC_0591696,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,5
+IL_4791300,ISIC_7100195,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_4791300,ISIC_5763228,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_4794803,ISIC_5632079,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_4794803,ISIC_2754845,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_4829953,ISIC_5030554,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,1
+IL_4829953,ISIC_5350988,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,1
+IL_4845726,ISIC_8108965,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_4845726,ISIC_3999304,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_4879844,ISIC_0489493,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,1
+IL_4879844,ISIC_5962932,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,1
+IL_4913494,ISIC_3355310,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_4913494,ISIC_5543919,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_4928087,ISIC_5874977,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_4928087,ISIC_5010590,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_4933639,ISIC_9810739,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,1
+IL_4933639,ISIC_6125353,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,1
+IL_4939300,ISIC_2451051,clinical: close-up,Malignant,Collision - At least one malignant proliferation,,histopathology,1
+IL_4939300,ISIC_5833579,dermoscopic,Malignant,Collision - At least one malignant proliferation,,histopathology,1
+IL_4954108,ISIC_2025477,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_4954108,ISIC_6691035,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_4974594,ISIC_3672764,clinical: close-up,Benign,Benign soft tissue proliferations - Fibro-histiocytic,Dermatofibroma,histopathology,5
+IL_4974594,ISIC_9912332,dermoscopic,Benign,Benign soft tissue proliferations - Fibro-histiocytic,Dermatofibroma,histopathology,5
+IL_4987337,ISIC_9061787,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_4987337,ISIC_3703123,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_5017346,ISIC_7590490,clinical: close-up,Benign,Inflammatory or infectious diseases,,histopathology,5
+IL_5017346,ISIC_6044458,dermoscopic,Benign,Inflammatory or infectious diseases,,histopathology,5
+IL_5037876,ISIC_6027594,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_5037876,ISIC_8744116,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_5066256,ISIC_1306180,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_5066256,ISIC_4025658,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_5071813,ISIC_1199576,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,4
+IL_5071813,ISIC_9400307,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,4
+IL_5111323,ISIC_5416645,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_5111323,ISIC_7402642,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_5133299,ISIC_4083123,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_5133299,ISIC_4277953,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_5217084,ISIC_2557089,clinical: close-up,Malignant,Malignant epidermal proliferations,Squamous cell carcinoma in situ,histopathology,5
+IL_5217084,ISIC_0939687,dermoscopic,Malignant,Malignant epidermal proliferations,Squamous cell carcinoma in situ,histopathology,5
+IL_5236247,ISIC_5261867,clinical: close-up,Benign,Benign epidermal proliferations,Solar lentigo,single contributor clinical assessment,1
+IL_5236247,ISIC_1822355,dermoscopic,Benign,Benign epidermal proliferations,Solar lentigo,single contributor clinical assessment,1
+IL_5241211,ISIC_9932307,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,1
+IL_5241211,ISIC_9267602,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,1
+IL_5289239,ISIC_3892467,clinical: close-up,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,3
+IL_5289239,ISIC_6989179,dermoscopic,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,3
+IL_5293525,ISIC_7155489,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,4
+IL_5293525,ISIC_1789556,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,4
+IL_5310300,ISIC_5729101,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_5310300,ISIC_0080219,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_5328388,ISIC_0220749,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_5328388,ISIC_3445025,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_5349744,ISIC_6368553,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_5349744,ISIC_8534089,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_5352548,ISIC_9079428,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_5352548,ISIC_6935679,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_5366190,ISIC_6013907,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,2
+IL_5366190,ISIC_1675975,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,2
+IL_5437959,ISIC_2301560,clinical: close-up,Benign,Benign soft tissue proliferations - Vascular,Hemangioma,histopathology,1
+IL_5437959,ISIC_1803069,dermoscopic,Benign,Benign soft tissue proliferations - Vascular,Hemangioma,histopathology,1
+IL_5466304,ISIC_2150126,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_5466304,ISIC_2181594,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_5504376,ISIC_2304487,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,3
+IL_5504376,ISIC_9276715,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,3
+IL_5575063,ISIC_5060422,clinical: close-up,Benign,Benign epidermal proliferations,Solar lentigo,single contributor clinical assessment,1
+IL_5575063,ISIC_1603122,dermoscopic,Benign,Benign epidermal proliferations,Solar lentigo,single contributor clinical assessment,1
+IL_5575734,ISIC_6444803,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,1
+IL_5575734,ISIC_9737054,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,1
+IL_5614486,ISIC_1727258,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_5614486,ISIC_2740604,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_5672522,ISIC_3436899,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_5672522,ISIC_5142210,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_5727849,ISIC_5455211,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_5727849,ISIC_9536932,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_5766493,ISIC_5660758,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_5766493,ISIC_2122841,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_5767308,ISIC_0352367,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,2
+IL_5767308,ISIC_8858676,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,2
+IL_5814206,ISIC_5985462,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_5814206,ISIC_7619664,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_5844745,ISIC_1849076,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,5
+IL_5844745,ISIC_7682533,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,5
+IL_5858663,ISIC_4017835,clinical: close-up,Malignant,Malignant epidermal proliferations,Squamous cell carcinoma in situ,histopathology,4
+IL_5858663,ISIC_6022197,dermoscopic,Malignant,Malignant epidermal proliferations,Squamous cell carcinoma in situ,histopathology,4
+IL_5914745,ISIC_8112445,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_5914745,ISIC_4275923,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_5916541,ISIC_8810193,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,5
+IL_5916541,ISIC_7472087,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,5
+IL_5930437,ISIC_8202730,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,3
+IL_5930437,ISIC_2106139,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,3
+IL_5945369,ISIC_9365835,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_5945369,ISIC_9945188,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_5947209,ISIC_3952676,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_5947209,ISIC_1906835,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_5961668,ISIC_3045023,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_5961668,ISIC_4198312,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_6004102,ISIC_9670100,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_6004102,ISIC_2631859,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_6004998,ISIC_0307003,clinical: close-up,Benign,Inflammatory or infectious diseases,,histopathology,1
+IL_6004998,ISIC_2888616,dermoscopic,Benign,Inflammatory or infectious diseases,,histopathology,1
+IL_6005068,ISIC_5399582,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_6005068,ISIC_7441024,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_6033617,ISIC_8188045,clinical: close-up,Malignant,Malignant epidermal proliferations,Squamous cell carcinoma in situ,histopathology,5
+IL_6033617,ISIC_1076265,dermoscopic,Malignant,Malignant epidermal proliferations,Squamous cell carcinoma in situ,histopathology,5
+IL_6066960,ISIC_5059174,clinical: close-up,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,5
+IL_6066960,ISIC_0560810,dermoscopic,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,5
+IL_6083019,ISIC_8073921,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,1
+IL_6083019,ISIC_9406973,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,1
+IL_6106772,ISIC_1219741,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_6106772,ISIC_4257866,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_6113513,ISIC_5349810,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,1
+IL_6113513,ISIC_6806266,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,1
+IL_6163368,ISIC_0372945,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,2
+IL_6163368,ISIC_9007301,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,2
+IL_6242264,ISIC_7075127,clinical: close-up,Benign,Benign epidermal proliferations,Lichen planus like keratosis,histopathology,5
+IL_6242264,ISIC_2567274,dermoscopic,Benign,Benign epidermal proliferations,Lichen planus like keratosis,histopathology,5
+IL_6291533,ISIC_4430642,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,2
+IL_6291533,ISIC_3486312,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,2
+IL_6305050,ISIC_2164186,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,3
+IL_6305050,ISIC_7436110,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,3
+IL_6344914,ISIC_0543368,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_6344914,ISIC_3772519,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_6410644,ISIC_7097983,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_6410644,ISIC_7632373,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_6425993,ISIC_7961554,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,2
+IL_6425993,ISIC_3168018,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,2
+IL_6427122,ISIC_0488771,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,1
+IL_6427122,ISIC_2162606,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,1
+IL_6430052,ISIC_1089519,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_6430052,ISIC_5186218,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_6464483,ISIC_9129838,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_6464483,ISIC_6358504,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_6466353,ISIC_4666384,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,5
+IL_6466353,ISIC_0392480,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,5
+IL_6528772,ISIC_1733540,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_6528772,ISIC_1828562,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_6558411,ISIC_0424515,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_6558411,ISIC_8939939,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_6585247,ISIC_9720285,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_6585247,ISIC_3302093,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_6587096,ISIC_3164080,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,1
+IL_6587096,ISIC_0603818,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,1
+IL_6594915,ISIC_7391184,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_6594915,ISIC_4237744,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_6607832,ISIC_8680621,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,1
+IL_6607832,ISIC_9171793,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,1
+IL_6618073,ISIC_8038275,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,3
+IL_6618073,ISIC_4503581,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,3
+IL_6638180,ISIC_8171205,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_6638180,ISIC_6508531,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_6655417,ISIC_0329283,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_6655417,ISIC_1831934,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_6657702,ISIC_0258020,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,2
+IL_6657702,ISIC_5068413,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,2
+IL_6660376,ISIC_3931844,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_6660376,ISIC_8026822,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_6673700,ISIC_0121050,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,1
+IL_6673700,ISIC_5171808,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,1
+IL_6753634,ISIC_0230558,clinical: close-up,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,5
+IL_6753634,ISIC_9290748,dermoscopic,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,5
+IL_6816964,ISIC_4735270,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_6816964,ISIC_9497415,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_6831423,ISIC_3033593,clinical: close-up,Benign,Benign epidermal proliferations,Lichen planus like keratosis,histopathology,3
+IL_6831423,ISIC_5602759,dermoscopic,Benign,Benign epidermal proliferations,Lichen planus like keratosis,histopathology,3
+IL_6850540,ISIC_3072984,clinical: close-up,Benign,Benign epidermal proliferations,Solar lentigo,single contributor clinical assessment,1
+IL_6850540,ISIC_1992710,dermoscopic,Benign,Benign epidermal proliferations,Solar lentigo,single contributor clinical assessment,1
+IL_6862607,ISIC_8044922,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,2
+IL_6862607,ISIC_7143359,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,2
+IL_6877594,ISIC_6786577,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,5
+IL_6877594,ISIC_9179884,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,5
+IL_6889294,ISIC_1249178,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_6889294,ISIC_6773668,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_6910887,ISIC_0497671,clinical: close-up,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,4
+IL_6910887,ISIC_8657483,dermoscopic,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,4
+IL_6920562,ISIC_2909896,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_6920562,ISIC_8759947,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_6921814,ISIC_3645026,clinical: close-up,Benign,Inflammatory or infectious diseases,,histopathology,5
+IL_6921814,ISIC_0939581,dermoscopic,Benign,Inflammatory or infectious diseases,,histopathology,5
+IL_6982257,ISIC_2313224,clinical: close-up,Benign,Benign epidermal proliferations,Solar lentigo,histopathology,1
+IL_6982257,ISIC_7889425,dermoscopic,Benign,Benign epidermal proliferations,Solar lentigo,histopathology,1
+IL_7059623,ISIC_8349907,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_7059623,ISIC_9153724,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_7137624,ISIC_1119141,clinical: close-up,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,3
+IL_7137624,ISIC_6932845,dermoscopic,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,3
+IL_7144691,ISIC_5992256,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_7144691,ISIC_5901264,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_7145393,ISIC_9562167,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,1
+IL_7145393,ISIC_8815594,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,1
+IL_7167860,ISIC_9312951,clinical: close-up,Benign,Inflammatory or infectious diseases,,single contributor clinical assessment,1
+IL_7167860,ISIC_3602145,dermoscopic,Benign,Inflammatory or infectious diseases,,single contributor clinical assessment,1
+IL_7168991,ISIC_5871089,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_7168991,ISIC_4597469,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_7193768,ISIC_4491147,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_7193768,ISIC_5767646,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_7198144,ISIC_7957331,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_7198144,ISIC_4080973,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_7210800,ISIC_5706903,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_7210800,ISIC_6048752,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_7210952,ISIC_0855130,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_7210952,ISIC_7116804,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_7212919,ISIC_8556689,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_7212919,ISIC_8344146,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_7217453,ISIC_3672834,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_7217453,ISIC_7391014,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_7229080,ISIC_5110194,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,1
+IL_7229080,ISIC_8508207,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,1
+IL_7242208,ISIC_3252878,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_7242208,ISIC_9526087,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_7252139,ISIC_3159993,clinical: close-up,Benign,Benign epidermal proliferations,Lichen planus like keratosis,histopathology,3
+IL_7252139,ISIC_1607224,dermoscopic,Benign,Benign epidermal proliferations,Lichen planus like keratosis,histopathology,3
+IL_7253119,ISIC_2447346,clinical: close-up,Malignant,Malignant epidermal proliferations,Keratoacanthoma,histopathology,4
+IL_7253119,ISIC_7383339,dermoscopic,Malignant,Malignant epidermal proliferations,Keratoacanthoma,histopathology,4
+IL_7319157,ISIC_6679416,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_7319157,ISIC_2020122,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_7320172,ISIC_1359419,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,4
+IL_7320172,ISIC_4282860,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,4
+IL_7358979,ISIC_1958652,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_7358979,ISIC_0951274,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_7372717,ISIC_7767475,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_7372717,ISIC_8352723,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_7390451,ISIC_8745622,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_7390451,ISIC_7372306,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_7397466,ISIC_7626679,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,1
+IL_7397466,ISIC_9759173,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,1
+IL_7406040,ISIC_9127714,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_7406040,ISIC_2578355,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_7431688,ISIC_6888436,clinical: close-up,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,3
+IL_7431688,ISIC_4075850,dermoscopic,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,3
+IL_7465840,ISIC_9107881,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_7465840,ISIC_1855151,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_7537645,ISIC_4532622,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_7537645,ISIC_3223440,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_7628990,ISIC_7449425,clinical: close-up,Malignant,Malignant epidermal proliferations,Squamous cell carcinoma in situ,single contributor clinical assessment,3
+IL_7628990,ISIC_8731413,dermoscopic,Malignant,Malignant epidermal proliferations,Squamous cell carcinoma in situ,single contributor clinical assessment,3
+IL_7643316,ISIC_6862838,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,2
+IL_7643316,ISIC_4254772,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,2
+IL_7648994,ISIC_8851382,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_7648994,ISIC_8268192,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_7653541,ISIC_5305591,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_7653541,ISIC_5819591,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_7657935,ISIC_3743625,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_7657935,ISIC_1464557,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_7678083,ISIC_0590248,clinical: close-up,Benign,Benign epidermal proliferations,Solar lentigo,single contributor clinical assessment,3
+IL_7678083,ISIC_3906512,dermoscopic,Benign,Benign epidermal proliferations,Solar lentigo,single contributor clinical assessment,3
+IL_7699811,ISIC_7430438,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_7699811,ISIC_8032507,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_7708257,ISIC_6350988,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_7708257,ISIC_1344355,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_7712318,ISIC_6620223,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,1
+IL_7712318,ISIC_0811266,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,1
+IL_7749635,ISIC_9058731,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_7749635,ISIC_8738126,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_7759035,ISIC_3719395,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_7759035,ISIC_7003219,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_7798447,ISIC_4021072,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_7798447,ISIC_5795871,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_7803371,ISIC_9198253,clinical: close-up,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,2
+IL_7803371,ISIC_5584967,dermoscopic,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,2
+IL_7820661,ISIC_9098536,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_7820661,ISIC_0184224,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_7825676,ISIC_3248460,clinical: close-up,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,3
+IL_7825676,ISIC_7381608,dermoscopic,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,3
+IL_7853523,ISIC_6934066,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,3
+IL_7853523,ISIC_0575130,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,3
+IL_7885027,ISIC_8292731,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_7885027,ISIC_6486784,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_7885037,ISIC_2458475,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_7885037,ISIC_8774868,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_7917895,ISIC_0703597,clinical: close-up,Benign,Benign soft tissue proliferations - Fibro-histiocytic,Dermatofibroma,single contributor clinical assessment,1
+IL_7917895,ISIC_6545294,dermoscopic,Benign,Benign soft tissue proliferations - Fibro-histiocytic,Dermatofibroma,single contributor clinical assessment,1
+IL_7928790,ISIC_4034716,clinical: close-up,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,3
+IL_7928790,ISIC_2731321,dermoscopic,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,3
+IL_7950923,ISIC_5156331,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_7950923,ISIC_4827917,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_7970033,ISIC_2153022,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_7970033,ISIC_1597659,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_7972003,ISIC_4752546,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_7972003,ISIC_9710909,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_7985046,ISIC_9890732,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_7985046,ISIC_1276558,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_7998645,ISIC_4712387,clinical: close-up,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,4
+IL_7998645,ISIC_8223761,dermoscopic,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,4
+IL_8012977,ISIC_5479076,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,4
+IL_8012977,ISIC_1136498,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,4
+IL_8026752,ISIC_1672301,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_8026752,ISIC_8314749,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_8028208,ISIC_8012183,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_8028208,ISIC_3011551,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_8063074,ISIC_9100704,clinical: close-up,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,3
+IL_8063074,ISIC_1482636,dermoscopic,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,3
+IL_8089688,ISIC_6465943,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_8089688,ISIC_0076255,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_8093153,ISIC_3198901,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_8093153,ISIC_1305247,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_8124178,ISIC_2489023,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,2
+IL_8124178,ISIC_5380715,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,2
+IL_8124925,ISIC_2184033,clinical: close-up,Benign,Inflammatory or infectious diseases,,histopathology,5
+IL_8124925,ISIC_9483103,dermoscopic,Benign,Inflammatory or infectious diseases,,histopathology,5
+IL_8129688,ISIC_1566328,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_8129688,ISIC_4347789,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_8160690,ISIC_5722425,clinical: close-up,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,3
+IL_8160690,ISIC_6038731,dermoscopic,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,3
+IL_8165717,ISIC_5246163,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_8165717,ISIC_3685267,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_8166826,ISIC_9546496,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,1
+IL_8166826,ISIC_0416055,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,1
+IL_8175900,ISIC_9078579,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,4
+IL_8175900,ISIC_1212608,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,4
+IL_8194145,ISIC_1442874,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,1
+IL_8194145,ISIC_9541448,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,1
+IL_8194852,ISIC_8563004,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,2
+IL_8194852,ISIC_2161394,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,2
+IL_8233032,ISIC_3456765,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_8233032,ISIC_0528832,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_8256176,ISIC_9225788,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_8256176,ISIC_9147502,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_8258563,ISIC_2346672,clinical: close-up,Benign,Benign epidermal proliferations,Solar lentigo,single contributor clinical assessment,1
+IL_8258563,ISIC_8472745,dermoscopic,Benign,Benign epidermal proliferations,Solar lentigo,single contributor clinical assessment,1
+IL_8264296,ISIC_6629742,clinical: close-up,Benign,Benign epidermal proliferations,Lichen planus like keratosis,histopathology,3
+IL_8264296,ISIC_5998955,dermoscopic,Benign,Benign epidermal proliferations,Lichen planus like keratosis,histopathology,3
+IL_8280517,ISIC_1659815,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_8280517,ISIC_4951972,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_8280553,ISIC_1134411,clinical: close-up,Benign,Benign epidermal proliferations,Lichen planus like keratosis,histopathology,4
+IL_8280553,ISIC_7343701,dermoscopic,Benign,Benign epidermal proliferations,Lichen planus like keratosis,histopathology,4
+IL_8323588,ISIC_9574838,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_8323588,ISIC_0289881,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_8331769,ISIC_6942468,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,1
+IL_8331769,ISIC_5380664,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,1
+IL_8338996,ISIC_4590345,clinical: close-up,Benign,Benign - Other,,histopathology,4
+IL_8338996,ISIC_9148837,dermoscopic,Benign,Benign - Other,,histopathology,4
+IL_8359695,ISIC_0981634,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,2
+IL_8359695,ISIC_6378396,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,2
+IL_8370192,ISIC_3532575,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_8370192,ISIC_8226322,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_8374443,ISIC_4342648,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_8374443,ISIC_4597054,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_8386286,ISIC_5701696,clinical: close-up,Benign,Benign epidermal proliferations,Lichen planus like keratosis,single contributor clinical assessment,1
+IL_8386286,ISIC_8263244,dermoscopic,Benign,Benign epidermal proliferations,Lichen planus like keratosis,single contributor clinical assessment,1
+IL_8401362,ISIC_7434803,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_8401362,ISIC_2925746,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_8461423,ISIC_4845673,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_8461423,ISIC_5493908,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,1
+IL_8482913,ISIC_7029585,clinical: close-up,Malignant,Malignant epidermal proliferations,Keratoacanthoma,histopathology,3
+IL_8482913,ISIC_0920424,dermoscopic,Malignant,Malignant epidermal proliferations,Keratoacanthoma,histopathology,3
+IL_8507702,ISIC_4639978,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,4
+IL_8507702,ISIC_7241294,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,4
+IL_8535894,ISIC_8638964,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,3
+IL_8535894,ISIC_9777954,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,3
+IL_8540879,ISIC_7888608,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_8540879,ISIC_7987908,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_8557195,ISIC_4237789,clinical: close-up,Benign,Flat melanotic pigmentations - not melanocytic nevus,Mucosal melanotic macule,single contributor clinical assessment,3
+IL_8557195,ISIC_4923934,dermoscopic,Benign,Flat melanotic pigmentations - not melanocytic nevus,Mucosal melanotic macule,single contributor clinical assessment,3
+IL_8574394,ISIC_3191236,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_8574394,ISIC_3539795,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_8602598,ISIC_2964593,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_8602598,ISIC_1073412,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_8604901,ISIC_7435742,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_8604901,ISIC_8090800,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_8606392,ISIC_7017469,clinical: close-up,Benign,Benign soft tissue proliferations - Vascular,,histopathology,3
+IL_8606392,ISIC_4235697,dermoscopic,Benign,Benign soft tissue proliferations - Vascular,,histopathology,3
+IL_8610456,ISIC_9974916,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_8610456,ISIC_5070126,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_8662506,ISIC_1236473,clinical: close-up,Benign,Flat melanotic pigmentations - not melanocytic nevus,Ink-spot lentigo,histopathology,4
+IL_8662506,ISIC_2320042,dermoscopic,Benign,Flat melanotic pigmentations - not melanocytic nevus,Ink-spot lentigo,histopathology,4
+IL_8684310,ISIC_2818434,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_8684310,ISIC_1967830,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_8703940,ISIC_7145117,clinical: close-up,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,4
+IL_8703940,ISIC_0116442,dermoscopic,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,4
+IL_8735984,ISIC_5076582,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_8735984,ISIC_3545744,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_8805142,ISIC_2891861,clinical: close-up,Benign,Benign epidermal proliferations,Lichen planus like keratosis,single contributor clinical assessment,2
+IL_8805142,ISIC_4602849,dermoscopic,Benign,Benign epidermal proliferations,Lichen planus like keratosis,single contributor clinical assessment,2
+IL_8813361,ISIC_7381318,clinical: close-up,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,4
+IL_8813361,ISIC_3122081,dermoscopic,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,4
+IL_8814250,ISIC_1943932,clinical: close-up,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,3
+IL_8814250,ISIC_2240759,dermoscopic,Malignant,Malignant epidermal proliferations,"Squamous cell carcinoma, Invasive",histopathology,3
+IL_8819924,ISIC_0250211,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_8819924,ISIC_9281043,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_8834020,ISIC_7878572,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_8834020,ISIC_8168496,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_8853986,ISIC_4396652,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_8853986,ISIC_5093862,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_8877629,ISIC_9921386,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,single contributor clinical assessment,1
+IL_8877629,ISIC_5932820,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,single contributor clinical assessment,1
+IL_8951938,ISIC_8908980,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_8951938,ISIC_4935816,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_8962270,ISIC_9552881,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,1
+IL_8962270,ISIC_5950652,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,1
+IL_8971740,ISIC_7319315,clinical: close-up,Benign,Benign soft tissue proliferations - Fibro-histiocytic,Juvenile xanthogranuloma,histopathology,5
+IL_8971740,ISIC_2515838,dermoscopic,Benign,Benign soft tissue proliferations - Fibro-histiocytic,Juvenile xanthogranuloma,histopathology,5
+IL_9010382,ISIC_6217625,clinical: close-up,Benign,Benign epidermal proliferations,Solar lentigo,histopathology,1
+IL_9010382,ISIC_0770326,dermoscopic,Benign,Benign epidermal proliferations,Solar lentigo,histopathology,1
+IL_9064607,ISIC_9237488,clinical: close-up,Benign,Benign epidermal proliferations,Lichen planus like keratosis,histopathology,3
+IL_9064607,ISIC_6933070,dermoscopic,Benign,Benign epidermal proliferations,Lichen planus like keratosis,histopathology,3
+IL_9070099,ISIC_9165967,clinical: close-up,Malignant,Malignant epidermal proliferations,Keratoacanthoma,histopathology,4
+IL_9070099,ISIC_6856028,dermoscopic,Malignant,Malignant epidermal proliferations,Keratoacanthoma,histopathology,4
+IL_9132121,ISIC_4665494,clinical: close-up,Benign,Collision - Only benign proliferations,,single contributor clinical assessment,5
+IL_9132121,ISIC_0811596,dermoscopic,Benign,Collision - Only benign proliferations,,single contributor clinical assessment,5
+IL_9192355,ISIC_0260732,clinical: close-up,Malignant,Malignant epidermal proliferations,Squamous cell carcinoma in situ,histopathology,3
+IL_9192355,ISIC_0321371,dermoscopic,Malignant,Malignant epidermal proliferations,Squamous cell carcinoma in situ,histopathology,3
+IL_9193873,ISIC_3309783,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_9193873,ISIC_8356776,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_9222383,ISIC_9376579,clinical: close-up,Benign,Benign - Other,,histopathology,1
+IL_9222383,ISIC_8635663,dermoscopic,Benign,Benign - Other,,histopathology,1
+IL_9269726,ISIC_9179636,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_9269726,ISIC_1928560,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_9274006,ISIC_7527340,clinical: close-up,Benign,Benign soft tissue proliferations - Fibro-histiocytic,Juvenile xanthogranuloma,histopathology,5
+IL_9274006,ISIC_5488940,dermoscopic,Benign,Benign soft tissue proliferations - Fibro-histiocytic,Juvenile xanthogranuloma,histopathology,5
+IL_9303237,ISIC_8876204,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_9303237,ISIC_9521117,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,3
+IL_9336389,ISIC_0686239,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_9336389,ISIC_7340333,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_9344336,ISIC_4181074,clinical: close-up,Benign,Benign soft tissue proliferations - Fibro-histiocytic,Dermatofibroma,histopathology,3
+IL_9344336,ISIC_2846004,dermoscopic,Benign,Benign soft tissue proliferations - Fibro-histiocytic,Dermatofibroma,histopathology,3
+IL_9353548,ISIC_2848199,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_9353548,ISIC_3050024,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_9368143,ISIC_6573003,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_9368143,ISIC_9104095,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_9395505,ISIC_0841169,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_9395505,ISIC_8280602,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_9421903,ISIC_2153383,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,1
+IL_9421903,ISIC_1818006,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,1
+IL_9439470,ISIC_4267147,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,4
+IL_9439470,ISIC_7521530,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,4
+IL_9453273,ISIC_4769059,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_9453273,ISIC_2647192,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,4
+IL_9529551,ISIC_6300467,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,2
+IL_9529551,ISIC_6754024,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,2
+IL_9554628,ISIC_5240908,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_9554628,ISIC_8626277,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,5
+IL_9563257,ISIC_1792162,clinical: close-up,Benign,Benign soft tissue proliferations - Fibro-histiocytic,Dermatofibroma,single contributor clinical assessment,1
+IL_9563257,ISIC_8705648,dermoscopic,Benign,Benign soft tissue proliferations - Fibro-histiocytic,Dermatofibroma,single contributor clinical assessment,1
+IL_9569942,ISIC_2983004,clinical: close-up,Malignant,Malignant epidermal proliferations,Squamous cell carcinoma in situ,histopathology,4
+IL_9569942,ISIC_4807554,dermoscopic,Malignant,Malignant epidermal proliferations,Squamous cell carcinoma in situ,histopathology,4
+IL_9570046,ISIC_5802479,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_9570046,ISIC_4564958,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_9593601,ISIC_5625173,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,1
+IL_9593601,ISIC_4792565,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,1
+IL_9624462,ISIC_7239055,clinical: close-up,Benign,Benign soft tissue proliferations - Fibro-histiocytic,Dermatofibroma,single contributor clinical assessment,1
+IL_9624462,ISIC_7454975,dermoscopic,Benign,Benign soft tissue proliferations - Fibro-histiocytic,Dermatofibroma,single contributor clinical assessment,1
+IL_9667838,ISIC_5518035,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_9667838,ISIC_3720143,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_9680907,ISIC_8467445,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,3
+IL_9680907,ISIC_9179044,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,histopathology,3
+IL_9730160,ISIC_7745161,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_9730160,ISIC_0150748,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,3
+IL_9755525,ISIC_9703128,clinical: close-up,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,4
+IL_9755525,ISIC_1243858,dermoscopic,Benign,Benign epidermal proliferations,Seborrheic keratosis,histopathology,4
+IL_9785739,ISIC_4217947,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_9785739,ISIC_6161362,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,4
+IL_9840660,ISIC_1859149,clinical: close-up,Benign,Benign soft tissue proliferations - Fibro-histiocytic,Dermatofibroma,histopathology,1
+IL_9840660,ISIC_2962014,dermoscopic,Benign,Benign soft tissue proliferations - Fibro-histiocytic,Dermatofibroma,histopathology,1
+IL_9862724,ISIC_2425838,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,3
+IL_9862724,ISIC_4845560,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,3
+IL_9878565,ISIC_3955799,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_9878565,ISIC_2752768,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_9891746,ISIC_3984912,clinical: close-up,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_9891746,ISIC_9357735,dermoscopic,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,2
+IL_9891948,ISIC_9922427,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_9891948,ISIC_6664385,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,5
+IL_9936896,ISIC_4487781,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_9936896,ISIC_2673443,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,2
+IL_9943627,ISIC_7803811,clinical: close-up,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_9943627,ISIC_3669176,dermoscopic,Malignant,Malignant adnexal epithelial proliferations - Follicular,Basal cell carcinoma,histopathology,2
+IL_9949464,ISIC_5471903,clinical: close-up,Benign,Benign epidermal proliferations,Solar lentigo,histopathology,1
+IL_9949464,ISIC_4426808,dermoscopic,Benign,Benign epidermal proliferations,Solar lentigo,histopathology,1
+IL_9952743,ISIC_8580681,clinical: close-up,Benign,Inflammatory or infectious diseases,,histopathology,5
+IL_9952743,ISIC_3937278,dermoscopic,Benign,Inflammatory or infectious diseases,,histopathology,5
+IL_9961015,ISIC_9101382,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,histopathology,3
+IL_9961015,ISIC_0950510,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,histopathology,3
+IL_9980498,ISIC_6810372,clinical: close-up,Benign,Benign epidermal proliferations,Lichen planus like keratosis,histopathology,3
+IL_9980498,ISIC_1435977,dermoscopic,Benign,Benign epidermal proliferations,Lichen planus like keratosis,histopathology,3
+IL_9987263,ISIC_6713938,clinical: close-up,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,5
+IL_9987263,ISIC_0593055,dermoscopic,Benign,Benign melanocytic proliferations,Nevus,single contributor clinical assessment,5
