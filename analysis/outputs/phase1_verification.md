@@ -30,7 +30,6 @@ Tone = MILK10k `skin_tone_class` (0 merged into 1), not Monk/Fitzpatrick.
 | lesions / images in subset | 460/920 | 460/920 | MATCH |
 | image IDs identical across id list(s), metadata, image metadata | True | True | MATCH |
 | diagnoses identical across metadata sources | True | True | MATCH |
-| image files on disk | 920 | 920 | MATCH |
 | raw tone counts 0..5 | 6/86/92/92/92/92 | 6/86/92/92/92/92 | MATCH |
 | malignant per tone 1-5 | 38/48/48/48/48 | 38/48/48/48/48 | MATCH |
 | benign per tone 1-5 | 54/44/44/44/44 | 54/44/44/44/44 | MATCH |

@@ -92,8 +92,9 @@ def metadata_facts(truth: pd.DataFrame) -> pd.DataFrame:
     same_dx = all((j[c].fillna("") == j[c + "_img"].fillna("")).all()
                   for c in ["diagnosis_1", "diagnosis_2", "diagnosis_3"])
     add("diagnoses identical across metadata sources", True, same_dx)
-    n_img = len(list((ROOT / "milk10k_images").glob("*.jpg")))
-    add("image files on disk", 920, n_img)
+    img_dir = ROOT / "milk10k_images"
+    if img_dir.exists():  # images are not distributed with the code; skip the check if not downloaded
+        add("image files on disk", 920, len(list(img_dir.glob("*.jpg"))))
 
     ti = pd.read_csv(ROOT / "training_input.csv")
     raw_tone = ti[ti.isic_id.isin(meta.isic_id) & (ti.image_type == "dermoscopic")].skin_tone_class
