@@ -23,7 +23,7 @@ OUT = PAPER / "manuscript_for_review.docx"
 MAIN_TABLES = ["table1_cohort", "table2_per_tone", "table3_fairness_tests", "table4_repeats_effort",
                "table5_revised_prompt"]
 SUPP_TABLES = ["tableS1_by_diagnosis", "tableS2_pilot_per_tone", "tableS3_pilot_fairness_tests",
-               "tableS4_revised_named_dx", "tableS5_original_test"]
+               "tableS4_revised_named_dx", "tableS5_original_test", "tableS6_astra_logged"]
 FIGURES = [
     ("fig1_sens_spec_by_tone", "Figure 1. Sensitivity and specificity by tone group with 95% CIs, for each model and "
                                "imaging condition."),

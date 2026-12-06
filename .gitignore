@@ -8,3 +8,4 @@ __pycache__/
 .DS_Store
 # generated Word export (rebuild with python paper/export_docx.py)
 paper/manuscript_for_review.docx
+paper/manuscript_for_review.html

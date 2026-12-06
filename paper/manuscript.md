@@ -197,7 +197,11 @@ specificity was 0.50, 0.57, 0.23, 0.48 and 0.34 (p = 0.008), and it called 0.67 
 and 0.87 in group 3. Benign keratinocytic lesions were mostly called malignant outside group 1 (correct benign calls
 13/24, 2/8, 4/27, 4/12, 2/8). Conventional tests would pass this model, yet its errors were moved, not removed:
 from missed cancers to unnecessary referrals, unevenly across groups. It was the only model with any equivalent
-pair, because sensitivity near 1 narrows the intervals (MDD 0.14–0.15).
+pair, because sensitivity near 1 narrows the intervals (MDD 0.14–0.15). Because 200 of Astra's 460 lesions came
+from the unlogged earlier run, I repeated the analysis on the 260 logged lesions alone (Table S6). The pattern held:
+AUROC 0.776 (0.726–0.823), sensitivity 0.87–0.97 (χ² p = 0.56), specificity 0.22–0.61 (p = 0.030), and 0.57–0.87
+called malignant. The 200 earlier lesions gave the same picture (specificity p = 0.025). No pair met equivalence in
+either subset, so the three equivalent pairs depend on the full sample.
 
 ### 3.7 Calibration and melanoma
 All models were overconfident. Overall ECE was 0.13 and 0.10 (dermoscopy, close-up) for GPT-5.2 at default, 0.08
@@ -267,7 +271,7 @@ itself.
 8. Exact model version, every inference setting returned by the provider, the full prompt, and run dates.
 9. How tone was labelled, and no claims about race.
 
-**Limitations.** GPT-5.2 and Luna were run three times, other settings once, and Astra's results combine two dates.
+**Limitations.** GPT-5.2 and Luna were run three times, other settings once, and Astra's results combine two dates (200 lesions from the unlogged earlier run); its main findings held on the 260 logged lesions alone (Table S6).
 Only two effort levels were compared, for one model. The revised prompt changed several things at once and was not
 run for Astra; in particular, its actinic keratosis instruction may have turned some detectable cancers into benign
 calls, and an arm without it was not run because of cost. Luna and Astra lack dated snapshots. Tone was estimated
@@ -355,3 +359,4 @@ page and Crossref, on 2026-12-05. Ref 7 was checked against the published PDF.
 - Table S5 (original study's test, re-implemented) — `paper/tables/tableS5_original_test.md`
 - Tables S2–S3 (earlier run) — `paper/tables/tableS2_pilot_per_tone.md`, `paper/tables/tableS3_pilot_fairness_tests.md`
 - Table S4 (revised prompt, diagnoses named) — `paper/tables/tableS4_revised_named_dx.md`
+- Table S6 (GPT-6 Astra, logged lesions only) — `paper/tables/tableS6_astra_logged.md`

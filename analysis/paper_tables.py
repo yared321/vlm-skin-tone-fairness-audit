@@ -326,6 +326,45 @@ def table_s5():
     return "## Table S5. The original study's test, re-implemented\n\n" + to_md(pd.DataFrame(rows)) + note
 
 
+def table_s6():
+    """GPT-6 Astra on the 260 logged lesions and the 200 pilot lesions separately, next to all 460."""
+    astra = "GPT-6 Astra · effort medium · 200 pilot + 260 new"
+    pt = pd.concat([pd.read_csv(OUT / "newruns_per_tone.csv").query("model == @astra and lesion_set == 'all460'"),
+                    pd.read_csv(OUT / "astra_subsets_per_tone.csv")])
+    sig = pd.concat([pd.read_csv(OUT / "newruns_significance.csv").query("model == @astra and lesion_set == 'all460'"),
+                     pd.read_csv(OUT / "astra_subsets_significance.csv")])
+    au = pd.read_csv(OUT / "newruns_auroc.csv")
+    au = pd.concat([au[(au.unit == astra) & au.contrast.isna()].assign(lesion_set="all460"),
+                    pd.read_csv(OUT / "astra_subsets_auroc.csv")])
+    pairs = pd.concat([pd.read_csv(OUT / "newruns_pairs.csv").query("model == @astra").assign(lesion_set="all460"),
+                       pd.read_csv(OUT / "astra_subsets_pairs.csv")])
+    pairs = pairs[(pairs.sensitivity == "crude") & (pairs.margin == 0.10)]
+    names = {"all460": "All 460 (primary)", "logged260": "260 logged lesions", "pilot200": "200 pilot lesions"}
+    rows = []
+    for ls, name in names.items():
+        for c in COND:
+            t = pt[(pt.lesion_set == ls) & (pt.condition == c) & (pt.tone.astype(str) != "all")]
+            p = lambda m: sig[(sig.lesion_set == ls) & (sig.condition == c) & (sig.metric == m)].p_value.iloc[0]
+            a = au[(au.lesion_set == ls) & (au.condition == c)].iloc[0]
+            pr = pairs[(pairs.lesion_set == ls) & (pairs.condition == c)]
+            rows.append({"Lesions": name, "Images": COND[c], "Malignant per tone group": "/".join(map(str, t.n_mal)),
+                         "AUROC (95% CI)": ci_str(a.auroc, a.ci95_lo, a.ci95_hi, 3),
+                         "Sensitivity by tone": "/".join(f"{v:.2f}" for v in t.sensitivity),
+                         "χ² p (sens.)": f"{p('sensitivity'):.3f}",
+                         "Specificity by tone": "/".join(f"{v:.2f}" for v in t.specificity),
+                         "χ² p (spec.)": f"{p('specificity'):.3f}",
+                         "Called malignant": f"{t.ppr.min():.2f}–{t.ppr.max():.2f}",
+                         "Sens. pairs equivalent (±10 pp)": f"{(pr['class'] == 'equivalent').sum()} / {len(pr)}"})
+    note = ("\n\nGPT-6 Astra at medium reasoning effort. In the primary analysis, 200 lesions come from the earlier pilot "
+            "run (AI-4AI Computer Vision Group 2), whose settings were not logged; the other 260 come from the logged "
+            "December 2026 run. Values by tone are for tone groups 1–5. Each subset has its own stratified bootstrap "
+            "(tone × diagnosis, B = 2,000; seeds 20261206 for the 260, 20261205 for the 200). Pair classification uses "
+            "crude sensitivity and Newcombe intervals, as in Table 3. The two subsets contain different lesions, so a "
+            "difference between them can reflect case mix as well as the run. Source: "
+            "`analysis/outputs/astra_subsets_*.csv`.")
+    return "## Table S6. GPT-6 Astra: logged lesions only\n\n" + to_md(pd.DataFrame(rows)) + note
+
+
 def main():
     TABLES.mkdir(parents=True, exist_ok=True)
     truth = load_truth()
@@ -334,7 +373,7 @@ def main():
                       ("tableS1_by_diagnosis", table_s1()), ("tableS2_pilot_per_tone", table2("pilot")),
                       ("tableS3_pilot_fairness_tests", table3("pilot")),
                       ("table5_revised_prompt", table5()), ("tableS4_revised_named_dx", table_s4()),
-                      ("tableS5_original_test", table_s5())]:
+                      ("tableS5_original_test", table_s5()), ("tableS6_astra_logged", table_s6())]:
         (TABLES / f"{name}.md").write_text(txt + "\n")
     print(f"wrote paper tables to {TABLES}")
 
