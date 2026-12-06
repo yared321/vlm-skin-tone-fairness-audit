@@ -110,7 +110,7 @@ def main():
     idx = resample_indices(truth)
     old, _ = load_preds(truth)
     units = nra.build_units(nra.load_runs(), truth, old)
-    for (m, c), d in old.items():  # the earlier Group 2 pilot run (Astra there covers 200 lesions only)
+    for (m, c), d in old.items():  # the earlier pilot run (Astra there covers 200 lesions only)
         if len(d) == 460:
             units[(f"Pilot run · {m}", c)] = d
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Phase 1 — verify the Group 2 pilot numbers from raw model outputs.
+Phase 1 — verify the pilot numbers from raw model outputs.
 
 Reads only files already in the repo (no API calls) and writes:
   analysis/outputs/phase1_metadata_facts.csv    metadata facts: noted vs reproduced

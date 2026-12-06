@@ -39,7 +39,7 @@ seeded.
 | `analysis/` | Runner (`run_models.py`), analysis scripts, `run_all.py`, logged runs (`runs/`) and outputs |
 | `paper/` | Manuscript, supplementary methods, tables and figures |
 | `protocol/` | Design notes, including the revised-prompt draft |
-| `assessment-on-milk10k/` | Outputs of the earlier pilot run by AI-4AI Computer Vision Group 2, and the original authors' 460-lesion ID list |
+| `assessment-on-milk10k/` | Outputs of the author's earlier pilot run, and the original authors' 460-lesion ID list |
 | `NOTES.md` | Running research log |
 | `*.csv`, `build_milk10k_metadata.py`, `download_milk10k_460.py` | MILK10k metadata, lesion lists, and download/metadata scripts |
 
@@ -58,8 +58,7 @@ seeded.
 - **Original pipeline, prompt and lesion list:** Frederickson, Adunyah and Wang,
   [qwangmsk/Melanoma-Detect](https://github.com/qwangmsk/Melanoma-Detect). Their 460-lesion ID list
   (`assessment-on-milk10k/milk10k-460-image-ids.csv`) is included for reproducibility.
-- **Earlier pilot run:** AI-4AI Computer Vision Group 2.
-- **Reanalysis, re-runs and manuscript:** Yared Solomon.
+- **Earlier pilot run, reanalysis, re-runs and manuscript:** Yared Solomon.
 - **Data:** MILK10k, ISIC Archive, [doi:10.34970/648456](https://doi.org/10.34970/648456), licence CC-BY-NC.
   Described in Tschandl et al., J Invest Dermatol 2026;146(2):357–364.e7,
   [doi:10.1016/j.jid.2025.06.1594](https://doi.org/10.1016/j.jid.2025.06.1594). Images are not included and must be

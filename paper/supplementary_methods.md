@@ -29,9 +29,8 @@ attempt. The API reported temperature 1.0 for all runs.
 Luna and Astra are identified only by alias, because the API returned no dated snapshot for them.
 
 ## S3. Earlier (pilot) run
-About three months before the re-runs (around September 2026; the exact date was not recorded), AI-4AI Computer
-Vision Group 2 ran the authors' script once per lesion (Astra on the first 200 lesions only) without logging
-settings or retries. Because settings were not logged, model identity rests on the group's run records. For Luna,
+About three months before the re-runs (around September 2026; the exact date was not recorded), I ran the
+authors' script once per lesion (Astra on the first 200 lesions only) without logging settings or retries. Because settings were not logged, model identity rests on my run records. For Luna,
 the label agreement of that run with the Luna re-runs (0.82) equals the agreement between Luna re-runs (0.82),
 which is consistent with those records. Results: Supplementary Tables S2–S3.
 

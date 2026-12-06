@@ -39,4 +39,4 @@
 | GPT-6 Astra | Dermoscopy + close-up | 5 | 23/19 | 22/1/14/5 | 0.96 (0.91–1.00) | 0.26 (0.11–0.47) | 0.86 |
 | GPT-6 Astra | Dermoscopy + close-up | all | 98/102 | 92/6/48/54 | 0.94 (0.90–0.98) | 0.53 (0.45–0.61) | 0.70 |
 
-Earlier Group 2 pilot run (settings not logged). GPT-5.2 and Luna: 460 lesions; Astra: first 200 lesions of the subset file (not tone-balanced). 95% percentile bootstrap CIs.
+Earlier pilot run (settings not logged). GPT-5.2 and Luna: 460 lesions; Astra: first 200 lesions of the subset file (not tone-balanced). 95% percentile bootstrap CIs.

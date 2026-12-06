@@ -9,7 +9,7 @@ Analysis units (all on the 460-lesion set, original prompt):
   gpt-5.2 | effort none (API default)  repeats 1-3 and majority-of-3     [run armA_52_luna]
   gpt-5.6-luna | effort medium (default) repeats 1-3 and majority-of-3   [run armA_52_luna]
   gpt-5.2 | effort medium (set explicitly), single run                    [run armM]
-  gpt-6-astra | effort medium (default), single run = first 200 lesions from the Group 2 pilot CSV
+  gpt-6-astra | effort medium (default), single run = first 200 lesions from the pilot CSV
                 + remaining 260 from run astra_rest (two run dates; flagged)
 each for derm_only and derm_plus_clin.
 
@@ -25,7 +25,7 @@ Extra outputs:
                           inconclusive) at 10 pp (primary) and 5 pp, crude and BCC-only sensitivity
   newruns_stability.csv   unanimity, Fleiss' kappa, per-tone flip rate, range of per-tone sensitivity
                           across repeats, pair-class changes across repeats
-  newruns_agreement.csv   label agreement between the earlier Group 2 run and each re-run repeat
+  newruns_agreement.csv   label agreement between the earlier pilot run and each re-run repeat
   newruns_effort.csv      paired bootstrap: effort medium minus effort none (each repeat, and majority)
 """
 from __future__ import annotations
@@ -96,7 +96,7 @@ def build_units(runs: pd.DataFrame, truth: pd.DataFrame, old: dict) -> dict:
             maj = pd.DataFrame({"pred": (w["pred"].sum(axis=1) >= 2).astype(int), "p_mal": w["p_mal"].mean(axis=1)})
             maj["confidence"] = np.maximum(maj.p_mal, 1 - maj.p_mal)
             units[(name + " · majority of 3", cond)] = maj
-    for cond in CONDS:  # Astra: 200 from the Group 2 pilot CSV + 260 from astra_rest
+    for cond in CONDS:  # Astra: 200 from the pilot CSV + 260 from astra_rest
         a_old = old[("GPT-6 Astra", cond)][["pred", "p_mal", "confidence"]]
         a_new = ok[(ok.model == "gpt-6-astra") & (ok.condition == cond)].set_index("lesion_id")[
             ["pred", "p_mal", "confidence"]]
@@ -163,7 +163,7 @@ def stability(runs, truth, pairs):
 
 
 def agreement(units, old):
-    """Label agreement: earlier Group 2 run vs each re-run repeat, and repeat vs repeat."""
+    """Label agreement: earlier pilot run vs each re-run repeat, and repeat vs repeat."""
     rows = []
     for (oname, nname) in [("GPT-5.2", "GPT-5.2 · effort none"), ("GPT-5.6 Luna", "GPT-5.6 Luna · effort medium")]:
         for cond in CONDS:
@@ -354,7 +354,7 @@ def main():
           f"460 lesions, original prompt. B = {B}, seed {SEEDS['all460']}, stratified tone x diagnosis; same "
           "resamples as Phase 2 (paired). Tone = MILK10k skin_tone_class (not race). Percentile CIs for "
           "worst-group and gap are biased (min/max statistics) — indicative only. Astra = 200 lesions from the "
-          "Group 2 pilot run + 260 from run astra_rest (different dates).\n",
+          "pilot run + 260 from run astra_rest (different dates).\n",
           "## Provenance\n", to_md(prov),
           "\n## Sensitivity by tone, 95% CI\n", to_md(sens),
           "\n## Specificity by tone, 95% CI\n", to_md(spec),
@@ -363,7 +363,7 @@ def main():
           "\n## Paper-style chi-square p-values across tones\n", to_md(sig),
           "\n## Effort medium minus effort none (GPT-5.2), paired bootstrap 95% CI\n", to_md(tables["effort"]),
           "\n## Repeat stability (3 repeats, effort = API default)\n", to_md(tables["stability"]),
-          "\n## Label agreement: earlier Group 2 run vs re-runs\n", to_md(tables["agreement"])]
+          "\n## Label agreement: earlier pilot run vs re-runs\n", to_md(tables["agreement"])]
     (OUT / "newruns_tables.md").write_text("\n".join(md))
     print(f"wrote {len(tables)} newruns tables to {OUT}")
 

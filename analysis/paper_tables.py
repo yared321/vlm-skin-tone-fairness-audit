@@ -32,7 +32,7 @@ SOURCES = {
         "GPT-5.2, effort medium": "GPT-5.2 · effort medium",
         "GPT-5.6 Luna": "GPT-5.6 Luna · effort medium · rep 1",
         "GPT-6 Astra": ASTRA}, "sets": None},
-    # Supplementary: the earlier Group 2 pilot run (unlogged settings; Astra on the first 200 lesions only)
+    # Supplementary: the earlier pilot run (unlogged settings; Astra on the first 200 lesions only)
     "pilot": {"prefix": "phase2", "units": {"GPT-5.2": "GPT-5.2", "GPT-5.6 Luna": "GPT-5.6 Luna",
                                             "GPT-6 Astra": "GPT-6 Astra"},
               "sets": {"GPT-5.2": "all460", "GPT-5.6 Luna": "all460", "GPT-6 Astra": "astra200"}},
@@ -99,7 +99,7 @@ def table2(src="newruns"):
                 "(B = 2000, stratified by tone × diagnosis, same resamples for every model).")
         title = "## Table 2. Sensitivity, specificity and positive-call rate by skin-tone group"
     else:
-        note = ("\n\nEarlier Group 2 pilot run (settings not logged). GPT-5.2 and Luna: 460 lesions; Astra: first "
+        note = ("\n\nEarlier pilot run (settings not logged). GPT-5.2 and Luna: 460 lesions; Astra: first "
                 "200 lesions of the subset file (not tone-balanced). 95% percentile bootstrap CIs.")
         title = "## Table S2. Pilot run: sensitivity, specificity and positive-call rate by skin-tone group"
     return title + "\n\n" + to_md(pd.DataFrame(rows)) + note
@@ -356,7 +356,7 @@ def table_s6():
                          "Called malignant": f"{t.ppr.min():.2f}–{t.ppr.max():.2f}",
                          "Sens. pairs equivalent (±10 pp)": f"{(pr['class'] == 'equivalent').sum()} / {len(pr)}"})
     note = ("\n\nGPT-6 Astra at medium reasoning effort. In the primary analysis, 200 lesions come from the earlier pilot "
-            "run (AI-4AI Computer Vision Group 2), whose settings were not logged; the other 260 come from the logged "
+            "run, whose settings were not logged; the other 260 come from the logged "
             "December 2026 run. Values by tone are for tone groups 1–5. Each subset has its own stratified bootstrap "
             "(tone × diagnosis, B = 2,000; seeds 20261206 for the 260, 20261205 for the 200). Pair classification uses "
             "crude sensitivity and Newcombe intervals, as in Table 3. The two subsets contain different lesions, so a "

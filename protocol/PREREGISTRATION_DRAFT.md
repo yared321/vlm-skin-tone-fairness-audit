@@ -3,14 +3,14 @@
 **Auditing skin-tone fairness of vision-language models for skin-lesion malignancy discrimination:
 equivalence testing, diagnosis-mix control and run-to-run stability**
 
-Status: draft v0.2, 2026-12-04 (margin fixed at 10 pp), Group 2 (AI-4AI Computer Vision). Not yet registered. Items marked
+Status: draft v0.2, 2026-12-04 (margin fixed at 10 pp), Yared Solomon (AI-4AI Computer Vision Group). Not yet registered. Items marked
 **[DECIDE]** need a decision from the PI before registration. Items marked **[VERIFY]** are facts about
 external datasets taken from memory, not from this repo; they must be checked before registration.
 Format follows the OSF Preregistration template.
 
 Credit: the inference pipeline and the MILK10k 460-lesion subset come from Frederickson, Adunyah & Wang (2026),
 *Front. Med.* 13:1816102 (github.com/qwangmsk/Melanoma-Detect). The pilot runs, reanalysis and this protocol are
-Group 2's work.
+Yared Solomon's work.
 
 ---
 
@@ -66,7 +66,7 @@ The hypotheses:
   how often each pair's three-way class changes between runs.
 
 ### 1.4 What is already known (data seen before registration)
-This must be stated for an honest pre-registration. Before registration, Group 2 had already:
+This must be stated for an honest pre-registration. Before registration, the author had already:
 - reproduced the authors' pipeline;
 - run GPT-5.2 (460 lesions), "GPT-5.6 Luna" (460) and "GPT-6 Astra" (first 200 lesions) on MILK10k;
 - carried out an exploratory reanalysis (`analysis/PHASE2_SUMMARY.md`).

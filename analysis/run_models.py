@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Group 2 model runner for the MILK10k skin-tone audit. The original authors' scripts are left untouched.
+Model runner for the MILK10k skin-tone audit. The original authors' scripts are left untouched.
 
 Every API call is logged to a JSONL file, one record per lesion x model x condition x prompt x repeat:
   - request: model requested, condition, prompt id and text hash, the exact settings sent
